@@ -1240,7 +1240,6 @@ Die vervanging van die sertifikaat kan u verbinding met omgewings wat dit tans g
     <string name="upgrade_to_premium">Gradeer op na Premium</string>
     <string name="explore_premium">Explore Premium</string>
     <string name="plan">Plan</string>
-    <string name="to_manage_your_premium_subscription_youll_need_to_login_to_your_web_vault_on_a_computer">Om u Premium-intekening te bestuur, moet u op ’n rekenaar by u webkluis aanmeld.</string>
     <string name="unlock_advanced_security_features">Ontsluit gevorderde beveiligingsfunksies</string>
     <string name="your_subscription_needs_attention">U intekening vereis aandag</string>
     <string name="check_your_plan_for_details">Kontroleer u plan vir besonderhede.</string>

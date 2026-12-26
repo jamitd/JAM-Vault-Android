@@ -397,7 +397,6 @@ private fun PriceRow(
     }
 }
 
-@Suppress("MaxLineLength")
 @Composable
 private fun FreeSelfHostedContent(
     modifier: Modifier = Modifier,
@@ -410,14 +409,13 @@ private fun FreeSelfHostedContent(
         Spacer(modifier = Modifier.height(12.dp))
         BitwardenInfoCalloutCard(
             text = stringResource(
-                id = BitwardenString
-                    .to_manage_your_premium_subscription_youll_need_to_login_to_your_web_vault_on_a_computer,
+                id = BitwardenString.jam_vault_plans_cant_be_bought_in_this_app,
             ),
             startIcon = IconData.Local(iconRes = BitwardenDrawable.ic_info_circle),
             modifier = Modifier
                 .standardHorizontalMargin()
                 .fillMaxWidth()
-                .testTag("SelfHostedManageOnWebVaultCallout"),
+                .testTag("PlansNotSoldInAppCallout"),
         )
         Spacer(modifier = Modifier.height(16.dp))
         PremiumFeaturesCard(

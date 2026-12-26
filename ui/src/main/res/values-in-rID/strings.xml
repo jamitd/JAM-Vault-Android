@@ -1224,7 +1224,6 @@ pilih Tambahkan TOTP untuk menyimpan kunci dengan aman</string>
     <string name="upgrade_to_premium">Tingkatkan ke premium</string>
     <string name="explore_premium">Explore Premium</string>
     <string name="plan">Paket</string>
-    <string name="to_manage_your_premium_subscription_youll_need_to_login_to_your_web_vault_on_a_computer">Untuk mengelola langganan Premium Anda, Anda perlu masuk ke brankas web Anda di komputer.</string>
     <string name="unlock_advanced_security_features">Buka fitur keamanan lanjutan</string>
     <string name="your_subscription_needs_attention">Langganan Anda memerlukan perhatian</string>
     <string name="check_your_plan_for_details">Periksa paket Anda untuk detailnya.</string>

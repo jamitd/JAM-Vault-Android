@@ -73,7 +73,9 @@ class PremiumStateManagerTest {
         every { vaultDataStateFlow } returns mutableVaultDataStateFlow
     }
 
-    private val mutableDebugDisableSelfHostPremiumCheckFlagFlow = MutableStateFlow(false)
+    // The upstream upgrade flow is only reachable with the debug flag on, so it is the default
+    // for the tests that cover it.
+    private val mutableDebugDisableSelfHostPremiumCheckFlagFlow = MutableStateFlow(true)
     private val featureFlagManager: FeatureFlagManager = mockk {
         every {
             getFeatureFlag(FlagKey.DebugDisableSelfHostPremiumCheck)
@@ -340,6 +342,15 @@ class PremiumStateManagerTest {
     }
 
     @Test
+    fun `premiumCardStateFlow should emit NONE when plans are not sold in the app`() = runTest {
+        mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = false
+        val manager = createManager()
+        manager.premiumCardStateFlow.test {
+            assertEquals(PremiumCard.NONE, awaitItem())
+        }
+    }
+
+    @Test
     fun `isInAppUpgradeAvailable should return true when billing is supported`() {
         val manager = createManager()
         assertTrue(manager.isInAppUpgradeAvailable())
@@ -350,6 +361,14 @@ class PremiumStateManagerTest {
         mutableIsInAppBillingSupportedFlow.value = false
         val manager = createManager()
         assertFalse(manager.isInAppUpgradeAvailable())
+    }
+
+    @Test
+    fun `isInAppUpgradeAvailable should return true when self-hosted without billing support`() {
+        mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = false
+        mutableIsInAppBillingSupportedFlow.value = false
+        val manager = createManager()
+        assertTrue(manager.isInAppUpgradeAvailable())
     }
 
     @Test
@@ -375,73 +394,37 @@ class PremiumStateManagerTest {
     }
 
     @Test
-    fun `isSelfHosted should return false on cloud environment regardless of flag`() {
-        fakeEnvironmentRepository.environment = Environment.Prod.Us
-        val manager = createManager()
+    fun `isSelfHosted should return true on every environment when flag is disabled`() {
         mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = false
-        assertFalse(manager.isSelfHosted)
-        mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = true
-        assertFalse(manager.isSelfHosted)
+        listOf(
+            Environment.Prod.Us,
+            Environment.SelfHosted(environmentUrlData = EnvironmentUrlDataJson.DEFAULT_US),
+        )
+            .forEach { environment ->
+                fakeEnvironmentRepository.environment = environment
+                assertTrue(createManager().isSelfHosted)
+            }
     }
 
     @Test
-    fun `isSelfHosted should return true on self-hosted environment when flag is disabled`() {
-        fakeEnvironmentRepository.environment = Environment.SelfHosted(
-            environmentUrlData = EnvironmentUrlDataJson.DEFAULT_US,
-        )
-        mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = false
-        val manager = createManager()
-        assertTrue(manager.isSelfHosted)
-    }
-
-    @Test
-    fun `isSelfHosted should return false on self-hosted environment when flag is enabled`() {
-        fakeEnvironmentRepository.environment = Environment.SelfHosted(
-            environmentUrlData = EnvironmentUrlDataJson.DEFAULT_US,
-        )
+    fun `isSelfHosted should return false when flag is enabled`() {
         mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = true
         val manager = createManager()
         assertFalse(manager.isSelfHosted)
     }
 
     @Test
-    fun `isSelfHostedFlow should emit false on cloud environment regardless of flag`() = runTest {
-        fakeEnvironmentRepository.environment = Environment.Prod.Us
+    fun `isSelfHostedFlow should re-emit when debug-disable flag toggles`() = runTest {
+        mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = false
         val manager = createManager()
         manager.isSelfHostedFlow.test {
-            assertFalse(awaitItem())
+            assertTrue(awaitItem())
             mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = true
-            expectNoEvents()
+            assertFalse(awaitItem())
+            mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = false
+            assertTrue(awaitItem())
         }
     }
-
-    @Test
-    fun `isSelfHostedFlow should emit true on self-hosted environment when flag is disabled`() =
-        runTest {
-            fakeEnvironmentRepository.environment = Environment.SelfHosted(
-                environmentUrlData = EnvironmentUrlDataJson.DEFAULT_US,
-            )
-            val manager = createManager()
-            manager.isSelfHostedFlow.test {
-                assertTrue(awaitItem())
-            }
-        }
-
-    @Test
-    fun `isSelfHostedFlow should re-emit when debug-disable flag toggles on self-hosted env`() =
-        runTest {
-            fakeEnvironmentRepository.environment = Environment.SelfHosted(
-                environmentUrlData = EnvironmentUrlDataJson.DEFAULT_US,
-            )
-            val manager = createManager()
-            manager.isSelfHostedFlow.test {
-                assertTrue(awaitItem())
-                mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = true
-                assertFalse(awaitItem())
-                mutableDebugDisableSelfHostPremiumCheckFlagFlow.value = false
-                assertTrue(awaitItem())
-            }
-        }
 
     @Test
     fun `dismissPremiumUpgradeBanner should store dismissed state for active user`() {

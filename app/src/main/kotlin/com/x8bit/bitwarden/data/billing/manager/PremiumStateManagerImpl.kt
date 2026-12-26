@@ -3,7 +3,6 @@ package com.x8bit.bitwarden.data.billing.manager
 import com.bitwarden.core.data.manager.dispatcher.DispatcherManager
 import com.bitwarden.core.data.manager.model.FlagKey
 import com.bitwarden.core.data.repository.model.DataState
-import com.bitwarden.data.repository.model.Environment
 import com.bitwarden.data.repository.util.baseWebVaultUrlOrDefault
 import com.x8bit.bitwarden.data.auth.datasource.disk.AuthDiskSource
 import com.x8bit.bitwarden.data.auth.datasource.disk.model.UserStateJson
@@ -125,11 +124,32 @@ class PremiumStateManagerImpl(
                 ),
             )
 
+    /**
+     * JAM Vault is always hosted by JAM IT & Design and plans can't be bought in the app, so every
+     * environment is treated as self-hosted here. The debug flag turns the upstream upgrade flow
+     * back on.
+     */
+    override val isSelfHostedFlow: StateFlow<Boolean> =
+        featureFlagManager
+            .getFeatureFlagFlow(FlagKey.DebugDisableSelfHostPremiumCheck)
+            .map { isDebugBypassEnabled -> !isDebugBypassEnabled }
+            .stateIn(
+                scope = unconfinedScope,
+                started = SharingStarted.Eagerly,
+                initialValue = !featureFlagManager
+                    .getFeatureFlag(FlagKey.DebugDisableSelfHostPremiumCheck),
+            )
+
     @OptIn(ExperimentalCoroutinesApi::class)
     override val premiumCardStateFlow: StateFlow<PremiumCard> =
         combine(
             authDiskSource.userStateFlow.map { it?.activeAccount },
-            billingRepository.isInAppBillingSupportedFlow,
+            combine(
+                billingRepository.isInAppBillingSupportedFlow,
+                isSelfHostedFlow,
+            ) { isInAppBillingSupported, isSelfHosted ->
+                isInAppBillingSupported && !isSelfHosted
+            },
             upgradeLifecycleStateFlow,
             authDiskSource.activeUserIdChangesFlow.flatMapLatest { userId ->
                 userId
@@ -143,7 +163,7 @@ class PremiumStateManagerImpl(
             vaultRepository.vaultDataStateFlow,
         ) {
                 account,
-                isInAppBillingSupported,
+                isInAppPurchaseAvailable,
                 lifecycle,
                 isUpgradeCardDismissed,
                 vaultDataState,
@@ -161,7 +181,7 @@ class PremiumStateManagerImpl(
                         clock = clock,
                     )
                     val itemCount = vaultDataState.activeVaultItemCount()
-                    val showCard = isInAppBillingSupported &&
+                    val showCard = isInAppPurchaseAvailable &&
                         isAccountOldEnough &&
                         itemCount >= PREMIUM_UPGRADE_MINIMUM_VAULT_ITEMS &&
                         !isUpgradeCardDismissed
@@ -177,20 +197,6 @@ class PremiumStateManagerImpl(
                 scope = unconfinedScope,
                 started = SharingStarted.Eagerly,
                 initialValue = PremiumCard.NONE,
-            )
-
-    override val isSelfHostedFlow: StateFlow<Boolean> =
-        combine(
-            environmentRepository.environmentStateFlow,
-            featureFlagManager.getFeatureFlagFlow(FlagKey.DebugDisableSelfHostPremiumCheck),
-        ) { environment, isDebugBypassEnabled ->
-            environment is Environment.SelfHosted && !isDebugBypassEnabled
-        }
-            .stateIn(
-                scope = unconfinedScope,
-                started = SharingStarted.Eagerly,
-                initialValue = environmentRepository.environment is Environment.SelfHosted &&
-                    !featureFlagManager.getFeatureFlag(FlagKey.DebugDisableSelfHostPremiumCheck),
             )
 
     /**
@@ -349,7 +355,7 @@ class PremiumStateManagerImpl(
     override val isSelfHosted: Boolean get() = isSelfHostedFlow.value
 
     override fun isInAppUpgradeAvailable(): Boolean =
-        billingRepository.isInAppBillingSupportedFlow.value
+        isSelfHosted || billingRepository.isInAppBillingSupportedFlow.value
 
     override val webVaultUpgradeToPremiumUrl: String
         get() = "${environmentRepository.environment.baseWebVaultUrlOrDefault}" +
