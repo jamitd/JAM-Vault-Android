@@ -14,12 +14,20 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
+import com.bitwarden.ui.R
 import com.bitwarden.ui.platform.base.util.mirrorIfRtl
 import com.bitwarden.ui.platform.base.util.standardHorizontalMargin
 import com.bitwarden.ui.platform.components.appbar.BitwardenTopAppBar
@@ -36,14 +44,13 @@ import com.bitwarden.ui.platform.theme.BitwardenTheme
 import java.time.Clock
 import java.time.Year
 
-private const val LICENSE_URL = "https://www.gnu.org/licenses/gpl-3.0.html"
 private const val APP_SOURCE_URL = "https://github.com/jamitd/JAM-Vault-Android"
 private const val SERVER_SOURCE_URL = "https://github.com/jamitd/JAM-Vault-Server"
 
 /**
  * Displays the "Appropriate Legal Notices" that section 5(d) of the GPL v3.0 asks for: the
  * copyright notices, the lack of warranty, the right to pass the app on under the license, and
- * where to read the license. It also says where to get the source code.
+ * the text of the license. It also says where to get the source code.
  *
  * Bitwarden's copyright notice must stay on this screen.
  */
@@ -82,6 +89,7 @@ private fun LegalNoticesContent(
     onLinkClick: (url: String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    var isLicenseShown by rememberSaveable { mutableStateOf(value = false) }
     Column(modifier = modifier.verticalScroll(state = rememberScrollState())) {
         Spacer(modifier = Modifier.height(height = 12.dp))
         Notice(
@@ -91,16 +99,33 @@ private fun LegalNoticesContent(
         Notice(text = stringResource(id = BitwardenString.this_software_comes_with_no_warranty))
         Notice(text = stringResource(id = BitwardenString.you_can_copy_change_and_share))
         Notice(text = stringResource(id = BitwardenString.you_can_get_the_source_code))
-        LinkRow(
+        BitwardenTextRow(
             text = stringResource(id = BitwardenString.read_the_gnu_general_public_license),
-            onClick = { onLinkClick(LICENSE_URL) },
-            cardStyle = CardStyle.Top(),
-            modifier = Modifier.testTag(tag = "ReadLicenseRow"),
-        )
+            onClick = { isLicenseShown = !isLicenseShown },
+            cardStyle = CardStyle.Full,
+            modifier = Modifier
+                .testTag(tag = "ReadLicenseRow")
+                .standardHorizontalMargin()
+                .fillMaxWidth(),
+        ) {
+            Icon(
+                painter = rememberVectorPainter(id = BitwardenDrawable.ic_chevron_down),
+                contentDescription = null,
+                tint = BitwardenTheme.colorScheme.icon.primary,
+                modifier = Modifier.rotate(degrees = if (isLicenseShown) 180f else 0f),
+            )
+        }
+        Spacer(modifier = Modifier.height(height = 16.dp))
+        if (isLicenseShown) {
+            Notice(
+                text = rememberLicenseText(),
+                modifier = Modifier.testTag(tag = "LicenseText"),
+            )
+        }
         LinkRow(
             text = stringResource(id = BitwardenString.source_code_for_this_app),
             onClick = { onLinkClick(APP_SOURCE_URL) },
-            cardStyle = CardStyle.Middle(),
+            cardStyle = CardStyle.Top(),
             modifier = Modifier.testTag(tag = "AppSourceCodeRow"),
         )
         LinkRow(
@@ -111,6 +136,14 @@ private fun LegalNoticesContent(
         )
         Spacer(modifier = Modifier.height(height = 16.dp))
         Spacer(modifier = Modifier.navigationBarsPadding())
+    }
+}
+
+@Composable
+private fun rememberLicenseText(): String {
+    val resources = LocalResources.current
+    return remember(resources) {
+        resources.openRawResource(R.raw.gpl_3_0).bufferedReader().use { it.readText() }
     }
 }
 

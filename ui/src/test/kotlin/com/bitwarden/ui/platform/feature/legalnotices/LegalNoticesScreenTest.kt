@@ -55,16 +55,29 @@ class LegalNoticesScreenTest : BaseComposeTest() {
     }
 
     @Test
-    fun `link rows should open the license and the source code`() {
+    fun `link rows should open the source code`() {
         mapOf(
-            "Read the GNU General Public License" to
-                "https://www.gnu.org/licenses/gpl-3.0.html",
             "Source code for this app" to "https://github.com/jamitd/JAM-Vault-Android",
             "Source code for the server" to "https://github.com/jamitd/JAM-Vault-Server",
         ).forEach { (label, url) ->
             composeTestRule.onNodeWithText(text = label).performScrollTo().performClick()
             verify(exactly = 1) { intentManager.launchUri(url.toUri()) }
         }
+    }
+
+    @Test
+    fun `license row should show and hide the full license text`() {
+        val licenseRow = composeTestRule
+            .onNodeWithText(text = "Read the GNU General Public License")
+        val licenseText = composeTestRule
+            .onNodeWithText(text = "END OF TERMS AND CONDITIONS", substring = true)
+        licenseText.assertDoesNotExist()
+
+        licenseRow.performScrollTo().performClick()
+        licenseText.assertExists()
+
+        licenseRow.performScrollTo().performClick()
+        licenseText.assertDoesNotExist()
     }
 
     @Test
