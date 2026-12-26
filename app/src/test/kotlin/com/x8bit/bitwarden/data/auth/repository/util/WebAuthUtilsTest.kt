@@ -40,6 +40,22 @@ class WebAuthUtilsTest : BaseRobolectricTest() {
     }
 
     @Test
+    fun `generateUriForWebAuth with custom scheme should send bitwarden as the deeplinkScheme`() {
+        val actualUri = generateUriForWebAuth(
+            baseUrl = "https://vault.jamitd.co.uk",
+            authTabData = AuthTabData.CustomScheme(
+                callbackUrl = "jamvault://webauthn-callback",
+            ),
+            data = JsonObject(emptyMap()),
+            headerText = "header",
+            buttonText = "button",
+            returnButtonText = "returnButton",
+        )
+        assertEquals("bitwarden", actualUri.getQueryParameter("deeplinkScheme"))
+        assertEquals("jamvault://webauthn-callback", actualUri.getQueryParameter("parent"))
+    }
+
+    @Test
     fun `getWebAuthResultOrNull should return null when data is null`() {
         val intent = mockk<Intent> {
             every { data } returns null

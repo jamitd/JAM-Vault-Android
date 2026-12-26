@@ -127,7 +127,7 @@ class EnvironmentExtensionsTest {
 
     @Test
     fun `appLinksScheme should return the correct scheme for US environment`() {
-        val expectedScheme = "jamvault"
+        val expectedScheme = "bitwarden"
 
         assertEquals(
             expectedScheme,
@@ -167,7 +167,7 @@ class EnvironmentExtensionsTest {
 
     @Test
     fun `appLinksScheme should return the correct scheme for custom environment`() {
-        val expectedScheme = "jamvault"
+        val expectedScheme = "bitwarden"
 
         assertEquals(
             expectedScheme,

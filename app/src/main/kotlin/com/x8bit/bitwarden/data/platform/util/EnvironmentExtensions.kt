@@ -58,14 +58,17 @@ private fun Environment.authTabData(
 }
 
 /**
- * Returns the scheme used for app-links within the app.
+ * Returns the deeplink scheme name sent to the server.
+ *
+ * The server only recognizes "bitwarden" and "https". It answers "bitwarden" by redirecting to the
+ * app's own `jamvault://` scheme, so this value must stay as it is.
  */
 val Environment.appLinksScheme: String
     get() = when (this) {
-        is Environment.Prod.Us -> "jamvault"
+        is Environment.Prod.Us -> "bitwarden"
         is Environment.Prod.Eu,
         is Environment.Prod.FedRamp,
             -> "https"
 
-        is Environment.SelfHosted -> if (this.isInternal) "https" else "jamvault"
+        is Environment.SelfHosted -> if (this.isInternal) "https" else "bitwarden"
     }
