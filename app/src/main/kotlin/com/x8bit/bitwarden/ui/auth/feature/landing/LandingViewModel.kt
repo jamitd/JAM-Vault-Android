@@ -3,6 +3,7 @@ package com.x8bit.bitwarden.ui.auth.feature.landing
 import android.os.Parcelable
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
+import com.bitwarden.core.data.manager.BuildInfoManager
 import com.bitwarden.core.data.manager.model.FlagKey
 import com.bitwarden.data.datasource.disk.model.ServerConfig
 import com.bitwarden.data.repository.ServerConfigRepository
@@ -45,6 +46,7 @@ class LandingViewModel @Inject constructor(
     private val authRepository: AuthRepository,
     private val vaultRepository: VaultRepository,
     private val environmentRepository: EnvironmentRepository,
+    buildInfoManager: BuildInfoManager,
     serverConfigRepository: ServerConfigRepository,
     snackbarRelayManager: SnackbarRelayManager<SnackbarRelay>,
     savedStateHandle: SavedStateHandle,
@@ -74,6 +76,7 @@ class LandingViewModel @Inject constructor(
                 ?.serverData
                 ?.settings
                 ?.disableUserRegistration == true,
+            version = buildInfoManager.versionData,
         )
     },
 ) {
@@ -142,6 +145,7 @@ class LandingViewModel @Inject constructor(
     override fun handleAction(action: LandingAction) {
         when (action) {
             is LandingAction.AppSettingsClick -> handleAppSettingsClick()
+            LandingAction.LegalNoticesClick -> handleLegalNoticesClick()
             is LandingAction.LockAccountClick -> handleLockAccountClicked(action)
             is LandingAction.LogoutAccountClick -> handleLogoutAccountClicked(action)
             is LandingAction.SwitchAccountClick -> handleSwitchAccountClicked(action)
@@ -174,6 +178,10 @@ class LandingViewModel @Inject constructor(
 
     private fun handleAppSettingsClick() {
         sendEvent(LandingEvent.NavigateToSettings)
+    }
+
+    private fun handleLegalNoticesClick() {
+        sendEvent(LandingEvent.NavigateToLegalNotices)
     }
 
     private fun handleLockAccountClicked(action: LandingAction.LockAccountClick) {
@@ -338,6 +346,7 @@ data class LandingState(
     val accountSummaries: ImmutableList<AccountSummary>,
     val isFedRampEnabled: Boolean,
     val disableCreateAccount: Boolean,
+    val version: String,
 ) : Parcelable {
     /**
      * The selectable environments. JAM Vault has a single hosted server, so the EU and FedRAMP
@@ -399,6 +408,11 @@ sealed class LandingEvent {
     data object NavigateToSettings : LandingEvent()
 
     /**
+     * Navigates to the legal notices screen.
+     */
+    data object NavigateToLegalNotices : LandingEvent()
+
+    /**
      * Navigates to the Login screen with the given email address and region label.
      */
     data class NavigateToLogin(
@@ -426,6 +440,11 @@ sealed class LandingAction {
      * Indicates that the app settings button has been clicked.
      */
     data object AppSettingsClick : LandingAction()
+
+    /**
+     * Indicates that the legal notices button has been clicked.
+     */
+    data object LegalNoticesClick : LandingAction()
 
     /**
      * Indicates the user has clicked on the given [accountSummary] information in order to lock

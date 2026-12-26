@@ -148,6 +148,15 @@ class AboutViewModelTest : BaseViewModelTest() {
     }
 
     @Test
+    fun `on LegalNoticesClick should emit NavigateToLegalNotices`() = runTest {
+        val viewModel = createViewModel(DEFAULT_ABOUT_STATE)
+        viewModel.eventFlow.test {
+            viewModel.trySendAction(AboutAction.LegalNoticesClick)
+            assertEquals(AboutEvent.NavigateToLegalNotices, awaitItem())
+        }
+    }
+
+    @Test
     fun `on HelpCenterClick should emit NavigateToHelpCenter`() = runTest {
         val viewModel = createViewModel(DEFAULT_ABOUT_STATE)
         viewModel.eventFlow.test {

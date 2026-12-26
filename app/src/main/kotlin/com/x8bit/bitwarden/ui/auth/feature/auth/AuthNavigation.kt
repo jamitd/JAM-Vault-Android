@@ -43,6 +43,8 @@ import com.x8bit.bitwarden.ui.auth.feature.vaultunlock.vaultUnlockDestination
 import com.x8bit.bitwarden.ui.auth.feature.welcome.welcomeDestination
 import com.x8bit.bitwarden.ui.platform.feature.rootnav.RootNavGraph
 import com.x8bit.bitwarden.ui.platform.feature.settings.navigateToPreAuthSettings
+import com.x8bit.bitwarden.ui.platform.feature.settings.legalnotices.authLegalNoticesDestination
+import com.x8bit.bitwarden.ui.platform.feature.settings.legalnotices.navigateToAuthLegalNotices
 import com.x8bit.bitwarden.ui.platform.feature.settings.preAuthSettingsDestination
 
 /**
@@ -116,7 +118,9 @@ private fun EntryProviderScope<AuthGraph>.authDestinations(
         onNavigateToEnvironment = { navigationController.navigateToEnvironment() },
         onNavigateToStartRegistration = { navigationController.navigateToStartRegistration() },
         onNavigateToPreAuthSettings = { navigationController.navigateToPreAuthSettings() },
+        onNavigateToLegalNotices = { navigationController.navigateToAuthLegalNotices() },
     )
+    authLegalNoticesDestination(onNavigateBack = { navigationController.navigateBack() })
     welcomeDestination(
         onNavigateToLogin = { navigationController.navigateToLanding() },
         onNavigateToStartRegistration = { navigationController.navigateToStartRegistration() },

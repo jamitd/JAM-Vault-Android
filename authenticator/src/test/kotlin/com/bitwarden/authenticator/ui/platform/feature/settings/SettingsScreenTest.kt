@@ -45,6 +45,7 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
     private var onNavigateToTutorialCalled = false
     private var onNavigateToExportCalled = false
     private var onNavigateToImportCalled = false
+    private var onNavigateToLegalNoticesCalled = false
 
     private val mutableStateFlow = MutableStateFlow(DEFAULT_STATE)
     private val mutableEventFlow = bufferedMutableSharedFlow<SettingsEvent>()
@@ -71,6 +72,7 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
                 onNavigateToTutorial = { onNavigateToTutorialCalled = true },
                 onNavigateToExport = { onNavigateToExportCalled = true },
                 onNavigateToImport = { onNavigateToImportCalled = true },
+                onNavigateToLegalNotices = { onNavigateToLegalNoticesCalled = true },
             )
         }
     }
@@ -91,6 +93,20 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
     fun `NavigateToImport event should invoke onNavigateToImport`() {
         mutableEventFlow.tryEmit(SettingsEvent.NavigateToImport)
         assertTrue(onNavigateToImportCalled)
+    }
+
+    @Test
+    fun `NavigateToLegalNotices event should invoke onNavigateToLegalNotices`() {
+        mutableEventFlow.tryEmit(SettingsEvent.NavigateToLegalNotices)
+        assertTrue(onNavigateToLegalNoticesCalled)
+    }
+
+    @Test
+    fun `on legal notices click should send LegalNoticesClick`() {
+        composeTestRule.onNodeWithText("Legal notices").performScrollTo().performClick()
+        verify {
+            viewModel.trySendAction(SettingsAction.AboutClick.LegalNoticesClick)
+        }
     }
 
     @Test

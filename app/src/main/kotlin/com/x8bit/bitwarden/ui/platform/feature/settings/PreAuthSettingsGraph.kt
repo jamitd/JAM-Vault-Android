@@ -44,4 +44,10 @@ sealed class PreAuthSettingsGraph : NavKey {
      */
     @Serializable
     data object RecordedLogsRoute : PreAuthSettingsGraph()
+
+    /**
+     * The type-safe route for the legal notices screen.
+     */
+    @Serializable
+    data object LegalNoticesRoute : PreAuthSettingsGraph()
 }

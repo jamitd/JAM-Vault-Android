@@ -66,6 +66,7 @@ fun LandingScreen(
     onNavigateToEnvironment: () -> Unit,
     onNavigateToStartRegistration: () -> Unit,
     onNavigateToPreAuthSettings: () -> Unit,
+    onNavigateToLegalNotices: () -> Unit,
     viewModel: LandingViewModel = hiltViewModel(),
 ) {
     val state by viewModel.stateFlow.collectAsStateWithLifecycle()
@@ -76,6 +77,7 @@ fun LandingScreen(
             LandingEvent.NavigateToEnvironment -> onNavigateToEnvironment()
             LandingEvent.NavigateToStartRegistration -> onNavigateToStartRegistration()
             LandingEvent.NavigateToSettings -> onNavigateToPreAuthSettings()
+            LandingEvent.NavigateToLegalNotices -> onNavigateToLegalNotices()
             is LandingEvent.ShowSnackbar -> snackbarHostState.showSnackbar(event.data)
         }
     }
@@ -171,6 +173,7 @@ fun LandingScreen(
             onContinueClick = { viewModel.trySendAction(LandingAction.ContinueButtonClick) },
             onCreateAccountClick = { viewModel.trySendAction(LandingAction.CreateAccountClick) },
             onAppSettingsClick = { viewModel.trySendAction(LandingAction.AppSettingsClick) },
+            onLegalNoticesClick = { viewModel.trySendAction(LandingAction.LegalNoticesClick) },
         )
     }
 }
@@ -185,6 +188,7 @@ private fun LandingScreenContent(
     onContinueClick: () -> Unit,
     onCreateAccountClick: () -> Unit,
     onAppSettingsClick: () -> Unit,
+    onLegalNoticesClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     Column(
@@ -312,7 +316,49 @@ private fun LandingScreenContent(
                 .fillMaxWidth(),
         )
 
+        LegalFooter(
+            version = state.version,
+            onLegalNoticesClick = onLegalNoticesClick,
+            modifier = Modifier
+                .standardHorizontalMargin()
+                .fillMaxWidth(),
+        )
+
         Spacer(modifier = Modifier.height(height = 12.dp))
         Spacer(modifier = Modifier.navigationBarsPadding())
+    }
+}
+
+@Composable
+private fun LegalFooter(
+    version: String,
+    onLegalNoticesClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
+        modifier = modifier,
+    ) {
+        Row(
+            horizontalArrangement = Arrangement.Center,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(
+                text = "JAM IT & Design Ltd ·",
+                style = BitwardenTheme.typography.bodyMedium,
+                color = BitwardenTheme.colorScheme.text.secondary,
+            )
+            BitwardenTextButton(
+                label = stringResource(id = BitwardenString.legal_notices),
+                onClick = onLegalNoticesClick,
+                modifier = Modifier.testTag("LegalNoticesButton"),
+            )
+        }
+        Text(
+            text = version,
+            style = BitwardenTheme.typography.bodySmall,
+            color = BitwardenTheme.colorScheme.text.secondary,
+            modifier = Modifier.testTag("VersionLabel"),
+        )
     }
 }

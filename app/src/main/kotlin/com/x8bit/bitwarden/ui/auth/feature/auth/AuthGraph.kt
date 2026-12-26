@@ -146,4 +146,10 @@ sealed class AuthGraph : NavKey {
      */
     @Serializable
     data object PreAuthSettingsRoute : AuthGraph()
+
+    /**
+     * The type-safe route for the legal notices screen.
+     */
+    @Serializable
+    data object LegalNoticesRoute : AuthGraph()
 }

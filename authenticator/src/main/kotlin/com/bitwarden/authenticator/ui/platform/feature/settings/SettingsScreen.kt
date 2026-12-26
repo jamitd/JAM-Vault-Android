@@ -90,6 +90,7 @@ fun SettingsScreen(
     onNavigateToTutorial: () -> Unit,
     onNavigateToExport: () -> Unit,
     onNavigateToImport: () -> Unit,
+    onNavigateToLegalNotices: () -> Unit,
 ) {
     val state by viewModel.stateFlow.collectAsStateWithLifecycle()
     val snackbarState = rememberBitwardenSnackbarHostState()
@@ -102,6 +103,7 @@ fun SettingsScreen(
             SettingsEvent.NavigateToTutorial -> onNavigateToTutorial()
             SettingsEvent.NavigateToExport -> onNavigateToExport()
             SettingsEvent.NavigateToImport -> onNavigateToImport()
+            SettingsEvent.NavigateToLegalNotices -> onNavigateToLegalNotices()
             SettingsEvent.NavigateToBackup -> {
                 intentManager.launchUri(
                     uri = "https://support.google.com/android/answer/2819582".toUri(),
@@ -248,6 +250,9 @@ fun SettingsScreen(
                 },
                 onPrivacyPolicyClick = {
                     viewModel.trySendAction(SettingsAction.AboutClick.PrivacyPolicyClick)
+                },
+                onLegalNoticesClick = {
+                    viewModel.trySendAction(SettingsAction.AboutClick.LegalNoticesClick)
                 },
                 onVersionClick = {
                     viewModel.trySendAction(SettingsAction.AboutClick.VersionClick)
@@ -647,6 +652,7 @@ private fun ColumnScope.AboutSettings(
     state: SettingsState,
     onSubmitCrashLogsCheckedChange: (Boolean) -> Unit,
     onPrivacyPolicyClick: () -> Unit,
+    onLegalNoticesClick: () -> Unit,
     onVersionClick: () -> Unit,
 ) {
     BitwardenListHeaderText(
@@ -677,6 +683,14 @@ private fun ColumnScope.AboutSettings(
             id = BitwardenString.privacy_policy_description_long,
         ),
         cardStyle = CardStyle.Middle(),
+    )
+    BitwardenPushRow(
+        text = stringResource(id = BitwardenString.legal_notices),
+        onClick = onLegalNoticesClick,
+        cardStyle = CardStyle.Middle(),
+        modifier = Modifier
+            .standardHorizontalMargin()
+            .testTag("LegalNotices"),
     )
     CopyRow(
         text = state.version,
