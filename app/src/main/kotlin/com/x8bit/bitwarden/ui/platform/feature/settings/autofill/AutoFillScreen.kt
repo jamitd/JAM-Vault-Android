@@ -135,17 +135,17 @@ fun AutoFillScreen(
 
             AutoFillEvent.NavigateToFillAssistHelp -> {
                 intentManager.launchUri(
-                    "https://bitwarden.com/help/fill-assist/".toUri(),
+                    "https://jamitd.co.uk/help/fill-assist/".toUri(),
                 )
             }
 
             AutoFillEvent.NavigateToLearnMore -> {
-                intentManager.launchUri("https://bitwarden.com/help/uri-match-detection/".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/uri-match-detection/".toUri())
             }
 
             AutoFillEvent.NavigateToAutofillHelp -> {
                 intentManager.launchUri(
-                    uri = "https://bitwarden.com/help/auto-fill-android-troubleshooting/".toUri(),
+                    uri = "https://jamitd.co.uk/help/auto-fill-android-troubleshooting/".toUri(),
                 )
             }
         }

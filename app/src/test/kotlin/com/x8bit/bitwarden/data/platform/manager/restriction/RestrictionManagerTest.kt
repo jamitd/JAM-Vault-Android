@@ -64,7 +64,7 @@ class RestrictionManagerTest {
     fun `initialize with baseEnvironmentUrl bundle data matching the current US environment should set the environment to US`() {
         every {
             restrictionsManager.applicationRestrictions
-        } returns mockBundle("baseEnvironmentUrl" to "https://vault.bitwarden.com")
+        } returns mockBundle("baseEnvironmentUrl" to "https://vault.jamitd.co.uk")
 
         restrictionManager.initialize()
 
@@ -77,7 +77,7 @@ class RestrictionManagerTest {
     @Suppress("MaxLineLength")
     @Test
     fun `initialize with baseEnvironmentUrl bundle data not matching the current US environment should set the environment to self-hosted`() {
-        val baseUrl = "https://other.bitwarden.com"
+        val baseUrl = "https://other.jamitd.co.uk"
         every {
             restrictionsManager.applicationRestrictions
         } returns mockBundle("baseEnvironmentUrl" to baseUrl)

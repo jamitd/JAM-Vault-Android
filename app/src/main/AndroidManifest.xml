@@ -23,12 +23,12 @@
     Note that each build type uses a different value for knownCerts.
 
     This in effect means that the only application that can connect to the debug/release/etc
-    variant AuthenticatorBridgeService is the debug/release/etc variant Bitwarden Authenticator
+    variant AuthenticatorBridgeService is the debug/release/etc variant JAM Vault Authenticator
     app. -->
     <permission
         android:name="${applicationId}.permission.AUTHENTICATOR_BRIDGE_SERVICE"
         android:knownCerts="@array/known_authenticator_app_certs"
-        android:label="Bitwarden Bridge"
+        android:label="JAM Vault Bridge"
         android:protectionLevel="signature|knownSigner"
         tools:targetApi="s" />
 
@@ -81,10 +81,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data android:scheme="https" />
-                <data android:host="*.bitwarden.com" />
-                <data android:host="*.bitwarden.eu" />
-                <data android:host="*.bitwarden.pw" />
-                <data android:host="*.bitwarden-gov.com" />
+                <data android:host="vault.jamitd.co.uk" />
                 <data android:pathPattern="/redirect-connector.*" />
             </intent-filter>
             <intent-filter>
@@ -99,7 +96,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
-                <data android:scheme="bitwarden" />
+                <data android:scheme="jamvault" />
             </intent-filter>
             <!-- Handle Credential Exchange transfer requests -->
             <intent-filter
@@ -170,10 +167,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <data android:scheme="https" />
-                <data android:host="bitwarden.com" />
-                <data android:host="bitwarden.eu" />
-                <data android:host="bitwarden.pw" />
-                <data android:host="bitwarden-gov.com" />
+                <data android:host="jamitd.co.uk" />
                 <data android:pathPattern="/duo-callback" />
                 <data android:pathPattern="/sso-callback" />
                 <data android:pathPattern="/webauthn-callback" />
@@ -186,7 +180,7 @@
 
                 <data
                     android:host="duo-callback"
-                    android:scheme="bitwarden" />
+                    android:scheme="jamvault" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
@@ -196,7 +190,7 @@
 
                 <data
                     android:host="sso-callback"
-                    android:scheme="bitwarden" />
+                    android:scheme="jamvault" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
@@ -206,7 +200,7 @@
 
                 <data
                     android:host="webauthn-callback"
-                    android:scheme="bitwarden" />
+                    android:scheme="jamvault" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
@@ -216,7 +210,7 @@
 
                 <data
                     android:host="sso-cookie-vendor"
-                    android:scheme="bitwarden" />
+                    android:scheme="jamvault" />
             </intent-filter>
         </activity>
 

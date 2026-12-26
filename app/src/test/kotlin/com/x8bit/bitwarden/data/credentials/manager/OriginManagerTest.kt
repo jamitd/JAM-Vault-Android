@@ -244,11 +244,11 @@ class OriginManagerTest {
         }
 }
 
-private const val DEFAULT_PACKAGE_NAME = "com.x8bit.bitwarden"
+private const val DEFAULT_PACKAGE_NAME = "uk.co.jamitd.jamvault"
 private const val DEFAULT_APP_SIGNATURE = "0987654321ABCDEF"
 private const val DEFAULT_CERT_FINGERPRINT = "30:39:38:37:36:35:34:33:32:31:41:42:43:44:45:46"
-private const val DEFAULT_ORIGIN = "bitwarden.com"
-private const val DEFAULT_RELYING_PARTY_ID = "www.bitwarden.com"
+private const val DEFAULT_ORIGIN = "jamitd.co.uk"
+private const val DEFAULT_RELYING_PARTY_ID = "www.jamitd.co.uk"
 private const val GOOGLE_ALLOW_LIST_FILENAME = "fido2_privileged_google.json"
 private const val COMMUNITY_ALLOW_LIST_FILENAME = "fido2_privileged_community.json"
 private const val DEFAULT_ALLOW_LIST = """
@@ -257,7 +257,7 @@ private const val DEFAULT_ALLOW_LIST = """
     {
       "type": "android",
       "info": {
-        "package_name": "com.x8bit.bitwarden",
+        "package_name": "uk.co.jamitd.jamvault",
         "signatures": [
           {
             "build": "release",

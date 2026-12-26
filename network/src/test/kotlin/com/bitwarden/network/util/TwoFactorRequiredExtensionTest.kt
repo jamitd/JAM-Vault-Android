@@ -37,14 +37,14 @@ class TwoFactorRequiredExtensionTest {
         val subject = GetTokenResponseJson.TwoFactorRequired(
             authMethodsData = mapOf(
                 TwoFactorAuthMethod.DUO to JsonObject(
-                    mapOf("AuthUrl" to JsonPrimitive("Bitwarden")),
+                    mapOf("AuthUrl" to JsonPrimitive("JAM Vault")),
                 ),
                 TwoFactorAuthMethod.AUTHENTICATOR_APP to JsonObject(mapOf("AuthUrl" to JsonNull)),
             ),
             ssoToken = null,
             twoFactorProviders = null,
         )
-        assertEquals("Bitwarden", subject.twoFactorDuoAuthUrl)
+        assertEquals("JAM Vault", subject.twoFactorDuoAuthUrl)
     }
 
     @Test
@@ -52,14 +52,14 @@ class TwoFactorRequiredExtensionTest {
         val subject = GetTokenResponseJson.TwoFactorRequired(
             authMethodsData = mapOf(
                 TwoFactorAuthMethod.DUO_ORGANIZATION to JsonObject(
-                    mapOf("AuthUrl" to JsonPrimitive("Bitwarden")),
+                    mapOf("AuthUrl" to JsonPrimitive("JAM Vault")),
                 ),
                 TwoFactorAuthMethod.AUTHENTICATOR_APP to JsonObject(mapOf("AuthUrl" to JsonNull)),
             ),
             ssoToken = null,
             twoFactorProviders = null,
         )
-        assertEquals("Bitwarden", subject.twoFactorDuoAuthUrl)
+        assertEquals("JAM Vault", subject.twoFactorDuoAuthUrl)
     }
 
     @Test
@@ -118,7 +118,7 @@ class TwoFactorRequiredExtensionTest {
 
     @Test
     fun `twoFactorDuoAuthUrl returns the expected value for DUO`() {
-        val authUrl = "vault.bitwarden.com"
+        val authUrl = "vault.jamitd.co.uk"
         val subject = GetTokenResponseJson.TwoFactorRequired(
             authMethodsData = mapOf(
                 TwoFactorAuthMethod.DUO to JsonObject(
@@ -133,7 +133,7 @@ class TwoFactorRequiredExtensionTest {
 
     @Test
     fun `twoFactorDuoAuthUrl returns the expected value for DUO_ORGANIZATION`() {
-        val authUrl = "vault.bitwarden.com"
+        val authUrl = "vault.jamitd.co.uk"
         val subject = GetTokenResponseJson.TwoFactorRequired(
             authMethodsData = mapOf(
                 TwoFactorAuthMethod.DUO_ORGANIZATION to JsonObject(

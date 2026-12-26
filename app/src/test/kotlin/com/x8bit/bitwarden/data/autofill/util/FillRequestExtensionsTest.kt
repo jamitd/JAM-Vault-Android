@@ -65,7 +65,7 @@ class FillRequestExtensionsTest {
         // Setup
         val autofillAppInfo = AutofillAppInfo(
             context = mockk(),
-            packageName = "com.x8bit.bitwarden",
+            packageName = "uk.co.jamitd.jamvault",
             sdkInt = 17,
         )
 
@@ -84,7 +84,7 @@ class FillRequestExtensionsTest {
         // Setup
         val autofillAppInfo = AutofillAppInfo(
             context = mockk(),
-            packageName = "com.x8bit.bitwarden",
+            packageName = "uk.co.jamitd.jamvault",
             sdkInt = 34,
         )
         val expected = expectedInlinePresentationSpecs
@@ -136,7 +136,7 @@ class FillRequestExtensionsTest {
         // Setup
         val autofillAppInfo = AutofillAppInfo(
             context = mockk(),
-            packageName = "com.x8bit.bitwarden",
+            packageName = "uk.co.jamitd.jamvault",
             sdkInt = 17,
         )
         val expected = 0
@@ -156,7 +156,7 @@ class FillRequestExtensionsTest {
         // Setup
         val autofillAppInfo = AutofillAppInfo(
             context = mockk(),
-            packageName = "com.x8bit.bitwarden",
+            packageName = "uk.co.jamitd.jamvault",
             sdkInt = 34,
         )
         val expected = MAX_INLINE_SUGGESTIONS_COUNT
@@ -173,4 +173,4 @@ class FillRequestExtensionsTest {
 }
 
 private const val MAX_INLINE_SUGGESTIONS_COUNT: Int = 42
-private const val PACKAGE_NAME: String = "com.x8bit.bitwarden"
+private const val PACKAGE_NAME: String = "uk.co.jamitd.jamvault"

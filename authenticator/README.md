@@ -1,12 +1,6 @@
-[![Github Workflow build on main](https://github.com/bitwarden/authenticator-android/actions/workflows/build-authenticator.yml/badge.svg?branch=main)](https://github.com/bitwarden/authenticator-android/actions/workflows/build-authenticator.yml?query=branch:main)
+# JAM Vault Authenticator Android App
 
-# Bitwarden Authenticator Android App
-
-<a href="https://play.google.com/store/apps/details?id=com.bitwarden.authenticator" target="_blank"><img alt="Get it on Google Play" src="https://imgur.com/YQzmZi9.png" width="153" height="46"></a>
-
-Bitwarden Authenticator allows you easily store and generate two-factor authentication codes on your device. The Bitwarden Authenticator Android application is written in Kotlin.
-
-<img src="https://raw.githubusercontent.com/bitwarden/brand/master/screenshots/authenticator-android-codes.png" alt="" width="325" height="650" />
+JAM Vault Authenticator allows you easily store and generate two-factor authentication codes on your device. The JAM Vault Authenticator Android application is written in Kotlin.
 
 ## Compatibility
 
@@ -17,11 +11,10 @@ Bitwarden Authenticator allows you easily store and generate two-factor authenti
 
 ## Setup
 
-
 1. Clone the repository:
 
     ```sh
-    $ git clone https://github.com/bitwarden/authenticator-android
+    $ git clone https://github.com/jamitd/JAM-Vault-Android
     ```
 
 2. Create a `user.properties` file in the root directory of the project and add the following properties:

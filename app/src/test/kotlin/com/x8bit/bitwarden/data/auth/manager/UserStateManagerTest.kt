@@ -367,8 +367,8 @@ private val FIXED_CLOCK: Clock = Clock.fixed(
     ZoneOffset.UTC,
 )
 
-private const val EMAIL_1 = "test@bitwarden.com"
-private const val EMAIL_2 = "test2@bitwarden.com"
+private const val EMAIL_1 = "test@jamitd.co.uk"
+private const val EMAIL_2 = "test2@jamitd.co.uk"
 private const val USER_ID_1 = "2a135b23-e1fb-42c9-bec3-573857bc8181"
 private const val USER_ID_2 = "b9d32ec0-6497-4582-9798-b350f53bfa02"
 
@@ -401,7 +401,7 @@ private val PROFILE_1 = AccountJson.Profile(
     userId = USER_ID_1,
     email = EMAIL_1,
     isEmailVerified = true,
-    name = "Bitwarden Tester",
+    name = "JAM Vault Tester",
     hasPremiumPersonally = false,
     hasPremiumFromOrganization = null,
     stamp = null,
@@ -428,7 +428,7 @@ private val ACCOUNT_2 = AccountJson(
         userId = USER_ID_2,
         email = EMAIL_2,
         isEmailVerified = true,
-        name = "Bitwarden Tester 2",
+        name = "JAM Vault Tester 2",
         hasPremiumPersonally = false,
         hasPremiumFromOrganization = null,
         stamp = null,

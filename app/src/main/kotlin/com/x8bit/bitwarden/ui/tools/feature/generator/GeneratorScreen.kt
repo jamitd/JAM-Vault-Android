@@ -176,7 +176,7 @@ fun GeneratorScreen(
 
             is GeneratorEvent.NavigateToTooltip -> {
                 intentManager.launchUri(
-                    "https://bitwarden.com/help/generator/#username-types".toUri(),
+                    "https://jamitd.co.uk/help/generator/#username-types".toUri(),
                 )
             }
 

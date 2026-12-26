@@ -111,7 +111,7 @@ class QrCodeScanViewModel @Inject constructor(
         }
     }
 
-    // For more information: https://bitwarden.com/help/authenticator-keys/#support-for-more-parameters
+    // For more information: https://jamitd.co.uk/help/authenticator-keys/#support-for-more-parameters
     private fun handleTotpUriReceive(scannedCode: String) {
         scannedCode
             .getTotpDataOrNull()

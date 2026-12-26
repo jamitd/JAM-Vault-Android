@@ -191,7 +191,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
         mutableEventFlow.tryEmit(VaultAddEditEvent.NavigateToTooltipUri)
         verify {
             intentManager.launchUri(
-                "https://bitwarden.com/help/managing-items/#protect-individual-items".toUri(),
+                "https://jamitd.co.uk/help/managing-items/#protect-individual-items".toUri(),
             )
         }
     }
@@ -209,7 +209,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
         mutableEventFlow.tryEmit(VaultAddEditEvent.NavigateToAuthenticatorKeyTooltipUri)
         verify {
             intentManager.launchUri(
-                "https://bitwarden.com/help/integrated-authenticator".toUri(),
+                "https://jamitd.co.uk/help/integrated-authenticator".toUri(),
             )
         }
     }
@@ -305,7 +305,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
     @Suppress("MaxLineLength")
     @Test
     fun `on NavigateToGeneratorModal event in username mode should invoke NavigateToGeneratorModal with Username Generator Mode `() {
-        val website = "bitwarden.com"
+        val website = "jamitd.co.uk"
         mutableEventFlow.tryEmit(
             VaultAddEditEvent.NavigateToGeneratorModal(
                 generatorMode = GeneratorMode.Modal.Username(website),
@@ -669,7 +669,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
         )
 
         composeTestRule
-            .onAllNodesWithText("Bitwarden Autofill Service")
+            .onAllNodesWithText("JAM Vault Autofill Service")
             .filterToOne(hasAnyAncestor(isDialog()))
             .assertIsDisplayed()
 
@@ -1601,7 +1601,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
     @Test
     fun `in ItemType_Login desktop apps footer should display according to state`() {
         composeTestRule.assertScrollableNodeDoesNotExist(
-            text = "Desktop app autofill can only be used on the Bitwarden desktop app. Learn more",
+            text = "Desktop app autofill can only be used on the JAM Vault desktop app. Learn more",
         )
 
         mutableStateFlow.update { currentState ->
@@ -1625,7 +1625,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
 
         composeTestRule
             .onNodeWithTextAfterScroll(
-                text = "Desktop app autofill can only be used on the Bitwarden desktop app." +
+                text = "Desktop app autofill can only be used on the JAM Vault desktop app." +
                     " Learn more",
             )
             .assertIsDisplayed()
@@ -1655,7 +1655,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
 
         composeTestRule
             .onNodeWithTextAfterScroll(
-                text = "Desktop app autofill can only be used on the Bitwarden desktop app." +
+                text = "Desktop app autofill can only be used on the JAM Vault desktop app." +
                     " Learn more",
             )
             .performCustomAccessibilityAction(label = "Learn more, External link")
@@ -5478,7 +5478,7 @@ class VaultAddEditScreenTest : BitwardenComposeTest() {
     fun `on NavigateToLearnMore should call launchUri`() {
         mutableEventFlow.tryEmit(VaultAddEditEvent.NavigateToLearnMore)
         verify(exactly = 1) {
-            intentManager.launchUri(uri = "https://bitwarden.com/help/uri-match-detection/".toUri())
+            intentManager.launchUri(uri = "https://jamitd.co.uk/help/uri-match-detection/".toUri())
         }
     }
 

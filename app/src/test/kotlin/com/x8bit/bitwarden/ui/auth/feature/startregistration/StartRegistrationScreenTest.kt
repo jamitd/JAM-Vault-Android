@@ -120,7 +120,7 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
     fun `NavigateToPrivacyPolicy event should invoke intent manager`() {
         mutableEventFlow.tryEmit(StartRegistrationEvent.NavigateToPrivacyPolicy)
         verify {
-            intentManager.launchUri("https://bitwarden.com/privacy/".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/privacy/".toUri())
         }
     }
 
@@ -128,7 +128,7 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
     fun `NavigateToTerms event should invoke intent manager`() {
         mutableEventFlow.tryEmit(StartRegistrationEvent.NavigateToTerms)
         verify {
-            intentManager.launchUri("https://bitwarden.com/terms/".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/terms/".toUri())
         }
     }
 
@@ -136,7 +136,7 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
     fun `NavigateToUnsubscribe event should invoke intent manager`() {
         mutableEventFlow.tryEmit(StartRegistrationEvent.NavigateToUnsubscribe)
         verify {
-            intentManager.launchUri("https://bitwarden.com/email-preferences/".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/email-preferences/".toUri())
         }
     }
 
@@ -198,7 +198,7 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
 
         verify {
             intentManager.launchUri(
-                uri = "https://bitwarden.com/help/server-geographies/".toUri(),
+                uri = "https://jamitd.co.uk/help/server-geographies/".toUri(),
             )
         }
     }
@@ -250,7 +250,7 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
     fun `when unsubscribe custom action invoked should send UnsubscribeMarketingEmailsClick`() {
         composeTestRule
             .onNodeWithText(
-                text = "Get emails from Bitwarden for announcements, advice, and " +
+                text = "Get emails from JAM Vault for announcements, advice, and " +
                     "research opportunities. Unsubscribe at any time.",
             )
             .performCustomAccessibilityAction("Unsubscribe")

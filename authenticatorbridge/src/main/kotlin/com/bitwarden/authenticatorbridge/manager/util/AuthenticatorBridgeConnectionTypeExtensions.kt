@@ -7,6 +7,6 @@ import com.bitwarden.authenticatorbridge.manager.model.AuthenticatorBridgeConnec
  */
 internal fun AuthenticatorBridgeConnectionType.toPackageName() =
     when (this) {
-        AuthenticatorBridgeConnectionType.RELEASE -> "com.x8bit.bitwarden"
-        AuthenticatorBridgeConnectionType.DEV -> "com.x8bit.bitwarden.dev"
+        AuthenticatorBridgeConnectionType.RELEASE -> "uk.co.jamitd.jamvault"
+        AuthenticatorBridgeConnectionType.DEV -> "uk.co.jamitd.jamvault.dev"
     }

@@ -14,7 +14,7 @@ fun IntentManager.startBitwardenAccountSettings() {
     startActivity(
         Intent(
             Intent.ACTION_VIEW,
-            "bitwarden://settings/account_security".toUri(),
+            "jamvault://settings/account_security".toUri(),
         ).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         },

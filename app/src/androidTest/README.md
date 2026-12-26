@@ -33,11 +33,11 @@ new screen needs a `ScreenTags` entry and the tag on its root before a robot can
 
 ## Cross-app tests
 
-`CredentialManagerTest` drives flows that leave Bitwarden: the `:testharness` app asks for a
-password or passkey, the system picker offers Bitwarden, and the harness shows what it received.
-These tests drive Bitwarden with UiAutomator (`UiAutomatorE2eTest`) rather than `BaseE2eTest`: a
-Compose test rule in Bitwarden's process stops the app's other activities from drawing, so the
-credential flow never renders. They set Bitwarden as the credential provider and restore the
+`CredentialManagerTest` drives flows that leave JAM Vault: the `:testharness` app asks for a
+password or passkey, the system picker offers JAM Vault, and the harness shows what it received.
+These tests drive JAM Vault with UiAutomator (`UiAutomatorE2eTest`) rather than `BaseE2eTest`: a
+Compose test rule in JAM Vault's process stops the app's other activities from drawing, so the
+credential flow never renders. They set JAM Vault as the credential provider and restore the
 device's setting afterwards.
 
 ## Requirements

@@ -340,12 +340,13 @@ data class LandingState(
     val disableCreateAccount: Boolean,
 ) : Parcelable {
     /**
-     * The selectable environments.
+     * The selectable environments. JAM Vault has a single hosted server, so the EU and FedRAMP
+     * regions are never offered.
      */
     val environmentTypeOptions: ImmutableList<Environment.Type>
         get() = Environment.Type
             .entries
-            .filterNot { it == Environment.Type.FED_RAMP && !isFedRampEnabled }
+            .filterNot { it == Environment.Type.EU || it == Environment.Type.FED_RAMP }
             .toImmutableList()
 
     /**

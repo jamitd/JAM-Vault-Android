@@ -3,7 +3,7 @@ package com.x8bit.bitwarden.e2e.config
 import android.net.Uri
 import androidx.test.platform.app.InstrumentationRegistry
 
-private val PRODUCTION_DOMAINS = listOf("bitwarden.com", "bitwarden.eu")
+private val PRODUCTION_DOMAINS = listOf("jamitd.co.uk", "bitwarden.eu")
 
 /**
  * Environment settings for end-to-end tests, read from instrumentation arguments

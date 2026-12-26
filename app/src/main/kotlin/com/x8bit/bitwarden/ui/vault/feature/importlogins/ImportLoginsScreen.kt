@@ -63,7 +63,7 @@ import com.x8bit.bitwarden.ui.vault.feature.importlogins.handlers.ImportLoginHan
 import com.x8bit.bitwarden.ui.vault.feature.importlogins.handlers.rememberImportLoginHandler
 import kotlinx.collections.immutable.persistentListOf
 
-private const val IMPORT_HELP_URL = "https://bitwarden.com/help/import-data/"
+private const val IMPORT_HELP_URL = "https://jamitd.co.uk/help/import-data/"
 
 /**
  * Top level component for the import logins screen.
@@ -561,13 +561,13 @@ private class ImportLoginsDialogContentPreviewProvider :
                 dialogState = ImportLoginsState.DialogState.GetStarted,
                 viewState = ImportLoginsState.ViewState.InitialContent,
                 showBottomSheet = false,
-                currentWebVaultUrl = "vault.bitwarden.com",
+                currentWebVaultUrl = "vault.jamitd.co.uk",
             ),
             ImportLoginsState(
                 dialogState = ImportLoginsState.DialogState.ImportLater,
                 viewState = ImportLoginsState.ViewState.InitialContent,
                 showBottomSheet = false,
-                currentWebVaultUrl = "vault.bitwarden.com",
+                currentWebVaultUrl = "vault.jamitd.co.uk",
             ),
         )
 }

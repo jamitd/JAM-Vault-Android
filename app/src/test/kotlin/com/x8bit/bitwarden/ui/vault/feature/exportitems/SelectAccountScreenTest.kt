@@ -146,7 +146,7 @@ class SelectAccountScreenTest : BitwardenComposeTest() {
             .assertIsDisplayed()
 
         val text = "You don’t have any accounts you can import from. Your organization’s " +
-            "security policy may restrict importing items from Bitwarden to another app."
+            "security policy may restrict importing items from JAM Vault to another app."
         composeTestRule
             .onNodeWithText(text = text)
             .assertIsDisplayed()
@@ -172,9 +172,9 @@ class SelectAccountScreenTest : BitwardenComposeTest() {
 private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
     userId = "activeUserId",
     name = "Active User",
-    email = "active@bitwarden.com",
+    email = "active@jamitd.co.uk",
     avatarColorHex = "#aa00aa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = true,
     isLoggedIn = true,
     isVaultUnlocked = true,
@@ -182,9 +182,9 @@ private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
 private val LOCKED_ACCOUNT_SUMMARY = AccountSummary(
     userId = "lockedUserId",
     name = "Locked User",
-    email = "locked@bitwarden.com",
+    email = "locked@jamitd.co.uk",
     avatarColorHex = "#00aaaa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = false,
     isLoggedIn = true,
     isVaultUnlocked = false,

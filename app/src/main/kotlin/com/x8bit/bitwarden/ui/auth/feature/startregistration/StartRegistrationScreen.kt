@@ -80,16 +80,16 @@ fun StartRegistrationScreen(
     EventsEffect(viewModel) { event ->
         when (event) {
             is NavigateToPrivacyPolicy -> {
-                intentManager.launchUri("https://bitwarden.com/privacy/".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/privacy/".toUri())
             }
 
-            is NavigateToTerms -> intentManager.launchUri("https://bitwarden.com/terms/".toUri())
+            is NavigateToTerms -> intentManager.launchUri("https://jamitd.co.uk/terms/".toUri())
             is StartRegistrationEvent.NavigateToUnsubscribe -> {
-                intentManager.launchUri("https://bitwarden.com/email-preferences/".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/email-preferences/".toUri())
             }
 
             is StartRegistrationEvent.NavigateToServerSelectionInfo -> {
-                intentManager.launchUri("https://bitwarden.com/help/server-geographies/".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/server-geographies/".toUri())
             }
 
             is StartRegistrationEvent.NavigateBack -> onNavigateBack.invoke()

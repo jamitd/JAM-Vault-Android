@@ -320,6 +320,6 @@ class FillResponseBuilderTest {
     companion object {
         private const val AUTOFILL_TYPE: Int = View.AUTOFILL_TYPE_TEXT
         private const val CIPHER_ID: String = "1234567890"
-        private const val PACKAGE_NAME: String = "com.x8bit.bitwarden"
+        private const val PACKAGE_NAME: String = "uk.co.jamitd.jamvault"
     }
 }

@@ -1,6 +1,6 @@
 # Documentation
 
-Developer documentation for the Bitwarden Android project. For build setup and project dependencies, see the [main README](../README.md).
+Developer documentation for the JAM Vault Android project. For build setup and project dependencies, see the [main README](../README.md).
 
 ## Contents
 

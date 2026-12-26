@@ -32,7 +32,7 @@ class CipherViewExtensionsTest {
     @Test
     fun `subtitle should return username when type is LOGIN and it is username is non-null`() {
         // Setup
-        val expected = "Bitwarden"
+        val expected = "JAM Vault"
         val cipherView: CipherView = mockk {
             every { login?.username } returns expected
             every { type } returns CipherType.LOGIN

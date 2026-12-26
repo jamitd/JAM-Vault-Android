@@ -18,11 +18,11 @@ sealed class AuthTabData {
     abstract val callbackUrl: String
 
     /**
-     * A representation of a custom "Bitwarden" scheme callback.
+     * A representation of a custom "jamvault" scheme callback.
      */
     data class CustomScheme(
         override val callbackUrl: String,
-        override val callbackScheme: String = "bitwarden",
+        override val callbackScheme: String = "jamvault",
     ) : AuthTabData()
 
     /**

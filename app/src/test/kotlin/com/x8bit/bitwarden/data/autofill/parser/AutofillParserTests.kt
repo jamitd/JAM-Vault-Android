@@ -2929,11 +2929,11 @@ private const val FILL_ASSIST_URI: String = "https://example.com"
 private val BLOCK_LISTED_URIS: List<String> = listOf(
     "androidapp://android",
     "androidapp://com.android.settings",
-    "androidapp://com.x8bit.bitwarden",
+    "androidapp://uk.co.jamitd.jamvault",
     "androidapp://com.oneplus.applocker",
 )
 private const val AUTOFILL_TYPE: Int = View.AUTOFILL_TYPE_TEXT
-private const val ID_PACKAGE: String = "com.x8bit.bitwarden"
+private const val ID_PACKAGE: String = "uk.co.jamitd.jamvault"
 private const val MAX_INLINE_SUGGESTION_COUNT: Int = 42
 private const val PACKAGE_NAME: String = "com.google"
 private const val URI: String = "androidapp://com.google"

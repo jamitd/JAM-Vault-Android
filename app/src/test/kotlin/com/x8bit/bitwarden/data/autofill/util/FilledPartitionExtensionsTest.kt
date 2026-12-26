@@ -293,6 +293,6 @@ class FilledPartitionExtensionsTest {
 
     companion object {
         private const val CIPHER_NAME: String = "Autofill Cipher"
-        private const val PACKAGE_NAME: String = "com.x8bit.bitwarden"
+        private const val PACKAGE_NAME: String = "uk.co.jamitd.jamvault"
     }
 }

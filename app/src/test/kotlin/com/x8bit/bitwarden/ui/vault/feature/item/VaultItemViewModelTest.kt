@@ -308,7 +308,7 @@ class VaultItemViewModelTest : BaseViewModelTest() {
                     )
                     assertEquals(
                         VaultItemEvent.NavigateToUri(
-                            uri = "https://vault.bitwarden.com/#/" +
+                            uri = "https://vault.jamitd.co.uk/#/" +
                                 "settings/subscription/premium" +
                                 "?callToAction=upgradeToPremium",
                         ),
@@ -2124,7 +2124,7 @@ class VaultItemViewModelTest : BaseViewModelTest() {
                 )
                 assertEquals(
                     VaultItemEvent.NavigateToUri(
-                        "https://bitwarden.com/help/integrated-authenticator",
+                        "https://jamitd.co.uk/help/integrated-authenticator",
                     ),
                     awaitItem(),
                 )

@@ -509,7 +509,8 @@ private val DEFAULT_STATE = SettingsState(
     dialog = null,
     version = BitwardenString.version.asText()
         .concat(": ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})".asText()),
-    copyrightInfo = "© Bitwarden Inc. 2015-2024".asText(),
+    copyrightInfo = "© JAM IT & Design 2024\nBased on Bitwarden, © Bitwarden Inc. 2015-2024"
+        .asText(),
     allowScreenCapture = false,
     isShowNextCodeEnabled = false,
     hasBiometricsSupport = true,

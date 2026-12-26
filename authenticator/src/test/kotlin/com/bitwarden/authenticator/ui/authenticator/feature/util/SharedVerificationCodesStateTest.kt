@@ -43,7 +43,7 @@ class SharedVerificationCodesStateTest {
                         userId = "user1",
                         nameOfUser = "John Appleseed",
                         email = "John@test.com",
-                        environmentLabel = "bitwarden.com",
+                        environmentLabel = "jamitd.co.uk",
                     ),
                 ),
                 VerificationCodeItem(
@@ -93,7 +93,7 @@ class SharedVerificationCodesStateTest {
                     id = "user1",
                     label = BitwardenString.shared_accounts_header.asText(
                         "John@test.com",
-                        "bitwarden.com",
+                        "jamitd.co.uk",
                     ),
                     codes = persistentListOf(
                         VerificationCodeDisplayItem(
@@ -140,7 +140,7 @@ class SharedVerificationCodesStateTest {
                         userId = "user1",
                         nameOfUser = "John Appleseed",
                         email = "John@test.com",
-                        environmentLabel = "bitwarden.com",
+                        environmentLabel = "jamitd.co.uk",
                     ),
                 ),
                 VerificationCodeItem(
@@ -190,7 +190,7 @@ class SharedVerificationCodesStateTest {
                     id = "user1",
                     label = BitwardenString.shared_accounts_header.asText(
                         "John@test.com",
-                        "bitwarden.com",
+                        "jamitd.co.uk",
                     ),
                     codes = persistentListOf(
                         VerificationCodeDisplayItem(

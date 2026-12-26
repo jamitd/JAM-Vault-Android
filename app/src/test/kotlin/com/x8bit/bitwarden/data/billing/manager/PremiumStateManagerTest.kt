@@ -357,7 +357,7 @@ class PremiumStateManagerTest {
         fakeEnvironmentRepository.environment = Environment.Prod.Us
         val manager = createManager()
         assertEquals(
-            "https://vault.bitwarden.com/#/settings/subscription/premium" +
+            "https://vault.jamitd.co.uk/#/settings/subscription/premium" +
                 "?callToAction=upgradeToPremium",
             manager.webVaultUpgradeToPremiumUrl,
         )
@@ -1558,7 +1558,7 @@ private fun createAccountJson(
 ): AccountJson = AccountJson(
     profile = AccountJson.Profile(
         userId = userId,
-        email = "active@bitwarden.com",
+        email = "active@jamitd.co.uk",
         isEmailVerified = true,
         isTwoFactorEnabled = false,
         name = "Active User",

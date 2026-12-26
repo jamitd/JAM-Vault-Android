@@ -35,7 +35,7 @@ class AuthTabUriExtensionsTest : BaseRobolectricTest() {
 
     @Test
     fun `withAuthTabParam on another url returns it unchanged`() {
-        val url = "https://vault.bitwarden.com/duo-redirect-connector.html?data=$DATA".toUri()
+        val url = "https://vault.jamitd.co.uk/duo-redirect-connector.html?data=$DATA".toUri()
 
         assertEquals(url, url.withAuthTabParam())
     }
@@ -56,8 +56,8 @@ class AuthTabUriExtensionsTest : BaseRobolectricTest() {
     }
 }
 
-private const val CLOUD_CONNECTOR = "https://vault.bitwarden.com/webauthn-mobile-connector.html"
+private const val CLOUD_CONNECTOR = "https://vault.jamitd.co.uk/webauthn-mobile-connector.html"
 
 // Unencoded base64 padding and plus signs must not be re-encoded.
 private const val DATA = "ab+/cd=="
-private const val PARENT = "https%3A%2F%2Fbitwarden.com%2Fwebauthn-callback"
+private const val PARENT = "https%3A%2F%2Fjamitd.co.uk%2Fwebauthn-callback"

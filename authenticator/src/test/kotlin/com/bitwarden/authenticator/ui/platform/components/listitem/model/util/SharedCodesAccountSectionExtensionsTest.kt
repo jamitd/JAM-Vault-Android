@@ -15,7 +15,7 @@ class SharedCodesAccountSectionExtensionsTest {
                 id = "user1",
                 label = BitwardenString.shared_accounts_header.asText(
                     "John@test.com",
-                    "bitwarden.com",
+                    "jamitd.co.uk",
                 ),
                 codes = persistentListOf(),
                 isExpanded = true,
@@ -47,7 +47,7 @@ class SharedCodesAccountSectionExtensionsTest {
                 id = "user1",
                 label = BitwardenString.shared_accounts_header.asText(
                     "John@test.com",
-                    "bitwarden.com",
+                    "jamitd.co.uk",
                 ),
                 codes = persistentListOf(),
                 isExpanded = true,

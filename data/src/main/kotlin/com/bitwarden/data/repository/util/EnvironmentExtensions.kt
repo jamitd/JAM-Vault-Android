@@ -4,21 +4,21 @@ import com.bitwarden.data.datasource.disk.model.EnvironmentUrlDataJson
 import com.bitwarden.data.repository.model.Environment
 import java.net.URI
 
-private const val DEFAULT_US_API_URL: String = "https://api.bitwarden.com"
+private const val DEFAULT_US_API_URL: String = "https://vault.jamitd.co.uk/api"
 private const val DEFAULT_EU_API_URL: String = "https://api.bitwarden.eu"
 private const val DEFAULT_FED_RAMP_API_URL: String = "https://api.bitwarden-gov.com"
-private const val DEFAULT_US_EVENTS_URL: String = "https://events.bitwarden.com"
+private const val DEFAULT_US_EVENTS_URL: String = "https://vault.jamitd.co.uk/events"
 private const val DEFAULT_EU_EVENTS_URL: String = "https://events.bitwarden.eu"
 private const val DEFAULT_FED_RAMP_EVENTS_URL: String = "https://events.bitwarden-gov.com"
-private const val DEFAULT_US_IDENTITY_URL: String = "https://identity.bitwarden.com"
+private const val DEFAULT_US_IDENTITY_URL: String = "https://vault.jamitd.co.uk/identity"
 private const val DEFAULT_EU_IDENTITY_URL: String = "https://identity.bitwarden.eu"
 private const val DEFAULT_FED_RAMP_IDENTITY_URL: String = "https://identity.bitwarden-gov.com"
-private const val DEFAULT_US_WEB_VAULT_URL: String = "https://vault.bitwarden.com"
+private const val DEFAULT_US_WEB_VAULT_URL: String = "https://vault.jamitd.co.uk"
 private const val DEFAULT_EU_WEB_VAULT_URL: String = "https://vault.bitwarden.eu"
 private const val DEFAULT_FED_RAMP_WEB_VAULT_URL: String = "https://vault.bitwarden-gov.com"
-private const val DEFAULT_US_WEB_SEND_URL: String = "https://send.bitwarden.com/#"
+private const val DEFAULT_US_WEB_SEND_URL: String = "https://vault.jamitd.co.uk/#/send/"
 private const val DEFAULT_FED_RAMP_WEB_SEND_URL: String = "https://send.bitwarden-gov.com/#"
-private const val DEFAULT_US_ICON_URL: String = "https://icons.bitwarden.net"
+private const val DEFAULT_US_ICON_URL: String = "https://vault.jamitd.co.uk/icons"
 private const val DEFAULT_EU_ICON_URL: String = "https://icons.bitwarden.eu"
 private const val DEFAULT_FED_RAMP_ICON_URL: String = "https://icons.bitwarden-gov.com"
 

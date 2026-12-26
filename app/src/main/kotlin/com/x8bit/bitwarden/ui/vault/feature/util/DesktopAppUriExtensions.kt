@@ -12,7 +12,7 @@ import kotlinx.parcelize.Parcelize
  * The help center URL describing how to autofill from the Bitwarden desktop app.
  */
 const val DESKTOP_APP_AUTOFILL_HELP_URL: String =
-    "https://bitwarden.com/help/autofill-from-desktop-app/"
+    "https://jamitd.co.uk/help/autofill-from-desktop-app/"
 
 /**
  * Returns the [DesktopAppDisplay] to display for this login URI if it should be displayed as a

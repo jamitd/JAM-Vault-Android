@@ -119,7 +119,7 @@ fun SendScreen(
             }
 
             is SendEvent.NavigateToAboutSend -> {
-                intentManager.launchUri("https://bitwarden.com/products/send".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/products/send".toUri())
             }
 
             is SendEvent.ShowShareSheet -> intentManager.shareText(event.url)

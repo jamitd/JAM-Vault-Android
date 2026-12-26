@@ -4653,4 +4653,4 @@ private val DEFAULT_VIEW_STATES = listOf(
 )
 
 private const val DESKTOP_APP_SUPPORTING_TEXT: String =
-    "Desktop app autofill can only be used on the Bitwarden desktop app. Learn more"
+    "Desktop app autofill can only be used on the JAM Vault desktop app. Learn more"

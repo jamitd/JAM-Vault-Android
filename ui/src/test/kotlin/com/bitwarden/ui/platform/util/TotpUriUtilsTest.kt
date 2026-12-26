@@ -121,10 +121,10 @@ class TotpUriUtilsTest {
     fun `getTotpDataOrNull with complete values returns custom TotpData`() {
         val secret = "secret"
         val digits = 8
-        val issuer = "Bitwarden"
+        val issuer = "JAM Vault"
         val period = 25
         val algorithm = "sha256"
-        val accountName = "test@bitwarden.com"
+        val accountName = "test@jamitd.co.uk"
         val uri = mockk<Uri> {
             every { scheme } returns "otpauth"
             every { host } returns "totp"

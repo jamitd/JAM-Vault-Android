@@ -811,7 +811,7 @@ class VaultAddEditViewModelTest : BaseViewModelTest() {
                 viewModel.trySendAction(VaultAddEditAction.Common.UpgradeToPremiumClick)
                 assertEquals(
                     VaultAddEditEvent.NavigateToPremium(
-                        uri = "https://vault.bitwarden.com/#/" +
+                        uri = "https://vault.jamitd.co.uk/#/" +
                             "settings/subscription/premium" +
                             "?callToAction=upgradeToPremium",
                     ),

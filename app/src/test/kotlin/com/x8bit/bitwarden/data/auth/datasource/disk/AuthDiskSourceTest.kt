@@ -164,9 +164,9 @@ class AuthDiskSourceTest {
         assertNull(fakeSharedPreferences.getString(rememberedOrgIdentifierKey, null))
 
         // Updating the disk source updates shared preferences
-        authDiskSource.rememberedOrgIdentifier = "Bitwarden"
+        authDiskSource.rememberedOrgIdentifier = "JAM Vault"
         assertEquals(
-            "Bitwarden",
+            "JAM Vault",
             fakeSharedPreferences.getString(rememberedOrgIdentifierKey, null),
         )
 

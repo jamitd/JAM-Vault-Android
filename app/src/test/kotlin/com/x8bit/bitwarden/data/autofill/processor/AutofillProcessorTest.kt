@@ -68,7 +68,7 @@ class AutofillProcessorTest {
 
     private val appInfo: AutofillAppInfo = AutofillAppInfo(
         context = mockk(),
-        packageName = "com.x8bit.bitwarden",
+        packageName = "uk.co.jamitd.jamvault",
         sdkInt = 42,
     )
     private val fillCallback: FillCallback = mockk()

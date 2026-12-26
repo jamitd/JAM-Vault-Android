@@ -889,6 +889,6 @@ class FilledDataBuilderTest {
         }
 
     companion object {
-        private const val URI: String = "androidapp://com.x8bit.bitwarden"
+        private const val URI: String = "androidapp://uk.co.jamitd.jamvault"
     }
 }

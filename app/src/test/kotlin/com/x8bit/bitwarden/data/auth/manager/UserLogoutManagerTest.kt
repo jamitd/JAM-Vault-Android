@@ -625,7 +625,7 @@ class UserLogoutManagerTest {
 }
 
 private val DISMISSAL_REVISION_DATE: Instant = Instant.parse("2024-09-13T01:00:00.00Z")
-private const val EMAIL_2 = "test2@bitwarden.com"
+private const val EMAIL_2 = "test2@jamitd.co.uk"
 private const val ACCESS_TOKEN = "accessToken"
 private const val ACCESS_TOKEN_2 = "accessToken2"
 private const val REFRESH_TOKEN = "refreshToken"
@@ -634,9 +634,9 @@ private const val USER_ID_2 = "b9d32ec0-6497-4582-9798-b350f53bfa02"
 private val ACCOUNT_1 = AccountJson(
     profile = AccountJson.Profile(
         userId = USER_ID_1,
-        email = "test@bitwarden.com",
+        email = "test@jamitd.co.uk",
         isEmailVerified = true,
-        name = "Bitwarden Tester",
+        name = "JAM Vault Tester",
         hasPremiumPersonally = false,
         hasPremiumFromOrganization = null,
         stamp = null,
@@ -665,7 +665,7 @@ private val ACCOUNT_2 = AccountJson(
         userId = USER_ID_2,
         email = EMAIL_2,
         isEmailVerified = true,
-        name = "Bitwarden Tester 2",
+        name = "JAM Vault Tester 2",
         hasPremiumPersonally = false,
         hasPremiumFromOrganization = null,
         stamp = null,

@@ -98,13 +98,13 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
         mutableStateFlow.value = DEFAULT_STATE.copy(
             showSyncWithBitwarden = false,
         )
-        composeTestRule.onNodeWithText("Sync with Bitwarden app").assertDoesNotExist()
+        composeTestRule.onNodeWithText("Sync with JAM Vault app").assertDoesNotExist()
     }
 
     @Test
     fun `Sync with Bitwarden row click should send SyncWithBitwardenClick action`() {
         composeTestRule
-            .onNodeWithText("Sync with Bitwarden app")
+            .onNodeWithText("Sync with JAM Vault app")
             .performScrollTo()
             .performClick()
         verify { viewModel.trySendAction(SettingsAction.DataClick.SyncWithBitwardenClick) }
@@ -116,7 +116,7 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
         val intentSlot = slot<Intent>()
         val expectedIntent = Intent(
             Intent.ACTION_VIEW,
-            "bitwarden://settings/account_security".toUri(),
+            "jamvault://settings/account_security".toUri(),
         ).apply {
             addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         }
@@ -138,7 +138,7 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
         mutableEventFlow.tryEmit(SettingsEvent.NavigateToBitwardenPlayStoreListing)
         verify {
             intentManager.launchUri(
-                "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden".toUri(),
+                "https://play.google.com/store/apps/details?id=uk.co.jamitd.jamvault".toUri(),
             )
         }
     }
@@ -148,7 +148,7 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
         every { intentManager.launchUri(uri = any()) } just runs
         mutableEventFlow.tryEmit(SettingsEvent.NavigateToSyncInformation)
         verify(exactly = 1) {
-            intentManager.launchUri("https://bitwarden.com/help/totp-sync".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/help/totp-sync".toUri())
         }
     }
 
@@ -184,7 +184,7 @@ class SettingsScreenTest : AuthenticatorComposeTest() {
 
             // Select updated option:
             composeTestRule
-                .onNodeWithText("Save to Bitwarden")
+                .onNodeWithText("Save to JAM Vault")
                 .assertIsDisplayed()
                 .performClick()
 
@@ -374,7 +374,8 @@ private val DEFAULT_STATE = SettingsState(
     dialog = null,
     version = BitwardenString.version.asText()
         .concat(": ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})".asText()),
-    copyrightInfo = "© Bitwarden Inc. 2015-2024".asText(),
+    copyrightInfo = "© JAM IT & Design 2024\nBased on Bitwarden, © Bitwarden Inc. 2015-2024"
+        .asText(),
     allowScreenCapture = false,
     isShowNextCodeEnabled = false,
     hasBiometricsSupport = true,

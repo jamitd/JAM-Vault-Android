@@ -63,7 +63,7 @@ class IntentManagerImplTest : BaseRobolectricTest() {
 
         intentManager.startAuthTab(
             uri = CONNECTOR_URL.toUri(),
-            authTabData = AuthTabData.HttpsScheme(host = "bitwarden.com", path = "webauthn"),
+            authTabData = AuthTabData.HttpsScheme(host = "jamitd.co.uk", path = "webauthn"),
             launcher = launcher,
         )
 
@@ -77,23 +77,23 @@ class IntentManagerImplTest : BaseRobolectricTest() {
 
         intentManager.startAuthTab(
             uri = CONNECTOR_URL.toUri(),
-            authTabData = AuthTabData.CustomScheme(callbackUrl = "bitwarden://webauthn-callback"),
+            authTabData = AuthTabData.CustomScheme(callbackUrl = "jamvault://webauthn-callback"),
             launcher = launcher,
         )
 
         val uris = mutableListOf<Uri>()
-        verify(exactly = 1) { authTabIntent.launch(launcher, capture(uris), "bitwarden") }
+        verify(exactly = 1) { authTabIntent.launch(launcher, capture(uris), "jamvault") }
         assertEquals("$CONNECTOR_URL&tab=authtab", uris.single().toString())
     }
 
     @Test
     fun `startAuthTab on the auth tab branch leaves another url unchanged`() {
         every { CustomTabsClient.isAuthTabSupported(activity, PACKAGE_NAME) } returns true
-        val otherUrl = "https://vault.bitwarden.com/duo-redirect-connector.html?data=abc"
+        val otherUrl = "https://vault.jamitd.co.uk/duo-redirect-connector.html?data=abc"
 
         intentManager.startAuthTab(
             uri = otherUrl.toUri(),
-            authTabData = AuthTabData.HttpsScheme(host = "bitwarden.com", path = "duo"),
+            authTabData = AuthTabData.HttpsScheme(host = "jamitd.co.uk", path = "duo"),
             launcher = launcher,
         )
 
@@ -107,7 +107,7 @@ class IntentManagerImplTest : BaseRobolectricTest() {
 
         intentManager.startAuthTab(
             uri = uri,
-            authTabData = AuthTabData.HttpsScheme(host = "bitwarden.com", path = "webauthn"),
+            authTabData = AuthTabData.HttpsScheme(host = "jamitd.co.uk", path = "webauthn"),
             launcher = launcher,
         )
 
@@ -119,7 +119,7 @@ class IntentManagerImplTest : BaseRobolectricTest() {
     private fun captureAuthTabHttpsUri(): Uri {
         val uris = mutableListOf<Uri>()
         verify(exactly = 1) {
-            authTabIntent.launch(launcher, capture(uris), "bitwarden.com", any())
+            authTabIntent.launch(launcher, capture(uris), "jamitd.co.uk", any())
         }
         return uris.single()
     }
@@ -127,4 +127,4 @@ class IntentManagerImplTest : BaseRobolectricTest() {
 
 private const val PACKAGE_NAME = "com.android.chrome"
 private const val CONNECTOR_URL =
-    "https://vault.bitwarden.com/webauthn-mobile-connector.html?data=abc&client=mobile&v=2"
+    "https://vault.jamitd.co.uk/webauthn-mobile-connector.html?data=abc&client=mobile&v=2"

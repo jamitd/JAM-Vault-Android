@@ -9,7 +9,7 @@ class AuthenticatorBridgeConnectionTypeExtensionsTest {
     @Test
     fun `toPackageName RELEASE should map to correct release package`() {
         assertEquals(
-            "com.x8bit.bitwarden",
+            "uk.co.jamitd.jamvault",
             AuthenticatorBridgeConnectionType.RELEASE.toPackageName(),
         )
     }
@@ -17,7 +17,7 @@ class AuthenticatorBridgeConnectionTypeExtensionsTest {
     @Test
     fun `toPackageName DEV should map to correct dev package`() {
         assertEquals(
-            "com.x8bit.bitwarden.dev",
+            "uk.co.jamitd.jamvault.dev",
             AuthenticatorBridgeConnectionType.DEV.toPackageName(),
         )
     }

@@ -24,9 +24,9 @@ class JwtTokenUtilsTest {
         assertEquals(
             JwtTokenDataJson(
                 userId = "2a135b23-e1fb-42c9-bec3-573857bc8181",
-                email = "test@bitwarden.com",
+                email = "test@jamitd.co.uk",
                 isEmailVerified = true,
-                name = "Bitwarden Tester",
+                name = "JAM Vault Tester",
                 expirationAsEpochTime = 1697495714,
                 hasPremium = false,
                 authenticationMethodsReference = listOf("Application"),

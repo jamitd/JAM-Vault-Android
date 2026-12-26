@@ -10,7 +10,7 @@ class EnvironmentExtensionsTest {
     @Test
     fun `displayLabel for US type should return the correct value`() {
         assertEquals(
-            "bitwarden.com".asText(),
+            "jamitd.co.uk".asText(),
             Environment.Type.US.displayLabel,
         )
     }

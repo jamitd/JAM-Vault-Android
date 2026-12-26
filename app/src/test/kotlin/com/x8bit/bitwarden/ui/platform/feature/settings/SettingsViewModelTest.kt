@@ -423,7 +423,7 @@ class SettingsViewModelTest : BaseViewModelTest() {
             viewModel.trySendAction(SettingsAction.UpgradedToPremiumCardClick)
             assertEquals(
                 SettingsEvent.NavigateToUrl(
-                    url = "https://bitwarden.com/help/password-manager-plans/",
+                    url = "https://jamitd.co.uk/help/password-manager-plans/",
                 ),
                 awaitItem(),
             )
@@ -517,4 +517,4 @@ private val DEFAULT_STATE = SettingsState(
 )
 
 private const val WEB_VAULT_UPGRADE_URL: String =
-    "https://vault.bitwarden.com/#/settings/subscription/premium?callToAction=upgradeToPremium"
+    "https://vault.jamitd.co.uk/#/settings/subscription/premium?callToAction=upgradeToPremium"

@@ -101,7 +101,7 @@ class ManualCodeEntryScreenTest : AuthenticatorComposeTest() {
 
         // Make sure save to bitwarden isn't showing:
         composeTestRule
-            .onNodeWithText("Add code to Bitwarden")
+            .onNodeWithText("Add code to JAM Vault")
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(text = "Save here")
@@ -116,7 +116,7 @@ class ManualCodeEntryScreenTest : AuthenticatorComposeTest() {
             it.copy(buttonState = ManualCodeEntryState.ButtonState.SaveToBitwardenPrimary)
         }
         composeTestRule
-            .onNodeWithText("Save to Bitwarden")
+            .onNodeWithText("Save to JAM Vault")
             .performScrollTo()
             .performClick()
 
@@ -149,7 +149,7 @@ class ManualCodeEntryScreenTest : AuthenticatorComposeTest() {
 
         // Make sure save to bitwarden option is showing:
         composeTestRule
-            .onNodeWithText("Save to Bitwarden")
+            .onNodeWithText("Save to JAM Vault")
             .assertIsDisplayed()
 
         verify { viewModel.trySendAction(ManualCodeEntryAction.SaveLocallyClick) }

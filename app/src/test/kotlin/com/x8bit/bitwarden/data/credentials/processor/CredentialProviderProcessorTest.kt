@@ -157,7 +157,7 @@ class CredentialProviderProcessorTest {
         val captureSlot = slot<BeginCreateCredentialResponse>()
         val mockIntent: PendingIntent = mockk()
         mutableUserStateFlow.value = DEFAULT_USER_STATE
-        every { context.packageName } returns "com.x8bit.bitwarden"
+        every { context.packageName } returns "uk.co.jamitd.jamvault"
         every { context.getString(any(), any()) } returns "mockDescription"
         every {
             pendingIntentManager.createPasswordCreationPendingIntent(
@@ -194,7 +194,7 @@ class CredentialProviderProcessorTest {
         mutableUserStateFlow.value = DEFAULT_USER_STATE
         val captureSlot = slot<BeginCreateCredentialResponse>()
         val mockIntent: PendingIntent = mockk()
-        every { context.packageName } returns "com.x8bit.bitwarden.dev"
+        every { context.packageName } returns "uk.co.jamitd.jamvault.dev"
         every { context.getString(any(), any()) } returns "mockDescription"
         every { cancellationSignal.setOnCancelListener(any()) } just runs
         every { callback.onResult(capture(captureSlot)) } just runs
@@ -265,7 +265,7 @@ class CredentialProviderProcessorTest {
         val captureSlot = slot<BeginCreateCredentialResponse>()
         val mockIntent: PendingIntent = mockk()
         mutableUserStateFlow.value = DEFAULT_USER_STATE
-        every { context.packageName } returns "com.x8bit.bitwarden"
+        every { context.packageName } returns "uk.co.jamitd.jamvault"
         every { context.getString(any(), any()) } returns "mockDescription"
         every {
             pendingIntentManager.createPasswordCreationPendingIntent(
@@ -305,7 +305,7 @@ class CredentialProviderProcessorTest {
         mutableUserStateFlow.value = DEFAULT_USER_STATE.copy(
             accounts = DEFAULT_USER_STATE.accounts.map { it.copy(isVaultUnlocked = false) },
         )
-        every { context.packageName } returns "com.x8bit.bitwarden"
+        every { context.packageName } returns "uk.co.jamitd.jamvault"
         every { context.getString(any(), any()) } returns "mockDescription"
         every {
             pendingIntentManager.createPasswordCreationPendingIntent(
@@ -400,7 +400,7 @@ class CredentialProviderProcessorTest {
         val captureSlot = slot<BeginCreateCredentialResponse>()
         val mockIntent: PendingIntent = mockk()
         mutableUserStateFlow.value = DEFAULT_USER_STATE
-        every { context.packageName } returns "com.x8bit.bitwarden"
+        every { context.packageName } returns "uk.co.jamitd.jamvault"
         every { context.getString(any(), any()) } returns "mockDescription"
         every {
             pendingIntentManager.createFido2CreationPendingIntent(
@@ -440,7 +440,7 @@ class CredentialProviderProcessorTest {
         mutableUserStateFlow.value = DEFAULT_USER_STATE
         val captureSlot = slot<BeginCreateCredentialResponse>()
         val mockIntent: PendingIntent = mockk()
-        every { context.packageName } returns "com.x8bit.bitwarden.dev"
+        every { context.packageName } returns "uk.co.jamitd.jamvault.dev"
         every { context.getString(any(), any()) } returns "mockDescription"
         every { cancellationSignal.setOnCancelListener(any()) } just runs
         every { request.candidateQueryData } returns candidateQueryData

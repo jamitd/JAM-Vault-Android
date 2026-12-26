@@ -62,7 +62,7 @@ configure<ApplicationExtension> {
     }
 
     defaultConfig {
-        applicationId = "com.x8bit.bitwarden"
+        applicationId = "uk.co.jamitd.jamvault"
         minSdk {
             version = release(libs.versions.minSdk.get().toInt())
         }

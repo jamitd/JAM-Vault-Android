@@ -55,7 +55,7 @@ fun FlightRecorderScreen(
         when (event) {
             FlightRecorderEvent.NavigateBack -> onNavigateBack()
             FlightRecorderEvent.NavigateToHelpCenter -> {
-                intentManager.launchUri(uri = "https://bitwarden.com/help/flight-recorder".toUri())
+                intentManager.launchUri(uri = "https://jamitd.co.uk/help/flight-recorder".toUri())
             }
         }
     }

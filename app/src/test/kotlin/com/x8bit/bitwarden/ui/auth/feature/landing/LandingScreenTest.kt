@@ -299,11 +299,11 @@ class LandingScreenTest : BitwardenComposeTest() {
             .onNodeWithText("Email address")
             .assertTextEquals("Email address", "")
 
-        mutableStateFlow.update { it.copy(emailInput = "test@bitwarden.com") }
+        mutableStateFlow.update { it.copy(emailInput = "test@jamitd.co.uk") }
 
         composeTestRule
             .onNodeWithText("Email address")
-            .assertTextEquals("Email address", "test@bitwarden.com")
+            .assertTextEquals("Email address", "test@jamitd.co.uk")
     }
 
     @Test
@@ -517,9 +517,9 @@ class LandingScreenTest : BitwardenComposeTest() {
 private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
     userId = "activeUserId",
     name = "Active User",
-    email = "active@bitwarden.com",
+    email = "active@jamitd.co.uk",
     avatarColorHex = "#aa00aa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = true,
     isLoggedIn = true,
     isVaultUnlocked = true,

@@ -1,6 +1,6 @@
 # Network module
 
-A client library for communicating with the Bitwarden web API.
+A client library for communicating with the JAM Vault web API.
 
 ## Contents
 

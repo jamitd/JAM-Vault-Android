@@ -753,7 +753,7 @@ class VaultViewModelTest : BaseViewModelTest() {
                 )
                 assertEquals(
                     VaultEvent.NavigateToUrl(
-                        url = "https://bitwarden.com/help/password-manager-plans/",
+                        url = "https://jamitd.co.uk/help/password-manager-plans/",
                     ),
                     awaitItem(),
                 )
@@ -1047,7 +1047,7 @@ class VaultViewModelTest : BaseViewModelTest() {
                     UserState.Account(
                         userId = "activeUserId",
                         name = "Other User",
-                        email = "active@bitwarden.com",
+                        email = "active@jamitd.co.uk",
                         avatarColorHex = "#00aaaa",
                         environment = Environment.Prod.Us,
                         isPremium = true,
@@ -1085,9 +1085,9 @@ class VaultViewModelTest : BaseViewModelTest() {
                     AccountSummary(
                         userId = "activeUserId",
                         name = "Other User",
-                        email = "active@bitwarden.com",
+                        email = "active@jamitd.co.uk",
                         avatarColorHex = "#00aaaa",
-                        environmentLabel = "bitwarden.com",
+                        environmentLabel = "jamitd.co.uk",
                         isActive = true,
                         isLoggedIn = true,
                         isVaultUnlocked = true,
@@ -1134,7 +1134,7 @@ class VaultViewModelTest : BaseViewModelTest() {
                     UserState.Account(
                         userId = "activeUserId",
                         name = "Other User",
-                        email = "active@bitwarden.com",
+                        email = "active@jamitd.co.uk",
                         avatarColorHex = "#00aaaa",
                         environment = Environment.Prod.Us,
                         isPremium = true,
@@ -1172,9 +1172,9 @@ class VaultViewModelTest : BaseViewModelTest() {
                     AccountSummary(
                         userId = "activeUserId",
                         name = "Other User",
-                        email = "active@bitwarden.com",
+                        email = "active@jamitd.co.uk",
                         avatarColorHex = "#00aaaa",
-                        environmentLabel = "bitwarden.com",
+                        environmentLabel = "jamitd.co.uk",
                         isActive = true,
                         isLoggedIn = true,
                         isVaultUnlocked = true,
@@ -1340,7 +1340,7 @@ class VaultViewModelTest : BaseViewModelTest() {
                 viewModel.trySendAction(VaultAction.UpgradeToPremiumClick)
                 assertEquals(
                     VaultEvent.NavigateToUrl(
-                        url = "https://vault.bitwarden.com/#/" +
+                        url = "https://vault.jamitd.co.uk/#/" +
                             "settings/subscription/premium" +
                             "?callToAction=upgradeToPremium",
                     ),
@@ -5484,7 +5484,7 @@ private val DEFAULT_FIRST_TIME_STATE = FirstTimeState(
 private val DEFAULT_ACTIVE_ACCOUNT = UserState.Account(
     userId = "activeUserId",
     name = "Active User",
-    email = "active@bitwarden.com",
+    email = "active@jamitd.co.uk",
     avatarColorHex = "#aa00aa",
     environment = Environment.Prod.Us,
     isPremium = true,
@@ -5507,7 +5507,7 @@ private val DEFAULT_ACTIVE_ACCOUNT = UserState.Account(
 private val DEFAULT_INACTIVE_ACCOUNT = UserState.Account(
     userId = "lockedUserId",
     name = "Locked User",
-    email = "locked@bitwarden.com",
+    email = "locked@jamitd.co.uk",
     avatarColorHex = "#00aaaa",
     environment = Environment.Prod.Us,
     isPremium = false,
@@ -5548,9 +5548,9 @@ private fun createMockVaultState(
             AccountSummary(
                 userId = "activeUserId",
                 name = "Active User",
-                email = "active@bitwarden.com",
+                email = "active@jamitd.co.uk",
                 avatarColorHex = "#aa00aa",
-                environmentLabel = "bitwarden.com",
+                environmentLabel = "jamitd.co.uk",
                 isActive = true,
                 isLoggedIn = true,
                 isVaultUnlocked = true,
@@ -5558,9 +5558,9 @@ private fun createMockVaultState(
             AccountSummary(
                 userId = "lockedUserId",
                 name = "Locked User",
-                email = "locked@bitwarden.com",
+                email = "locked@jamitd.co.uk",
                 avatarColorHex = "#00aaaa",
-                environmentLabel = "bitwarden.com",
+                environmentLabel = "jamitd.co.uk",
                 isActive = false,
                 isLoggedIn = true,
                 isVaultUnlocked = false,

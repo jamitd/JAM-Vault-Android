@@ -22,7 +22,7 @@ class StringResExtensionsTest : BaseComposeTest() {
             Text(text = annotatedString)
         }
         composeTestRule.assertLinkAnnotationIsAppliedAndInvokeClickAction(
-            mainString = "Get emails from Bitwarden",
+            mainString = "Get emails from JAM Vault",
         )
         assertTrue(textClickCalled)
     }
@@ -66,7 +66,7 @@ class StringResExtensionsTest : BaseComposeTest() {
                 text =
                     R.string.test_for_string_with_annotation_and_arg_annotation
                         .toAnnotatedString(
-                            args = arrayOf("vault.bitwarden.com", "i should not exist"),
+                            args = arrayOf("vault.jamitd.co.uk", "i should not exist"),
                         ),
             )
         }
@@ -74,7 +74,7 @@ class StringResExtensionsTest : BaseComposeTest() {
         composeTestRule
             .onNodeWithText(
                 "On your computer, open a new browser " +
-                    "tab and go to vault.bitwarden.com",
+                    "tab and go to vault.jamitd.co.uk",
             )
             .assertIsDisplayed()
 

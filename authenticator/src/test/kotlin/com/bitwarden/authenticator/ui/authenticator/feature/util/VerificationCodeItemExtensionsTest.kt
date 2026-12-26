@@ -262,8 +262,8 @@ class VerificationCodeItemExtensionsTest {
                 number = 1,
                 userId = "1",
                 nameOfUser = "John Doe",
-                email = "test@bitwarden.com",
-                environmentLabel = "bitwarden.com",
+                email = "test@jamitd.co.uk",
+                environmentLabel = "jamitd.co.uk",
             ),
         )
 

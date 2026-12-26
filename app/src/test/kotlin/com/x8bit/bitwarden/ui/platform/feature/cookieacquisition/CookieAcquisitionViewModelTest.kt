@@ -66,7 +66,7 @@ class CookieAcquisitionViewModelTest : BaseViewModelTest() {
                     CookieAcquisitionEvent.LaunchBrowser(
                         uri = "https://$DEFAULT_HOSTNAME/proxy-cookie-redirect-connector.html",
                         authTabData = AuthTabData.CustomScheme(
-                            callbackUrl = "bitwarden://sso-cookie-vendor",
+                            callbackUrl = "jamvault://sso-cookie-vendor",
                         ),
                     ),
                     awaitItem(),
@@ -193,7 +193,7 @@ class CookieAcquisitionViewModelTest : BaseViewModelTest() {
         val viewModel = createViewModel(state = null)
         assertEquals(
             CookieAcquisitionState(
-                environmentUrl = "https://vault.bitwarden.com",
+                environmentUrl = "https://vault.jamitd.co.uk",
                 hostname = DEFAULT_HOSTNAME,
                 dialogState = null,
             ),

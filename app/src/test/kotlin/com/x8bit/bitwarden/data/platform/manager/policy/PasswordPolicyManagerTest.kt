@@ -409,7 +409,7 @@ private fun createPolicyJson(
     }
     """
 
-private const val EMAIL = "test@bitwarden.com"
+private const val EMAIL = "test@jamitd.co.uk"
 private const val PASSWORD = "password"
 private const val USER_ID_1 = "2a135b23-e1fb-42c9-bec3-573857bc8181"
 private const val ENCRYPTED_USER_KEY = "encryptedUserKey"
@@ -418,7 +418,7 @@ private val BASE_PROFILE_1 = AccountJson.Profile(
     userId = USER_ID_1,
     email = EMAIL,
     isEmailVerified = true,
-    name = "Bitwarden Tester",
+    name = "JAM Vault Tester",
     hasPremiumPersonally = false,
     hasPremiumFromOrganization = null,
     stamp = null,

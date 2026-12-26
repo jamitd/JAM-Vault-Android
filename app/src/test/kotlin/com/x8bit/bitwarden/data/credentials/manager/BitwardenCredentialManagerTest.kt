@@ -109,7 +109,7 @@ class BitwardenCredentialManagerTest {
     }
     val mockCallingAppInfo = mockk<CallingAppInfo> {
         every { isOriginPopulated() } returns true
-        every { packageName } returns "com.x8bit.bitwarden"
+        every { packageName } returns "uk.co.jamitd.jamvault"
         every { signingInfo } returns mockSigningInfo
     }
     val mockCreatePublicKeyCredentialRequest = mockk<CreatePublicKeyCredentialRequest> {
@@ -295,7 +295,7 @@ class BitwardenCredentialManagerTest {
         }
 
     // The SDK (passkey-rs >= 0.6) requires the asset link host to equal the relying party ID or
-    // be a dot-separated subdomain of it. A host with a scheme (e.g. "https://bitwarden.com")
+    // be a dot-separated subdomain of it. A host with a scheme (e.g. "https://jamitd.co.uk")
     // is rejected with OriginRpMissmatch.
     @Suppress("MaxLineLength")
     @Test
@@ -728,7 +728,7 @@ class BitwardenCredentialManagerTest {
         }
 
     // The SDK (passkey-rs >= 0.6) requires the asset link host to equal the relying party ID or
-    // be a dot-separated subdomain of it. A host with a scheme (e.g. "https://bitwarden.com")
+    // be a dot-separated subdomain of it. A host with a scheme (e.g. "https://jamitd.co.uk")
     // is rejected with OriginRpMissmatch.
     @Suppress("MaxLineLength")
     @Test
@@ -1562,10 +1562,10 @@ class BitwardenCredentialManagerTest {
         }
 }
 
-private const val DEFAULT_PACKAGE_NAME = "com.x8bit.bitwarden"
+private const val DEFAULT_PACKAGE_NAME = "uk.co.jamitd.jamvault"
 private const val DEFAULT_APP_SIGNATURE = "0987654321ABCDEF"
 private const val DEFAULT_CERT_FINGERPRINT = "30:39:38:37:36:35:34:33:32:31:41:42:43:44:45:46"
-private const val DEFAULT_HOST = "bitwarden.com"
+private const val DEFAULT_HOST = "jamitd.co.uk"
 private val DEFAULT_ANDROID_ORIGIN = Origin.Android(
     UnverifiedAssetLink(
         packageName = DEFAULT_PACKAGE_NAME,
@@ -1574,12 +1574,12 @@ private val DEFAULT_ANDROID_ORIGIN = Origin.Android(
         assetLinkUrl = "https://$DEFAULT_HOST/.well-known/assetlinks.json",
     ),
 )
-private val DEFAULT_WEB_ORIGIN = Origin.Web("https://bitwarden.com")
+private val DEFAULT_WEB_ORIGIN = Origin.Web("https://jamitd.co.uk")
 private const val DEFAULT_FIDO2_AUTH_REQUEST_JSON = """
 {
   "allowCredentials": [],
   "challenge": "mockChallenge",
-  "rpId": "bitwarden.com",
+  "rpId": "jamitd.co.uk",
   "userVerification": "preferred"
 }
 """

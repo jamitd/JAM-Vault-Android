@@ -802,7 +802,7 @@ class VaultItemListingDataExtensionsTest {
                         secondSubtitleTestTag = "PasskeySite",
                         subtitleTestTag = "PasskeyName",
                         iconData = IconData.Network(
-                            uri = "https://icons.bitwarden.net/www.mockuri.com/icon.png",
+                            uri = "https://vault.jamitd.co.uk/icons/www.mockuri.com/icon.png",
                             fallbackIconRes = BitwardenDrawable.ic_bw_passkey,
                         ),
                         isAutofill = true,
@@ -892,7 +892,7 @@ class VaultItemListingDataExtensionsTest {
                             secondSubtitleTestTag = "PasskeySite",
                             subtitleTestTag = "PasskeyName",
                             iconData = IconData.Network(
-                                uri = "https://icons.bitwarden.net/www.mockuri.com/icon.png",
+                                uri = "https://vault.jamitd.co.uk/icons/www.mockuri.com/icon.png",
                                 fallbackIconRes = BitwardenDrawable.ic_bw_passkey,
                             ),
                             isAutofill = true,

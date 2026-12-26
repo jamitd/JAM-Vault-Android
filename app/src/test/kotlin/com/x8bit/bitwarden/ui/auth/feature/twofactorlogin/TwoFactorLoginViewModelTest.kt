@@ -404,7 +404,7 @@ class TwoFactorLoginViewModelTest : BaseViewModelTest() {
         runTest {
             val authMethodsData = mapOf(
                 TwoFactorAuthMethod.DUO to JsonObject(
-                    mapOf("AuthUrl" to JsonPrimitive("bitwarden.com")),
+                    mapOf("AuthUrl" to JsonPrimitive("jamitd.co.uk")),
                 ),
             )
             val response = GetTokenResponseJson.TwoFactorRequired(
@@ -414,7 +414,7 @@ class TwoFactorLoginViewModelTest : BaseViewModelTest() {
             )
             every { authRepository.twoFactorResponse } returns response
             val mockkUri = mockk<Uri>()
-            every { "bitwarden.com".toUri() } returns mockkUri
+            every { "jamitd.co.uk".toUri() } returns mockkUri
             val viewModel = createViewModel(
                 state = DEFAULT_STATE.copy(
                     authMethod = TwoFactorAuthMethod.DUO,
@@ -425,9 +425,8 @@ class TwoFactorLoginViewModelTest : BaseViewModelTest() {
                 assertEquals(
                     TwoFactorLoginEvent.NavigateToDuo(
                         uri = mockkUri,
-                        authTabData = AuthTabData.HttpsScheme(
-                            host = "bitwarden.com",
-                            path = "duo-callback",
+                        authTabData = AuthTabData.CustomScheme(
+                            callbackUrl = "jamvault://duo-callback",
                         ),
                     ),
                     awaitItem(),
@@ -478,7 +477,7 @@ class TwoFactorLoginViewModelTest : BaseViewModelTest() {
     @Test
     fun `ContinueButtonClick login should emit NavigateToWebAuth when auth method is WEB_AUTH and data is non-null`() =
         runTest {
-            val data = JsonObject(mapOf("AuthUrl" to JsonPrimitive("bitwarden.com")))
+            val data = JsonObject(mapOf("AuthUrl" to JsonPrimitive("jamitd.co.uk")))
             val response = GetTokenResponseJson.TwoFactorRequired(
                 authMethodsData = mapOf(TwoFactorAuthMethod.WEB_AUTH to data),
                 ssoToken = null,
@@ -514,9 +513,8 @@ class TwoFactorLoginViewModelTest : BaseViewModelTest() {
                 assertEquals(
                     TwoFactorLoginEvent.NavigateToWebAuth(
                         uri = mockkUri,
-                        authTabData = AuthTabData.HttpsScheme(
-                            host = "bitwarden.com",
-                            path = "webauthn-callback",
+                        authTabData = AuthTabData.CustomScheme(
+                            callbackUrl = "jamvault://webauthn-callback",
                         ),
                     ),
                     awaitItem(),
@@ -972,7 +970,7 @@ class TwoFactorLoginViewModelTest : BaseViewModelTest() {
         runTest {
             val mockkUri = mockk<Uri>()
             every {
-                Uri.parse("https://vault.bitwarden.com/#/recover-2fa")
+                Uri.parse("https://vault.jamitd.co.uk/#/recover-2fa")
             } returns mockkUri
 
             val viewModel = createViewModel()
@@ -984,7 +982,7 @@ class TwoFactorLoginViewModelTest : BaseViewModelTest() {
                 )
                 assertEquals(
                     TwoFactorLoginEvent.NavigateToRecoveryCode(
-                        uri = "https://vault.bitwarden.com/#/recover-2fa".toUri(),
+                        uri = "https://vault.jamitd.co.uk/#/recover-2fa".toUri(),
                     ),
                     awaitItem(),
                 )

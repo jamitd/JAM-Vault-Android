@@ -21,12 +21,12 @@ class DownloadServiceTest : BaseServiceTest() {
         server.enqueue(
             MockResponse()
                 .setResponseCode(200)
-                .setBody("Bitwarden")
+                .setBody("JAM Vault")
                 .setHeader("Content-Type", "application/stream"),
         )
         val url = "/test-url"
         val result = downloadService.getDataStream(url)
         assertTrue(result.isSuccess)
-        assertEquals("Bitwarden", String(result.getOrThrow().bytes()))
+        assertEquals("JAM Vault", String(result.getOrThrow().bytes()))
     }
 }

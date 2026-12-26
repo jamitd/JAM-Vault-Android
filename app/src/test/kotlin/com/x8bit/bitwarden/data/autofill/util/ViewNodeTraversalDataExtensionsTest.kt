@@ -42,7 +42,7 @@ class ViewNodeTraversalDataExtensionsTest {
             ignoreAutofillIds = emptyList(),
             urlBarWebsites = emptyList(),
         )
-        val expected = "com.x8bit.bitwarden"
+        val expected = "uk.co.jamitd.jamvault"
         every { windowNode.title } returns "com.x8bit.bitwarden/path.deeper.into.app"
 
         // Test
@@ -55,4 +55,4 @@ class ViewNodeTraversalDataExtensionsTest {
     }
 }
 
-private const val ID_PACKAGE: String = "com.x8bit.bitwarden"
+private const val ID_PACKAGE: String = "uk.co.jamitd.jamvault"

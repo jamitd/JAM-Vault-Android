@@ -306,9 +306,9 @@ private const val ACCESS_TOKEN: String = "access_token"
 
 private val JTW_TOKEN = JwtTokenDataJson(
     userId = USER_ID,
-    email = "test@bitwarden.com",
+    email = "test@jamitd.co.uk",
     isEmailVerified = true,
-    name = "Bitwarden Tester",
+    name = "JAM Vault Tester",
     expirationAsEpochTime = 1697495714,
     hasPremium = false,
     authenticationMethodsReference = listOf("Application"),
@@ -320,7 +320,7 @@ private val RESPONSE_401_NO_TOKEN = Response.Builder()
     .code(401)
     .request(
         request = Request.Builder()
-            .url("https://www.bitwarden.com")
+            .url("https://www.jamitd.co.uk")
             .build(),
     )
     .protocol(Protocol.HTTP_2)
@@ -332,7 +332,7 @@ private val RESPONSE_401 = Response.Builder()
     .request(
         request = Request.Builder()
             .header(name = "Authorization", value = "Bearer $JWT_ACCESS_TOKEN")
-            .url("https://www.bitwarden.com")
+            .url("https://www.jamitd.co.uk")
             .build(),
     )
     .protocol(Protocol.HTTP_2)

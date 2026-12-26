@@ -1219,9 +1219,9 @@ private val MOCK_USER_STATE = UserStateJson(
         "mockId-1" to AccountJson(
             profile = AccountJson.Profile(
                 userId = "mockId-1",
-                email = "test@bitwarden.com",
+                email = "test@jamitd.co.uk",
                 isEmailVerified = true,
-                name = "Bitwarden Tester",
+                name = "JAM Vault Tester",
                 stamp = null,
                 organizationId = null,
                 avatarColorHex = null,

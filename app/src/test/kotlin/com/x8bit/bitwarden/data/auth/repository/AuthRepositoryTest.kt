@@ -378,8 +378,8 @@ class AuthRepositoryTest {
         assertNull(fakeAuthDiskSource.rememberedOrgIdentifier)
 
         // Updating the repository updates AuthDiskSource
-        repository.rememberedOrgIdentifier = "Bitwarden"
-        assertEquals("Bitwarden", fakeAuthDiskSource.rememberedOrgIdentifier)
+        repository.rememberedOrgIdentifier = "JAM Vault"
+        assertEquals("JAM Vault", fakeAuthDiskSource.rememberedOrgIdentifier)
 
         // Updating AuthDiskSource updates the repository
         fakeAuthDiskSource.rememberedOrgIdentifier = null
@@ -1739,7 +1739,7 @@ class AuthRepositoryTest {
     @Test
     fun `login should hash the password with the salt and KDF returned by the SDK pre login`() =
         runTest {
-            val salt = "salt@bitwarden.com"
+            val salt = "salt@jamitd.co.uk"
             val kdf = Kdf.Argon2id(iterations = 3u, memory = 64u, parallelism = 4u)
             coEvery {
                 authSdkSource.preLogin(email = EMAIL)
@@ -5128,7 +5128,7 @@ class AuthRepositoryTest {
 
     @Test
     fun `register should send a trimmed and lowercased salt`() = runTest {
-        val email = "  Test@Bitwarden.com "
+        val email = "  Test@JAM Vault.com "
         coEvery {
             authSdkSource.postKeysForUserPasswordRegistration(
                 email = email,
@@ -5163,7 +5163,7 @@ class AuthRepositoryTest {
     @Test
     fun `register should send a trimmed and lowercased salt with v1 encryption`() = runTest {
         every { featureFlagManager.getFeatureFlag(FlagKey.V2EncryptionPassword) } returns false
-        val email = "  Test@Bitwarden.com "
+        val email = "  Test@JAM Vault.com "
         val kdf = Kdf.Pbkdf2(DEFAULT_KDF_ITERATIONS.toUInt())
         coEvery {
             authSdkSource.makeRegisterKeys(email = email, password = PASSWORD, kdf = kdf)
@@ -6437,8 +6437,8 @@ class AuthRepositoryTest {
             verifiedOrganizationDomainSsoDetails = listOf(
                 VerifiedOrganizationDomainSsoDetailsResponse.VerifiedOrganizationDomainSsoDetail(
                     organizationIdentifier = "Test Identifier",
-                    organizationName = "Bitwarden",
-                    domainName = "bitwarden.com",
+                    organizationName = "JAM Vault",
+                    domainName = "jamitd.co.uk",
                 ),
             ),
         ).asSuccess()
@@ -6449,8 +6449,8 @@ class AuthRepositoryTest {
                     @Suppress("MaxLineLength")
                     VerifiedOrganizationDomainSsoDetailsResponse.VerifiedOrganizationDomainSsoDetail(
                         organizationIdentifier = "Test Identifier",
-                        organizationName = "Bitwarden",
-                        domainName = "bitwarden.com",
+                        organizationName = "JAM Vault",
+                        domainName = "jamitd.co.uk",
                     ),
                 ),
             ),
@@ -7478,11 +7478,11 @@ private val FIXED_CLOCK: Clock = Clock.fixed(
     Instant.parse("2023-10-27T12:00:00Z"),
     ZoneOffset.UTC,
 )
-private const val DEEPLINK_SCHEME = "https"
+private const val DEEPLINK_SCHEME = "jamvault"
 private const val UNIQUE_APP_ID = "testUniqueAppId"
 private const val NAME = "Example Name"
-private const val EMAIL = "test@bitwarden.com"
-private const val EMAIL_2 = "test2@bitwarden.com"
+private const val EMAIL = "test@jamitd.co.uk"
+private const val EMAIL_2 = "test2@jamitd.co.uk"
 private const val EMAIL_VERIFICATION_TOKEN = "thisisanawesometoken"
 private const val SALT = "salt"
 private const val PASSWORD = "password"
@@ -7502,7 +7502,7 @@ private val TWO_FACTOR_DATA = TwoFactorDataModel(
 )
 private const val SSO_CODE = "ssoCode"
 private const val SSO_CODE_VERIFIER = "ssoCodeVerifier"
-private const val SSO_REDIRECT_URI = "bitwarden://sso-test"
+private const val SSO_REDIRECT_URI = "jamvault://sso-test"
 private const val DEVICE_ACCESS_CODE = "accessCode"
 private const val DEVICE_REQUEST_ID = "authRequestId"
 private const val DEVICE_ASYMMETRICAL_KEY = "asymmetricalKey"
@@ -7638,7 +7638,7 @@ private val BASE_PROFILE_1 = AccountJson.Profile(
     userId = USER_ID_1,
     email = EMAIL,
     isEmailVerified = true,
-    name = "Bitwarden Tester",
+    name = "JAM Vault Tester",
     hasPremiumPersonally = false,
     hasPremiumFromOrganization = null,
     stamp = null,
@@ -7689,7 +7689,7 @@ private val ACCOUNT_2 = AccountJson(
         userId = USER_ID_2,
         email = EMAIL_2,
         isEmailVerified = true,
-        name = "Bitwarden Tester 2",
+        name = "JAM Vault Tester 2",
         hasPremiumPersonally = false,
         hasPremiumFromOrganization = null,
         stamp = null,

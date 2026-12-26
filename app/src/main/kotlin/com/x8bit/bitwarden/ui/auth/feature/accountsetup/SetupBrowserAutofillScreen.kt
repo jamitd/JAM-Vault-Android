@@ -65,7 +65,7 @@ fun SetupBrowserAutofillScreen(
 
             SetupBrowserAutofillEvent.NavigateToBrowserIntegrationsInfo -> {
                 intentManager.launchUri(
-                    "https://bitwarden.com/help/auto-fill-android/#browser-integrations/".toUri(),
+                    "https://jamitd.co.uk/help/auto-fill-android/#browser-integrations/".toUri(),
                 )
             }
         }

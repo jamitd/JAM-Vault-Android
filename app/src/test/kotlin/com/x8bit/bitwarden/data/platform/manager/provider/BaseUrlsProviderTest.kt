@@ -27,7 +27,7 @@ class BaseUrlsProviderTest {
     fun `getBaseApiUrl should return default value when preAuthEnvironmentUrlData is null`() {
         fakeEnvironmentDiskSource.preAuthEnvironmentUrlData = null
         assertEquals(
-            "https://api.bitwarden.com",
+            "https://vault.jamitd.co.uk/api",
             baseUrlsManager.getBaseApiUrl(),
         )
     }
@@ -45,7 +45,7 @@ class BaseUrlsProviderTest {
     fun `getBaseIdentityUrl should return default value when preAuthEnvironmentUrlData is null`() {
         fakeEnvironmentDiskSource.preAuthEnvironmentUrlData = null
         assertEquals(
-            "https://identity.bitwarden.com",
+            "https://vault.jamitd.co.uk/identity",
             baseUrlsManager.getBaseIdentityUrl(),
         )
     }
@@ -63,7 +63,7 @@ class BaseUrlsProviderTest {
     fun `getBaseEventsUrl should return default value when preAuthEnvironmentUrlData is null`() {
         fakeEnvironmentDiskSource.preAuthEnvironmentUrlData = null
         assertEquals(
-            "https://events.bitwarden.com",
+            "https://vault.jamitd.co.uk/events",
             baseUrlsManager.getBaseEventsUrl(),
         )
     }

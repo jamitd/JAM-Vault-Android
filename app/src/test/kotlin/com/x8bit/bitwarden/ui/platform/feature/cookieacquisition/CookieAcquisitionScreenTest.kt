@@ -68,7 +68,7 @@ class CookieAcquisitionScreenTest : BitwardenComposeTest() {
     fun `LaunchBrowser event should call startAuthTab`() {
         val uri = "https://example.com"
         val authTabData = AuthTabData.CustomScheme(
-            callbackUrl = "bitwarden://sso-cookie-vendor",
+            callbackUrl = "jamvault://sso-cookie-vendor",
         )
         mutableEventFlow.tryEmit(
             CookieAcquisitionEvent.LaunchBrowser(
@@ -191,7 +191,7 @@ class CookieAcquisitionScreenTest : BitwardenComposeTest() {
     }
 }
 
-private const val DEFAULT_ENVIRONMENT_URL = "https://vault.bitwarden.com"
+private const val DEFAULT_ENVIRONMENT_URL = "https://vault.jamitd.co.uk"
 
 private val DEFAULT_STATE = CookieAcquisitionState(
     environmentUrl = DEFAULT_ENVIRONMENT_URL,

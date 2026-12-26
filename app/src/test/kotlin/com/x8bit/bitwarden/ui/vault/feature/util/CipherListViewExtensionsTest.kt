@@ -883,6 +883,6 @@ class CipherListViewExtensionsTest {
 }
 
 private const val id = "mockId-1"
-private const val username = "Bitwarden"
+private const val username = "JAM Vault"
 private const val totpCode = "mockTotp-1"
 private const val uri = "www.test.com"

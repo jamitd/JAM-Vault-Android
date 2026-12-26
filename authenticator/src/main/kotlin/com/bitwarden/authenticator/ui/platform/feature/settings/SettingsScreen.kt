@@ -109,22 +109,22 @@ fun SettingsScreen(
             }
 
             SettingsEvent.NavigateToHelpCenter -> {
-                intentManager.launchUri("https://bitwarden.com/help".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help".toUri())
             }
 
             SettingsEvent.NavigateToPrivacyPolicy -> {
-                intentManager.launchUri("https://bitwarden.com/privacy".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/privacy".toUri())
             }
 
             SettingsEvent.NavigateToSyncInformation -> {
-                intentManager.launchUri("https://bitwarden.com/help/totp-sync".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/totp-sync".toUri())
             }
 
             SettingsEvent.NavigateToBitwardenApp -> {
                 intentManager.startActivity(
                     Intent(
                         Intent.ACTION_VIEW,
-                        "bitwarden://settings/account_security".toUri(),
+                        "jamvault://settings/account_security".toUri(),
                     ).apply {
                         addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                     },
@@ -133,7 +133,7 @@ fun SettingsScreen(
 
             SettingsEvent.NavigateToBitwardenPlayStoreListing -> {
                 intentManager.launchUri(
-                    "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden".toUri(),
+                    "https://play.google.com/store/apps/details?id=uk.co.jamitd.jamvault".toUri(),
                 )
             }
 

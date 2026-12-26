@@ -86,7 +86,7 @@ class OverlayNavViewModelTest : BaseViewModelTest() {
             viewModel.eventFlow.test {
                 expectNoEvents()
                 mutableCookieAcquisitionFlow.value = CookieAcquisitionRequest(
-                    hostname = "vault.bitwarden.com",
+                    hostname = "vault.jamitd.co.uk",
                 )
                 assertEquals(OverlayNavEvent.NavigateToCookieAcquisition, awaitItem())
             }

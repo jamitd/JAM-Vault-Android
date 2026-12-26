@@ -172,7 +172,7 @@ private val SHARED_ACCOUNT_DATA = SharedAccountData(
             userId = "userId",
             name = "Johnny Appleseed",
             email = "johnyapples@test.com",
-            environmentLabel = "bitwarden.com",
+            environmentLabel = "jamitd.co.uk",
             cipherData = listOf(
                 SharedAccountData.CipherData(
                     uri = "test.com",

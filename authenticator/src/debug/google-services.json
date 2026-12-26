@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "867301491091",
-    "project_id": "bitwarden-authenticator",
-    "storage_bucket": "bitwarden-authenticator.firebasestorage.app"
+    "project_number": "000000000000",
+    "project_id": "jam-vault-placeholder",
+    "storage_bucket": "jam-vault-placeholder.appspot.com"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:867301491091:android:3ee369dedcd20f6551e866",
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
         "android_client_info": {
-          "package_name": "com.bitwarden.authenticator.dev"
+          "package_name": "uk.co.jamitd.jamvault.authenticator.dev"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDDXnnBuWzuh8rlihiMWRPif_sqkGk3fxw"
+          "current_key": "AIza00000000000000000000000000000000000"
         }
       ],
       "services": {
