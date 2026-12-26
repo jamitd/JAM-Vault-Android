@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Add the SHA-256 digest of each certificate that signs the JAM Vault release app here. While
-    this is empty, the release Authenticator app does not trust any JAM Vault app, so code syncing
-    between the two release apps is off.
-    -->
-    <string-array name="known_bitwarden_certs" />
+    <!-- The certificates that sign the JAM Vault release app. The release Authenticator app only syncs
+    codes with a JAM Vault app signed by one of these. -->
+    <string-array name="known_bitwarden_certs">
+        <!-- This is the SHA-256 digest for the JAM Vault release signing key: -->
+        <item>3b122f2d74465af52d803c7f3f439f08ab5a30f08bbd01a2062a7dcb6a8d756a</item>
+    </string-array>
 </resources>
