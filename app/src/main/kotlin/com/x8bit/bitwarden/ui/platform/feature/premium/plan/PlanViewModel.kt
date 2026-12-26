@@ -856,9 +856,8 @@ data class PlanState(
                 ) : Free()
 
                 /**
-                 * Free user on a self-hosted environment — Stripe checkout is
-                 * unavailable, so the screen redirects the user to manage their
-                 * subscription on the web vault.
+                 * Free user on a self-hosted environment — checkout is unavailable,
+                 * so the screen says that plans can't be bought in the app.
                  */
                 @Parcelize
                 data object SelfHosted : Free()

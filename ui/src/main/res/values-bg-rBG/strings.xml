@@ -1236,7 +1236,6 @@
     <string name="upgrade_to_premium">Надградете до Платения план</string>
     <string name="explore_premium">Разгледайте платения план</string>
     <string name="plan">План</string>
-    <string name="to_manage_your_premium_subscription_youll_need_to_login_to_your_web_vault_on_a_computer">За да управлявате своя платен абонамент, ще трябва да се впишете в трезора си чрез уеб браузър на компютър.</string>
     <string name="unlock_advanced_security_features">Отключване на разширените функционалности по сигурността</string>
     <string name="your_subscription_needs_attention">Абонаментът Ви се туждае от внимание</string>
     <string name="check_your_plan_for_details">Проверете плана си за подробности.</string>

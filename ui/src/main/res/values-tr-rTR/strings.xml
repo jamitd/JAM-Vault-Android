@@ -1233,7 +1233,6 @@ Bu hesaba geçmek ister misiniz?</string>
     <string name="upgrade_to_premium">Premium’a yükselt</string>
     <string name="explore_premium">Premium\'u keşfet</string>
     <string name="plan">Paket</string>
-    <string name="to_manage_your_premium_subscription_youll_need_to_login_to_your_web_vault_on_a_computer">To manage your Premium subscription, you’ll need to login to your web vault on a computer.</string>
     <string name="unlock_advanced_security_features">Gelişmiş güvenlik özelliklerinin kilidini açın</string>
     <string name="your_subscription_needs_attention">Aboneliğinizle ilgilenmeniz gerekiyor</string>
     <string name="check_your_plan_for_details">Ayrıntılar için paketinizi kontrol edin</string>

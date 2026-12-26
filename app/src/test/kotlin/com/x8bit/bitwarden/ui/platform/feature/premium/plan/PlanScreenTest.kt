@@ -1255,18 +1255,15 @@ class PlanScreenTest : BitwardenComposeTest() {
     // region Self-hosted free flow
 
     @Test
-    fun `manage subscription info callout should render when self-hosted free`() {
+    fun `plans not sold in app callout should render when self-hosted free`() {
         mutableStateFlow.update {
             it.copy(viewState = PlanState.ViewState.Content.Free.SelfHosted)
         }
         composeTestRule
-            .onNodeWithText(
-                "To manage your Premium subscription, " +
-                    "you’ll need to login to your web vault on a computer.",
-            )
+            .onNodeWithText("JAM Vault plans can’t be bought in this app.")
             .assertIsDisplayed()
         composeTestRule
-            .onNodeWithTag("SelfHostedManageOnWebVaultCallout")
+            .onNodeWithTag("PlansNotSoldInAppCallout")
             .assertIsDisplayed()
     }
 

@@ -1225,7 +1225,6 @@ Do you want to switch to this account?</string>
     <string name="upgrade_to_premium">အဆင့်မြင့်သို့ အဆင့်မြှင့်ပါ</string>
     <string name="explore_premium">Explore Premium</string>
     <string name="plan">အစီအစဉ်</string>
-    <string name="to_manage_your_premium_subscription_youll_need_to_login_to_your_web_vault_on_a_computer">သင့် အဆင့်မြင့် စာရင်းသွင်းမှုကို စီမံရန်၊ ကွန်ပျူတာပေါ်ရှိ သင့် ဝဘ်ဗော်လ်တ်သို့ ဝင်ရောက်ရန် လိုအပ်မည်။</string>
     <string name="unlock_advanced_security_features">အဆင့်မြင့် လုံခြုံရေးအင်္ဂါရပ်များ သော့ဖွင့်ပါ</string>
     <string name="your_subscription_needs_attention">သင့်စာရင်းသွင်းမှုကို အာရုံစိုက်ရန် လိုအပ်သည်</string>
     <string name="check_your_plan_for_details">အသေးစိတ်အတွက် သင့်အစီအစဉ်ကို စစ်ဆေးပါ။</string>

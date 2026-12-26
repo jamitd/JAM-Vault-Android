@@ -62,7 +62,9 @@ interface PremiumStateManager {
     val isSelfHosted: Boolean
 
     /**
-     * Returns `true` when the in-app upgrade flow is available, or `false` otherwise.
+     * Returns `true` when upgrade prompts should open the in-app Plan screen, or `false` when they
+     * should open the web vault. The Plan screen is always used when [isSelfHosted] is `true`; it
+     * then lists the Premium features without offering a purchase.
      */
     fun isInAppUpgradeAvailable(): Boolean
 
