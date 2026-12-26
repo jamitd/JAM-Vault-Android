@@ -1,0 +1,148 @@
+name: JAM Vault Android
+
+# Builds the Android install file (APK) from the open source code. It uses the F-Droid version of the app, which leaves
+# out Firebase and other Google services. Nothing is published unless the workflow is started by hand on main with
+# "Publish" ticked.
+#
+# Publishing needs two repository secrets. Every later update must be signed with the same key, so keep a safe copy:
+# - ANDROID_SIGNING_KEY: the PKCS12 key file as base64. The key inside it is called "jamvault".
+# - ANDROID_SIGNING_PASSWORD: the password of that file.
+# Other builds are signed with a key made for that run and thrown away.
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/jam-android.yml"
+      - "app/build.gradle.kts"
+      - "gradle/libs.versions.toml"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the install file as a test version"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  _PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' }}
+
+jobs:
+  build:
+    name: Build install file
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Android build
+        uses: ./.github/actions/setup-android-build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set version
+        run: ./.github/scripts/set-build-version.sh "$GITHUB_RUN_NUMBER"
+
+      - name: Build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # The signing step below replaces this debug signature.
+        run: |
+          ./gradlew app:assembleFdroidRelease \
+            -Pandroid.injected.signing.store.file="$PWD/keystores/debug.keystore" \
+            -Pandroid.injected.signing.store.password=android \
+            -Pandroid.injected.signing.key.alias=androiddebugkey \
+            -Pandroid.injected.signing.key.password=android
+
+      - name: Check native libraries are stripped
+        run: ./.github/scripts/verify-native-libs-stripped.sh app/build/outputs
+
+      # The key is only read once the build, which runs third party code, has finished.
+      - name: Sign
+        env:
+          SIGNING_KEY: ${{ env._PUBLISH == 'true' && secrets.ANDROID_SIGNING_KEY || '' }}
+          SIGNING_PASSWORD: ${{ env._PUBLISH == 'true' && secrets.ANDROID_SIGNING_PASSWORD || '' }}
+        run: |
+          key="$RUNNER_TEMP/signing.p12"
+          trap 'rm -f "$key"' EXIT
+          if [[ "$_PUBLISH" == "true" ]]; then
+            if [[ -z "$SIGNING_KEY" || -z "$SIGNING_PASSWORD" ]]; then
+              echo "::error::Add the ANDROID_SIGNING_KEY and ANDROID_SIGNING_PASSWORD secrets before publishing"
+              exit 1
+            fi
+            base64 -d <<< "$SIGNING_KEY" > "$key"
+          else
+            SIGNING_PASSWORD=$(openssl rand -hex 20)
+            export SIGNING_PASSWORD
+            keytool -genkeypair -keystore "$key" -storetype PKCS12 -storepass:env SIGNING_PASSWORD \
+              -alias jamvault -keyalg RSA -keysize 4096 -validity 1 -dname "CN=Throwaway build check"
+          fi
+          apksigner=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          mkdir release
+          "$apksigner" sign --ks "$key" --ks-key-alias jamvault --ks-pass env:SIGNING_PASSWORD \
+            --out release/JAM-Vault-Test-Android.apk \
+            app/build/outputs/apk/fdroid/release/uk.co.jamitd.jamvault-fdroid.apk
+          "$apksigner" verify --print-certs release/JAM-Vault-Test-Android.apk | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload install file
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: android
+          path: release/JAM-Vault-Test-Android.apk
+          if-no-files-found: error
+
+  publish:
+    name: Publish test version
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' }}
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download install file
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: android
+          path: files
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          version=$(grep -oP 'appVersionName = "\K[^"]+' gradle/libs.versions.toml)
+          (cd files && sha256sum JAM-Vault-Test-Android.apk > SHA256SUMS.txt)
+          cat > notes.md <<EOF
+          **Test version.** It has not had its security review yet, so do not keep real passwords in it.
+
+          Android $version, build $GITHUB_RUN_NUMBER, built from the source code at $GITHUB_SHA.
+          EOF
+
+          gh release create "android-v$version-test.$GITHUB_RUN_NUMBER" files/* --target "$GITHUB_SHA" \
+            --title "JAM Vault for Android $version, test build $GITHUB_RUN_NUMBER" --notes-file notes.md --prerelease
+
+          # The download buttons link to this release, whose file name never changes.
+          if gh release view test-downloads > /dev/null 2>&1; then
+            gh api -X PATCH "repos/$GH_REPO/git/refs/tags/test-downloads" -f sha="$GITHUB_SHA" -F force=true > /dev/null
+            gh release upload test-downloads files/* --clobber
+            gh release edit test-downloads --notes-file notes.md --prerelease
+          else
+            gh release create test-downloads files/* --target "$GITHUB_SHA" \
+              --title "JAM Vault for Android test download" --notes-file notes.md --prerelease
+          fi
