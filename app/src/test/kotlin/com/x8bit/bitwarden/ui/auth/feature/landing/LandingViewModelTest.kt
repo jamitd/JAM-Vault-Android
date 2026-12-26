@@ -2,7 +2,6 @@ package com.x8bit.bitwarden.ui.auth.feature.landing
 
 import androidx.lifecycle.SavedStateHandle
 import app.cash.turbine.test
-import com.bitwarden.core.data.manager.BuildInfoManager
 import com.bitwarden.core.data.manager.model.FlagKey
 import com.bitwarden.core.data.repository.util.bufferedMutableSharedFlow
 import com.bitwarden.data.datasource.disk.model.ServerConfig
@@ -48,9 +47,6 @@ class LandingViewModelTest : BaseViewModelTest() {
         every { lockVault(any(), any()) } just runs
     }
     private val fakeEnvironmentRepository = FakeEnvironmentRepository()
-    private val buildInfoManager: BuildInfoManager = mockk {
-        every { versionData } returns "2026.12.0 (1)"
-    }
     private val mutableServerConfigFlow = MutableStateFlow<ServerConfig?>(null)
     private val serverConfigRepository: ServerConfigRepository = mockk {
         every { serverConfigStateFlow } returns mutableServerConfigFlow
@@ -693,7 +689,7 @@ class LandingViewModelTest : BaseViewModelTest() {
         },
         vaultRepository = vaultRepository,
         environmentRepository = fakeEnvironmentRepository,
-        buildInfoManager = buildInfoManager,
+        buildInfoManager = mockk { every { versionData } returns "2026.12.0 (1)" },
         serverConfigRepository = serverConfigRepository,
         snackbarRelayManager = snackbarRelayManager,
         featureFlagManager = featureFlagManager,
