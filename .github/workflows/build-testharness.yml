@@ -128,20 +128,20 @@ jobs:
       - name: Upload Test Harness Release APK
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.bitwarden.testharness.apk
-          path: testharness/build/outputs/apk/release/com.bitwarden.testharness.apk
+          name: uk.co.jamitd.jamvault.testharness.apk
+          path: testharness/build/outputs/apk/release/uk.co.jamitd.jamvault.testharness.apk
           if-no-files-found: error
 
       - name: Create checksum for Test Harness Release APK
         run: |
-          sha256sum "testharness/build/outputs/apk/release/com.bitwarden.testharness.apk" \
-            > ./com.bitwarden.testharness.apk-sha256.txt
+          sha256sum "testharness/build/outputs/apk/release/uk.co.jamitd.jamvault.testharness.apk" \
+            > ./uk.co.jamitd.jamvault.testharness.apk-sha256.txt
 
       - name: Upload Test Harness Release SHA file
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.bitwarden.testharness.apk-sha256.txt
-          path: ./com.bitwarden.testharness.apk-sha256.txt
+          name: uk.co.jamitd.jamvault.testharness.apk-sha256.txt
+          path: ./uk.co.jamitd.jamvault.testharness.apk-sha256.txt
           if-no-files-found: error
 
       - name: Install Firebase app distribution plugin
