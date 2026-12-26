@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">ایمیل خود را چک کنید</string>
     <string name="open_email_app">برنامه‌ی ایمیل را باز کنید</string>
     <string name="email_verified">ایمیل تأیید شد</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">ایمیل‌هایی از JAM Vault درباره اعلان‌ها، پیشنهادها و فرصت‌های تحقیقاتی دریافت کنید. در هر زمان می‌توانید <annotation link="unsubscribe">لغو اشتراک</annotation> کنید.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">ایمیل‌هایی از JAM IT &amp; Design درباره اعلان‌ها، پیشنهادها و فرصت‌های تحقیقاتی دریافت کنید. در هر زمان می‌توانید <annotation link="unsubscribe">لغو اشتراک</annotation> کنید.</string>
     <string name="security_prioritized">امنیت، در اولویت</string>
     <string name="welcome_message_1">ورودها، کارت‌ها و هویت‌ها را در گاوصندوق امن خود ذخیره کنید. JAM Vault از رمزگذاری انتها به انتهای دانش صفر برای محافظت از آنچه برای شما مهم است استفاده می‌کند.</string>
     <string name="welcome_message_2">قفل بیومتریک و پر کردن خودکار را تنظیم کنید تا بدون وارد کردن حتی یک حرف وارد حساب‌های خود شوید.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">مشکلی پیش آمده؟</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">فعال‌سازی ثبت موقت گزارش‌ها برای جمع‌آوری و بررسی محلی آن‌ها. پس از فعال شدن، وضعیت‌های برنامه و تماس‌های شبکه ممکن است ثبت شوند — اطلاعات حساس موجود در گاوصندوق هرگز ثبت نخواهد شد.</string>
     <string name="to_get_started_set_a_logging_duration">برای شروع، مدت زمان ثبت گزارش را تعیین کنید. پس از این مدت، ثبت گزارش به‌طور خودکار غیرفعال می‌شود و در این زمان می‌توانید فعالیت‌ها را در هنگام تکرار مشکلات ثبت کنید.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">گزارش‌ها به‌صورت خودکار پس از ۳۰ روز حذف می‌شوند. JAM Vault تنها زمانی می‌تواند به داده‌های گزارش شما دسترسی پیدا کند که خودتان آن‌ها را به اشتراک بگذارید.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">گزارش‌ها به‌صورت خودکار پس از ۳۰ روز حذف می‌شوند. JAM IT &amp; Design تنها زمانی می‌تواند به داده‌های گزارش شما دسترسی پیدا کند که خودتان آن‌ها را به اشتراک بگذارید.</string>
     <string name="for_details_on_what_is_and_isnt_logged">برای جزئیات درباره مواردی که ثبت می‌شوند و نمی‌شوند، به\n <annotation link="helpCenter">مرکز راهنمای JAM Vault</annotation> مراجعه کنید</string>
     <string name="logging_duration">مدت زمان ثبت گزارش‌ها</string>
     <string name="flight_recorder_one_hour">۱ ساعت</string>

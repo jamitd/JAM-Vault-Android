@@ -774,7 +774,7 @@ Chcete se přepnout na tento účet?</string>
     <string name="check_your_email">Zkontrolujte Váš e-mail</string>
     <string name="open_email_app">Otevřít e-mailovou aplikaci</string>
     <string name="email_verified">E-mail byl ověřen</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Získejte e-maily od JAM Vault pro oznámení, poradenství a výzkumné příležitosti. <annotation link="unsubscribe">Odhlásit</annotation> se můžete kdykoli.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Získejte e-maily od JAM IT &amp; Design pro oznámení, poradenství a výzkumné příležitosti. <annotation link="unsubscribe">Odhlásit</annotation> se můžete kdykoli.</string>
     <string name="security_prioritized">Bezpečnost, priorita</string>
     <string name="welcome_message_1">Uložte si přihlašovací údaje, karty a identity do zabezpečeného trezoru. JAM Vault používá šifrování end-to-end s nulovou znalostí, aby ochránil to, co je pro Vás důležité.</string>
     <string name="welcome_message_2">Nastavte biometrické odemknutí a automatické vyplňování pro přihlášení k Vašim účtům bez zadání jediného písmene.</string>
@@ -1016,7 +1016,7 @@ Chcete se přepnout na tento účet?</string>
     <string name="to_get_started_set_a_logging_duration">Chcete-li začít, nastavte dobu trvání logování. Logování 
 se po tomto období automaticky vypne, což Vám poskytne čas pro zachycení aktivity 
 při opakování problémů.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Logy budou automaticky smazány po 30 dnech. JAM Vault má přístup k Vašim logům jen pokud je sdílíte.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Logy budou automaticky smazány po 30 dnech. JAM IT &amp; Design má přístup k Vašim logům jen pokud je sdílíte.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Pro podrobnosti o tom, co je a není logováno, navštivte\n<annotation link="helpCenter">centrum nápovědy JAM Vault</annotation>.</string>
     <string name="logging_duration">Doba logování</string>
     <string name="flight_recorder_one_hour">1 hodina</string>

@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Tjek indbakken</string>
     <string name="open_email_app">Åbn e-mail app</string>
     <string name="email_verified">E-mail bekræftet</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Få e-mails fra JAM Vault vedr. bekendtgørelser, råd og forskningsmuligheder. Afmeld når som helst.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Få e-mails fra JAM IT &amp; Design vedr. bekendtgørelser, råd og forskningsmuligheder. Afmeld når som helst.</string>
     <string name="security_prioritized">Sikkerhed, prioriteret</string>
     <string name="welcome_message_1">Gem logins, kort og identiteter i den sikre boks. JAM Vault bruger nul-viden, ende-til-ende kryptering til at beskytte brugerens vigtigt ting.</string>
     <string name="welcome_message_2">Opsæt biometrisk oplåsning og autofyld for at logge ind på konti uden at skrive ét enkelt bogstav.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Oplever du et problem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktivér midlertidig logning for at indsamle og inspicere logs lokalt. Når aktiveret, kan applikationstilstande og netværkskald blive logget – aldrig følsomme vault-oplysninger.</string>
     <string name="to_get_started_set_a_logging_duration">For at komme i gang skal du indstille en logningsvarighed. Logningen slukker automatisk efter denne periode, hvilket giver dig tid til at indfange aktivitet, mens du gengiver eventuelle problemer.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Logs slettes automatisk efter 30 dage. JAM Vault har kun adgang til dine logdata, når du deler dem.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Logs slettes automatisk efter 30 dage. JAM IT &amp; Design har kun adgang til dine logdata, når du deler dem.</string>
     <string name="for_details_on_what_is_and_isnt_logged">For detaljer om, hvad der logges og ikke logges, besøg\n<annotation link="helpCenter">JAM Vault hjælpecenter.</annotation></string>
     <string name="logging_duration">Logningsvarighed</string>
     <string name="flight_recorder_one_hour">1 time</string>

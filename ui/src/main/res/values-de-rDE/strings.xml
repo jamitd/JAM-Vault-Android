@@ -766,7 +766,7 @@ Möchtest du zu diesem Konto wechseln?</string>
     <string name="check_your_email">Überprüfe deine E-Mails</string>
     <string name="open_email_app">E-Mail-App öffnen</string>
     <string name="email_verified">E-Mail-Adresse verifiziert</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Erhalte E-Mails von JAM Vault für Ankündigungen, Ratschläge und Marktforschungsumfragen. Melde dich jederzeit wieder ab.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Erhalte E-Mails von JAM IT &amp; Design für Ankündigungen, Ratschläge und Marktforschungsumfragen. Melde dich jederzeit wieder ab.</string>
     <string name="security_prioritized">Sicherheit, priorisiert</string>
     <string name="welcome_message_1">Speichere Zugangsdaten, Karten und Identitäten in deinem sicheren Tresor. JAM Vault verwendet Zero-Knowledge und Ende-zu-Ende-Verschlüsselung, um das zu schützen, was für dich wichtig ist.</string>
     <string name="welcome_message_2">Richte biometrisches Entsperren und Auto-Ausfüllen ein, um dich ohne einen einzigen Buchstaben einzugeben bei deinen Konten anzumelden.</string>
@@ -1002,7 +1002,7 @@ Möchtest du zu diesem Konto wechseln?</string>
     <string name="experiencing_an_issue">Hast du ein Problem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktiviere die temporäre Protokollierung, um Protokolle lokal zu sammeln und zu prüfen. Wenn diese Option aktiviert ist, können Anwendungszustände und Netzwerkaufrufe protokolliert werden, jedoch niemals sensible Tresor-Informationen.</string>
     <string name="to_get_started_set_a_logging_duration">Leg zunächst eine Dauer für die Protokollierung fest. Die Protokollierung schaltet sich automatisch nach diesem Zeitraum aus, so dass du Zeit hast, Aktivitäten zu erfassen und eventuelle Probleme zu reproduzieren.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Protokolle werden nach 30 Tagen automatisch gelöscht. JAM Vault kann nur auf deine Protokolldaten zugreifen, wenn du sie teilst.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Protokolle werden nach 30 Tagen automatisch gelöscht. JAM IT &amp; Design kann nur auf deine Protokolldaten zugreifen, wenn du sie teilst.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Für Details zu dem, was und was nicht protokolliert wird, besuche das\n<annotation link="helpCenter">JAM Vault Hilfezentrum.</annotation></string>
     <string name="logging_duration">Dauer der Protokollierung</string>
     <string name="flight_recorder_one_hour">1 Stunde</string>

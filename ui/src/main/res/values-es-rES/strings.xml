@@ -768,7 +768,7 @@ seleccione Agregar TOTP para almacenar la clave de forma segura</string>
     <string name="check_your_email">Comprueba tu correo electrónico</string>
     <string name="open_email_app">Abrir aplicación de correo electrónico</string>
     <string name="email_verified">Correo electrónico verificado</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Reciba correos electrónicos de JAM Vault con anuncios, consejos y oportunidades de investigación. <annotation link="unsubscribe">Cancelar suscripción</annotation> en cualquier momento.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Reciba correos electrónicos de JAM IT &amp; Design con anuncios, consejos y oportunidades de investigación. <annotation link="unsubscribe">Cancelar suscripción</annotation> en cualquier momento.</string>
     <string name="security_prioritized">Seguridad, priorizada</string>
     <string name="welcome_message_1">Guarda inicios de sesión, tarjetas e identidades en tu caja fuerte segura. JAM Vault utiliza cifrado de conocimiento cero y de extremo a extremo para proteger lo que es importante para ti.</string>
     <string name="welcome_message_2">Configura el desbloqueo biométrico y el autocompletado para iniciar sesión en tus cuentas sin tener que escribir ni una sola letra.</string>
@@ -1006,7 +1006,7 @@ seleccione Agregar TOTP para almacenar la clave de forma segura</string>
     <string name="to_get_started_set_a_logging_duration">Para empezar, establezca una duración de registro. El registro 
 se desactivará automáticamente tras este periodo, lo que le dará tiempo para capturar la actividad mientras reproduce 
 cualquier problema.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Los registros se eliminarán automáticamente después de 30 días. JAM Vault solo puede acceder a tus datos de registro cuando los compartes.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Los registros se eliminarán automáticamente después de 30 días. JAM IT &amp; Design solo puede acceder a tus datos de registro cuando los compartes.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Para obtener más información sobre lo que se registra y lo que no, visite el\n<annotation link="helpCenter">centro de ayuda de JAM Vault.</annotation></string>
     <string name="logging_duration">Duración del registro</string>
     <string name="flight_recorder_one_hour">1 hora</string>

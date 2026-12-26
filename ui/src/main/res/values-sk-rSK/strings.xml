@@ -775,7 +775,7 @@ Chcete prepnúť na tento účet?</string>
     <string name="check_your_email">Skontrolujte si svoj e-mail</string>
     <string name="open_email_app">Otvoriť e-mailovú aplikáciu</string>
     <string name="email_verified">E-mail bol overený</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Dostávajte e-maily od JAM Vault s oznámeniami, radami a možnosťami výskumu. <annotation link="unsubscribe">Odhlásiť</annotation> sa môžete kedykoľvek.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Dostávajte e-maily od JAM IT &amp; Design s oznámeniami, radami a možnosťami výskumu. <annotation link="unsubscribe">Odhlásiť</annotation> sa môžete kedykoľvek.</string>
     <string name="security_prioritized">Bezpečnosť na prvom mieste</string>
     <string name="welcome_message_1">Ukladajte prihlasovacie údaje, karty a identity do zabezpečeného trezoru. JAM Vault používa šifrovanie s nulovou znalosťou od začiatku do konca na ochranu toho, čo je pre vás dôležité.</string>
     <string name="welcome_message_2">Nastavte si odomykanie biometrickými údajmi a automatické vypĺňanie na prihlasovanie do účtov bez zadávania jediného písmena.</string>
@@ -1015,7 +1015,7 @@ Chcete prepnúť na tento účet?</string>
     <string name="experiencing_an_issue">Máte problém?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Povoľte dočasné logovanie na zhromažďovanie a kontrolu logov lokálne. Ak je povolené, stav aplikácií a sieťové volania môžu byť zaznamenávané – ale nikdy citlivé informácie o trezore.</string>
     <string name="to_get_started_set_a_logging_duration">Ak chcete začať, nastavte trvanie logovania. Po uplynutí tejto doby sa logovanie automaticky vypne, čím získate čas na zachytenie činnosti pri reprodukovaní prípadných problémov.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Logy sa po 30 dňoch automaticky odstránia. JAM Vault má prístup k údajom logovania len keď ich zdieľate.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Logy sa po 30 dňoch automaticky odstránia. JAM IT &amp; Design má prístup k údajom logovania len keď ich zdieľate.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Pre viac informácií, čo je a nie je logované, navštívte \n<annotation link="helpCenter">Centrum pomoci JAM Vault.</annotation></string>
     <string name="logging_duration">Dĺžka logovania</string>
     <string name="flight_recorder_one_hour">1 hodina</string>

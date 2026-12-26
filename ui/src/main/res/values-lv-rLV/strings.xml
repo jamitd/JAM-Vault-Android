@@ -771,7 +771,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Jāpārbauda e-pasts</string>
     <string name="open_email_app">Atvērt e-pasta lietotni</string>
     <string name="email_verified">E-pasta adrese ir apliecināta</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Saņemt e-pasta ziņojumus no JAM Vault par paziņojumiem, padomiem un izpētes iespējām. Abonēšanu atteikt var jebkurā brīdī.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Saņemt e-pasta ziņojumus no JAM IT &amp; Design par paziņojumiem, padomiem un izpētes iespējām. Abonēšanu atteikt var jebkurā brīdī.</string>
     <string name="security_prioritized">Drošība pirmajā vietā</string>
     <string name="welcome_message_1">Pieteikšanās vienumu, karšu un identitāšu glabāšana savā drošajā glabātavā. JAM Vault izmanto nulles zināšanu pilnīgu šifrēšanu, lai aizsargātu to, kas Tev ir svarīgs.</string>
     <string name="welcome_message_2">Iestati biometrisko atslēgšanu un automātiski aizpildi, lai pieteiktos savos kontos bez neviena burta ievadīšanas.</string>
@@ -1009,7 +1009,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Ir kādas nebūšanas?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Iespējot pagaidu žurnalēšanu, lai vietēji savāktu un izpētītu žurnālus. Kad iespējota, var tik žurnalēti lietotnes stāvokļi un tīkla izsaukumi, nekad jūtīga glabātavas informācija.</string>
     <string name="to_get_started_set_a_logging_duration">Lai uzsāktu, jāiestata žunalēšanas ilgums. Žurnalēšana automātiski izslēsies pēc šī laika posma, dodot laiku tvert darbības, kamēr tiek atkārtotas jebkādas nebūšanas.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnāli tiks automātiski izdzēsti pēc 30 dienām. JAM Vault var piekļūt žurnālu datiem tikai tad, kad tos kopīgo.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnāli tiks automātiski izdzēsti pēc 30 dienām. JAM IT &amp; Design var piekļūt žurnālu datiem tikai tad, kad tos kopīgo.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Lai uzzinātu vairāk par to, kas tiek un netiek žurnalēts, jāapmeklē\n<annotation link="helpCenter">JAM Vault palīdzības centrs</annotation>.</string>
     <string name="logging_duration">Žurnalēšanas ilgums</string>
     <string name="flight_recorder_one_hour">1 stunda</string>

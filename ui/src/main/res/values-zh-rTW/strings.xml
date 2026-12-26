@@ -764,7 +764,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">檢查您的電子郵件</string>
     <string name="open_email_app">開啟電子郵件 App</string>
     <string name="email_verified">電子郵件已驗證</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">獲得來自 JAM Vault 的公告、建議及研究資訊電子郵件。可以在任何時間<annotation link="unsubscribe">取消訂閱</annotation>。</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">獲得來自 JAM IT &amp; Design 的公告、建議及研究資訊電子郵件。可以在任何時間<annotation link="unsubscribe">取消訂閱</annotation>。</string>
     <string name="security_prioritized">安全，第一優先</string>
     <string name="welcome_message_1">儲存登入資訊、信用卡和數位身分到您的安全密碼庫。JAM Vault 使用零知識、端對端的加密來保護您的重要資訊。</string>
     <string name="welcome_message_2">設定生物辨識解鎖及自動填入，不需要輸入任何字元就可以登入。</string>
@@ -998,7 +998,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">遇到問題了嗎？</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">啟用臨時記錄以在本機收集並檢視日誌。啟用後，應用程式狀態與網路請求可能會被記錄，但永遠不會包含保險庫中的敏感資訊。</string>
     <string name="to_get_started_set_a_logging_duration">開始前，請先設定記錄時間。記錄功能會在此期間結束後自動關閉，讓您能在重現問題時擷取相關活動。</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">日誌會在 30 天後自動刪除。JAM Vault 只有在您分享時才能存取您的日誌資料。</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">日誌會在 30 天後自動刪除。JAM IT &amp; Design 只有在您分享時才能存取您的日誌資料。</string>
     <string name="for_details_on_what_is_and_isnt_logged">如需了解哪些內容會被記錄、哪些不會，請前往\n<annotation link="helpCenter">JAM Vault 說明中心。</annotation></string>
     <string name="logging_duration">記錄時間</string>
     <string name="flight_recorder_one_hour">1 小時</string>

@@ -75,7 +75,7 @@
     <string name="yes">হ্যাঁ</string>
     <string name="account">অ্যাকাউন্ট</string>
     <string name="account_created_success">আপনার নতুন অ্যাকাউন্ট তৈরি করা হয়েছে!</string>
-    <string name="set_bitwarden_as_passkey_manager_description">ডিভাইস সেটিংসে আপনার পাসকি সেবাদানকারী হিসেবে বিটওয়ার্ডেন সেট করুন।</string>
+    <string name="set_bitwarden_as_passkey_manager_description">ডিভাইস সেটিংসে আপনার পাসকি সেবাদানকারী হিসেবে JAM Vault সেট করুন।</string>
     <string name="avoid_ambiguous_characters">অস্পষ্ট বর্ণগুলি বাদ দিয়ে যান</string>
     <string name="bitwarden_autofill_service">JAM Vault অটোফিল পরিষেবা</string>
     <string name="change_master_password">প্রধান পাসওয়ার্ড পরিবর্তন</string>
@@ -108,7 +108,7 @@
     <string name="vault_timeout_log_out_confirmation_title">সেশন টাইমআউট \"লগ আউট\"-এ সেট করবেন?</string>
     <string name="vault_timeout_log_out_confirmation_message">টাইমআউট সময়ের পরে, আপনাকে লগ আউট করা হবে। আবার লগ ইন করতে এবং আপনার ভল্ট অ্যাক্সেস করতে আপনাকে ইন্টারনেটের সাথে সংযুক্ত থাকতে হবে। এই ডিভাইসে সংরক্ষিত আপনার সেটিংস এবং PIN পরিবর্তন হবে না।</string>
     <string name="logging_in">লগ ইন করা হচ্ছে…</string>
-    <string name="login_to_bitwarden">বিটওয়ার্ডেনে লগইন করুন</string>
+    <string name="login_to_bitwarden">JAM Vault লগইন করুন</string>
     <string name="master_password_confirmation_val_message">পাসওয়ার্ড নিশ্চিতকরণ সঠিক নয়।</string>
     <string name="master_password_description">প্রধান পাসওয়ার্ড হল সেই পাসওয়ার্ডটি যা আপনি নিজের ভল্ট ব্যাবহার করতে ব্যবহার করেন। এটি খুব গুরুত্বপূর্ণ যে আপনি নিজের প্রধান পাসওয়ার্ডটি ভুলে যাবেন না। আপনি যদি ভুলে গিয়ে থাকেন তবে পাসওয়ার্ডটি পুনরুদ্ধার করার কোনও উপায় নেই।</string>
     <string name="master_password_hint">প্রধান পাসওয়ার্ড ইঙ্গিত (ঐচ্ছিক)</string>
@@ -169,7 +169,7 @@
     <string name="view_identity">পরিচয় দেখুন</string>
     <string name="view_note">নোট দেখুন</string>
     <string name="view_ssh_key">SSH কী দেখুন</string>
-    <string name="web_vault">বিটওয়ার্ডেন ওয়েব ভল্ট</string>
+    <string name="web_vault">JAM Vault ওয়েব ভল্ট</string>
     <string name="items">আইটেম</string>
     <string name="items_for_uri">%1$s এর জন্য আইটেম</string>
     <string name="no_items_for_uri">%1$s এর জন্য আপনার ভল্টে কোনও আইটেম নেই।</string>
@@ -297,7 +297,7 @@
     <string name="no_items_folder">এই ফোল্ডারে কোনও আইটেম নেই।</string>
     <string name="no_items_trash">ট্র্যাশে কোনও আইটেম নেই।</string>
     <string name="autofill_accessibility_summary">অন্যান্য অ্যাপ এবং ওয়েবে ব্যবহারকারীর নাম এবং পাসওয়ার্ড ফিল্ড পূরণ করতে সহায়তা করুন।</string>
-    <string name="autofill_service_description">বিটওয়ার্ডেন অটোফিল পরিষেবা আপনার ডিভাইসের অন্যান্য অ্যাপে লগইন তথ্য পূরণ করতে সহায়তা করার জন্য অ্যান্ড্রয়েড অটোফিল ফ্রেমওয়ার্ক ব্যবহার করে।</string>
+    <string name="autofill_service_description">JAM Vault অটোফিল পরিষেবা আপনার ডিভাইসের অন্যান্য অ্যাপে লগইন তথ্য পূরণ করতে সহায়তা করার জন্য অ্যান্ড্রয়েড অটোফিল ফ্রেমওয়ার্ক ব্যবহার করে।</string>
     <string name="we_were_unable_to_automatically_open_the_autofill_settings">We were unable to automatically open the Android autofill settings menu for you. You can navigate to the autofill settings menu manually from Android Settings.</string>
     <string name="custom_field_name">কাস্টম ফিল্ডের নাম</string>
     <string name="field_type_boolean">বুলিয়ান</string>
@@ -646,7 +646,7 @@
     <string name="access_attempt_from_x_do_you_want_to_switch_to_this_account">Access attempt from:
 %1$s
 Do you want to switch to this account?</string>
-    <string name="new_to_bitwarden">বিটওয়ার্ডেনে নতুন?</string>
+    <string name="new_to_bitwarden">JAM Vault নতুন?</string>
     <string name="get_master_passwordword_hint">মাস্টার পাসওয়ার্ড ইঙ্গিত পান</string>
     <string name="logging_in_as_x_on_y">%2$s-এ %1$s হিসেবে লগইন করা হচ্ছে।</string>
     <string name="not_you">আপনি নন?</string>
@@ -727,9 +727,9 @@ Do you want to switch to this account?</string>
     <string name="continue_to_device_settings">ডিভাইস সেটিংসে চালিয়ে যাবেন?</string>
     <string name="two_step_login_description_long">JAM Vault ওয়েব অ্যাপে দ্বি-পদক্ষেপ লগইন সেট আপ করে আপনার অ্যাকাউন্টকে আরও সুরক্ষিত করুন।</string>
     <string name="change_master_password_description_long">আপনি JAM Vault ওয়েব অ্যাপে আপনার মাস্টার পাসওয়ার্ড পরিবর্তন করতে পারেন।</string>
-    <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">সহায়তা কেন্দ্রে বিটওয়ার্ডেন কীভাবে ব্যবহার করতে হয় সে সম্পর্কে আরও জানুন।</string>
+    <string name="learn_more_about_how_to_use_bitwarden_on_the_help_center">সহায়তা কেন্দ্রে JAM Vault কীভাবে ব্যবহার করতে হয় সে সম্পর্কে আরও জানুন।</string>
     <string name="privacy_policy_description_long">jamitd.co.uk-এ আমাদের গোপনীয়তা নীতি দেখুন।</string>
-    <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">ওয়েব অ্যাপে আপনার বিটওয়ার্ডেন অ্যাকাউন্টের আরও বৈশিষ্ট্যগুলি অন্বেষণ করুন।</string>
+    <string name="explore_more_features_of_your_bitwarden_account_on_the_web_app">ওয়েব অ্যাপে আপনার JAM Vault অ্যাকাউন্টের আরও বৈশিষ্ট্যগুলি অন্বেষণ করুন।</string>
     <string name="learn_about_organizations_description_long">JAM Vault আপনাকে একটি সংগঠন ব্যবহার করে অন্যদের সাথে আপনার ভল্ট আইটেম শেয়ার করার অনুমতি দেয়। jamitd.co.uk ওয়েবসাইটে আরও জানুন।</string>
     <string name="created_x">তৈরি করা হয়েছে %1$s</string>
     <string name="your_organization_requires_you_to_set_a_master_password">আপনার সংগঠনের জন্য আপনাকে একটি মাস্টার পাসওয়ার্ড সেট করতে হবে।</string>
@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">আপনার ইমেল চেক করুন</string>
     <string name="open_email_app">ই-মেইল অ্যাপ খুলুন</string>
     <string name="email_verified">ইমেল যাচাই করা হয়েছে</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">ঘোষণা, পরামর্শ এবং গবেষণার সুযোগের জন্য JAM Vault থেকে ইমেল পান। যেকোনো সময় <annotation link="unsubscribe">আনসাবস্ক্রাইব</annotation> করুন।</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">ঘোষণা, পরামর্শ এবং গবেষণার সুযোগের জন্য JAM IT &amp; Design থেকে ইমেল পান। যেকোনো সময় <annotation link="unsubscribe">আনসাবস্ক্রাইব</annotation> করুন।</string>
     <string name="security_prioritized">নিরাপত্তা, অগ্রাধিকারপ্রাপ্ত</string>
     <string name="welcome_message_1">লগইন, কার্ড এবং পরিচয় আপনার সুরক্ষিত ভল্টে সংরক্ষণ করুন। JAM Vault আপনার কাছে গুরুত্বপূর্ণ বিষয়গুলি সুরক্ষিত করতে জিরো-নলেজ, এন্ড-টু-এন্ড এনক্রিপশন ব্যবহার করে।</string>
     <string name="welcome_message_2">একটিও অক্ষর টাইপ না করেই আপনার অ্যাকাউন্টগুলিতে লগ ইন করতে বায়োমেট্রিক আনলক এবং অটোফিল সেট আপ করুন।</string>
@@ -806,8 +806,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">আপনার ইমেল ঠিকানা যাচাই করতে এবং আপনার অ্যাকাউন্ট তৈরি চালিয়ে যেতে ইমেলের লিঙ্কটি নির্বাচন করুন।</string>
     <string name="change_email_address">ইমেইল অ্যাড্রেস পরিবর্তন করুন</string>
     <string name="next">পরবর্তী</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">বিটওয়ার্ডেন হারিয়ে যাওয়া বা ভুলে যাওয়া মাস্টার পাসওয়ার্ড পুনরুদ্ধার করতে পারে না</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">বিটওয়ার্ডেন হারিয়ে যাওয়া বা ভুলে যাওয়া মাস্টার পাসওয়ার্ড রিসেট করতে পারে না</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">JAM Vault হারিয়ে যাওয়া বা ভুলে যাওয়া মাস্টার পাসওয়ার্ড পুনরুদ্ধার করতে পারে না</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">JAM Vault হারিয়ে যাওয়া বা ভুলে যাওয়া মাস্টার পাসওয়ার্ড রিসেট করতে পারে না</string>
     <string name="choose_your_master_password">আপনার মাস্টার পাসওয়ার্ড নির্বাচন করুন</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">আপনার তথ্য নিরাপদ রাখতে একটি অনন্য এবং শক্তিশালী পাসওয়ার্ড নির্বাচন করুন।</string>
     <plurals name="minimum_characters">
@@ -864,9 +864,9 @@ Do you want to switch to this account?</string>
     <string name="export_your_saved_logins">আপনার সংরক্ষিত লগইন রপ্তানি করুন</string>
     <string name="delete_this_file_after_import_is_complete">আমদানি সম্পূর্ণ হওয়ার পরে আপনি এই ফাইলটি মুছে ফেলবেন।</string>
     <string name="on_your_computer_open_a_new_browser_tab_and_go_to_vault_bitwarden_com">আপনার কম্পিউটারে, একটি নতুন ব্রাউজার ট্যাব খুলুন এবং <annotation emphasis="bold"><annotation arg="0">%1$s</annotation>-এ যান</annotation></string>
-    <string name="log_in_to_the_bitwarden_web_app">বিটওয়ার্ডেন ওয়েব অ্যাপে লগ ইন করুন।</string>
+    <string name="log_in_to_the_bitwarden_web_app">JAM Vault ওয়েব অ্যাপে লগ ইন করুন।</string>
     <string name="step_2_of_3">ধাপ 2 এর 3</string>
-    <string name="log_in_to_bitwarden">বিটওয়ার্ডেনে লগইন করুন</string>
+    <string name="log_in_to_bitwarden">JAM Vault লগইন করুন</string>
     <string name="step_3_of_3">ধাপ 3 এর 3</string>
     <string name="import_logins_to_bitwarden">JAM Vault-এ লগইন আমদানি করুন</string>
     <string name="in_the_bitwarden_navigation_find_the_tools_option_and_select_import_data">JAM Vault নেভিগেশনে, <annotation emphasis="bold">Tools বিকল্পটি খুঁজুন</annotation> এবং <annotation emphasis="bold">Import data নির্বাচন করুন।</annotation></string>
@@ -903,7 +903,7 @@ Do you want to switch to this account?</string>
         <item quantity="other">%d বিজ্ঞপ্তি</item>
     </plurals>
     <string name="log_in_quickly_and_easily_across_devices">সব ডিভাইসে দ্রুত ও সহজে লগইন করুন</string>
-    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">অন্য ডিভাইস থেকে নতুন লগইন অনুরোধ পেলেই বিটওয়ার্ডেন আপনাকে জানাতে পারবে।</string>
+    <string name="bitwarden_can_notify_you_each_time_you_receive_a_new_login_request_from_another_device">অন্য ডিভাইস থেকে নতুন লগইন অনুরোধ পেলেই JAM Vault আপনাকে জানাতে পারবে।</string>
     <string name="skip_for_now">এখনকার মতো বাদ দিন</string>
     <string name="done_text">সম্পন্ন</string>
     <string name="page_number_x_of_y">%1$s এর %2$s</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">কোনও সমস্যার সম্মুখীন হচ্ছেন?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">স্থানীয়ভাবে লগ সংগ্রহ এবং পরিদর্শন করতে অস্থায়ী লগিং সক্ষম করুন। সক্ষম করা হলে, অ্যাপ্লিকেশন অবস্থা এবং নেটওয়ার্ক কলগুলি লগ হতে পারে—কখনও সংবেদনশীল ভল্ট তথ্য নয়।</string>
     <string name="to_get_started_set_a_logging_duration">শুরু করতে, একটি লগিং সময়কাল সেট করুন। এই সময়কালের পরে লগিং স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যাবে, যেকোনো সমস্যা পুনরুত্পাদন করার সময় কার্যকলাপ ক্যাপচার করার জন্য আপনাকে সময় দেবে।</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">৩০ দিন পর লগগুলি স্বয়ংক্রিয়ভাবে মুছে ফেলা হবে। বিটওয়ার্ডেন শুধুমাত্র আপনার লগ ডেটা শেয়ার করলেই অ্যাক্সেস করতে পারবে।</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">৩০ দিন পর লগগুলি স্বয়ংক্রিয়ভাবে মুছে ফেলা হবে। JAM IT &amp; Design শুধুমাত্র আপনার লগ ডেটা শেয়ার করলেই অ্যাক্সেস করতে পারবে।</string>
     <string name="for_details_on_what_is_and_isnt_logged">কী লগ করা হয় এবং কী হয় না তার বিবরণের জন্য, \n<annotation link="helpCenter">JAM Vault সহায়তা কেন্দ্র</annotation> দেখুন।</string>
     <string name="logging_duration">লগিং সময়কাল</string>
     <string name="flight_recorder_one_hour">১ ঘণ্টা</string>
@@ -1035,14 +1035,14 @@ Do you want to switch to this account?</string>
     <string name="unable_to_read_certificate">শংসাপত্র পড়তে অক্ষম।</string>
     <string name="cannot_delete_your_account">আপনার অ্যাকাউন্ট মুছে ফেলা যাচ্ছে না</string>
     <string name="cannot_delete_your_account_explanation">এই কাজটি সম্পূর্ণ করা যাবে না কারণ আপনার অ্যাকাউন্ট একটি সংগঠনের মালিকানাধীন। অতিরিক্ত বিবরণের জন্য আপনার সংগঠনের প্রশাসকের সাথে যোগাযোগ করুন।</string>
-    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">এই অ্যাকাউন্টটি শীঘ্রই মুছে ফেলা হবে। বিটওয়ার্ডেন ব্যবহার চালিয়ে যেতে %1$s এ লগ ইন করুন।</string>
+    <string name="this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden">এই অ্যাকাউন্টটি শীঘ্রই মুছে ফেলা হবে। JAM Vault ব্যবহার চালিয়ে যেতে %1$s এ লগ ইন করুন।</string>
     <string name="view_file_send">ফাইল সেন্ড দেখুন</string>
     <string name="view_text_send">টেক্সট সেন্ড দেখুন</string>
     <string name="delete_send">সেন্ড মুছুন</string>
     <string name="missing_send_resync_your_vault">সেন্ড অনুপস্থিত, আপনার ভল্ট পুনরায় সিঙ্ক করুন</string>
     <string name="use_dynamic_colors">ডায়নামিক রঙ ব্যবহার করুন</string>
     <string name="use_dynamic_colors_question">ডায়নামিক রঙ ব্যবহার করবেন?</string>
-    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">এই রঙের স্কিমটি আপনার বর্তমান ওয়ালপেপারের উপর ভিত্তি করে স্বয়ংক্রিয়ভাবে বিটওয়ার্ডেনে সিস্টেম রঙ প্রয়োগ করে। এই রঙগুলি সমস্ত অ্যাক্সেসিবিলিটি নির্দেশিকা পূরণ নাও করতে পারে।</string>
+    <string name="dynamic_colors_may_not_adhere_to_accessibility_guidelines">এই রঙের স্কিমটি আপনার বর্তমান ওয়ালপেপারের উপর ভিত্তি করে স্বয়ংক্রিয়ভাবে JAM Vault সিস্টেম রঙ প্রয়োগ করে। এই রঙগুলি সমস্ত অ্যাক্সেসিবিলিটি নির্দেশিকা পূরণ নাও করতে পারে।</string>
     <string name="passkey_operation_failed_because_browser_x_is_not_trusted">ব্রাউজার (%1$s) স্বীকৃত না হওয়ায় পাসকী অপারেশন ব্যর্থ হয়েছে। স্থানীয়ভাবে বিশ্বস্ত অ্যাপ্লিকেশনগুলির তালিকায় %1$s যোগ করতে \"বিশ্বাস করুন\" নির্বাচন করুন।</string>
     <string name="passkey_operation_failed_because_the_browser_is_not_trusted">ব্রাউজার বিশ্বস্ত নয় বলে পাসকী অপারেশন ব্যর্থ হয়েছে।</string>
     <string name="trust">বিশ্বাস করুন</string>

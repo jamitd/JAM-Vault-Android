@@ -248,7 +248,7 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
     fun `when unsubscribe custom action invoked should send UnsubscribeMarketingEmailsClick`() {
         composeTestRule
             .onNodeWithText(
-                text = "Get emails from JAM Vault for announcements, advice, and " +
+                text = "Get emails from JAM IT & Design for announcements, advice, and " +
                     "research opportunities. Unsubscribe at any time.",
             )
             .performCustomAccessibilityAction("Unsubscribe")

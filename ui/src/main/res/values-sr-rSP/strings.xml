@@ -639,7 +639,7 @@
     <string name="catch_all_email_description">Користите подешено catch-all пријемно сандуче вашег домена.</string>
     <string name="forwarded_email_description">Генеришите псеудоним е-поште помоћу екстерне услуге прослеђивања.</string>
     <string name="accessibility_service_disclosure">Откривање услуге приступачности</string>
-    <string name="accessibility_disclosure_text">Битварден користи услугу приступачности да тражи поља за пријаву у апликацијама и веб локацијама, а затим успоставља одговарајуће ИД-ове поља за уношење корисничког имена и лозинке када се пронађе подударање за апликацију или сајт. Не чувамо ниједну информацију коју нам пружа услуга, нити покушавамо да контролишемо било које елементе на екрану осим уноса текста акредитива.</string>
+    <string name="accessibility_disclosure_text">JAM Vault користи услугу приступачности да тражи поља за пријаву у апликацијама и веб локацијама, а затим успоставља одговарајуће ИД-ове поља за уношење корисничког имена и лозинке када се пронађе подударање за апликацију или сајт. Не чувамо ниједну информацију коју нам пружа услуга, нити покушавамо да контролишемо било које елементе на екрану осим уноса текста акредитива.</string>
     <string name="accessibility_disclosure_start_up_text_1">Ово обавештење је неопходно пре него што JAM Vault може да понуди аутоматско попуњавање засновано на приступачности.</string>
     <string name="accessibility_disclosure_start_up_text_2">JAM Vault нуди опциону методу аутоматског попуњавања која користи Android-ову услугу приступачности за откривање поља за пријаву. Ако је омогућите, JAM Vault ће идентификовати одговарајућа поља и попунити ваше акредитиве када се пронађе подударање.</string>
     <string name="accessibility_disclosure_start_up_text_3">Не чувамо никакве информације о ономе што је на екрану док користите услугу приступачности и не контролишемо никакве елементе на екрану осим уноса акредитива.</string>
@@ -771,7 +771,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Погледај своје пријемно сандуче у Е-пошти</string>
     <string name="open_email_app">Отвори апликацију за Е-пошту</string>
     <string name="email_verified">Е-пошта је верификована</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Добијајте имјл од JAM Vault-а за најаве, савете и могућности истраживања. Откажите претплату у било ком тренутку.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Добијајте имјл од JAM IT &amp; Design-а за најаве, савете и могућности истраживања. Откажите претплату у било ком тренутку.</string>
     <string name="security_prioritized">Сигурност, приоритет</string>
     <string name="welcome_message_1">Сачувај пријаве, картице и идентитете у свом безбедном сефу. JAM Vault користи шифровање од почетка-до-краја да заштити оно што вам је важно.</string>
     <string name="welcome_message_2">Подесите биометријско откључавање и аутоматско попуњавање да бисте се пријавили на своје налоге без уноса ниједног слова.</string>
@@ -1011,7 +1011,7 @@ Do you want to switch to this account?</string>
     <string name="to_get_started_set_a_logging_duration">Да бисте започели, подесите трајање бележења. Бележење 
 ће се аутоматски искључити после овог периода, дајући вам времена да снимите 
 активност приликом репродуковања било каквих проблема.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Записи ће бити аутоматски обрисани после 30 дана. JAM Vault може да приступи вашим подацима записа само када их поделите.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Записи ће бити аутоматски обрисани после 30 дана. JAM IT &amp; Design може да приступи вашим подацима записа само када их поделите.</string>
     <string name="for_details_on_what_is_and_isnt_logged">За детаље о томе шта се бележи, а шта не, посетите\n<annotation link="helpCenter">цentar за помоћ JAM Vault-а.</annotation></string>
     <string name="logging_duration">Трајање извештаја</string>
     <string name="flight_recorder_one_hour">1 сат</string>

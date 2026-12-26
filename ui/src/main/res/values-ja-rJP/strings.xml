@@ -763,7 +763,7 @@
     <string name="check_your_email">メールをご確認ください</string>
     <string name="open_email_app">メールアプリを開く</string>
     <string name="email_verified">メールアドレスを認証しました</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM Vault からメールでお知らせやアドバイス、アンケートを受け取ります。配信停止はいつでもできます。</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM IT &amp; Design からメールでお知らせやアドバイス、アンケートを受け取ります。配信停止はいつでもできます。</string>
     <string name="security_prioritized">セキュリティ優先</string>
     <string name="welcome_message_1">ログイン情報、カード、ID を安全な保管庫に保存します。JAM Vault はゼロ知識、エンドツーエンドの暗号化を使用して、あなたにとって重要なものを保護します。</string>
     <string name="welcome_message_2">生体認証のロック解除と自動入力を設定して、文字を何も入力せずにアカウントにログインします。</string>
@@ -997,7 +997,7 @@
     <string name="experiencing_an_issue">問題が発生していますか？</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">一時的なロギングを有効にして、ログをローカルに収集・検査します。有効にすると、アプリケーションの状態やネットワークコールがログに記録される場合がありますが、機密性の高いボールト情報が記録されることはありません。</string>
     <string name="to_get_started_set_a_logging_duration">開始するには、ロギング時間を設定します。この期間が経過するとロギングは自動的にオフになり、問題を再現しながらアクティビティをキャプチャする時間を確保できます。</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">ログは30日後に自動的に削除されます。JAM Vaultがログデータにアクセスできるのは、あなたが共有した場合のみです。</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">ログは30日後に自動的に削除されます。JAM IT &amp; Designがログデータにアクセスできるのは、あなたが共有した場合のみです。</string>
     <string name="for_details_on_what_is_and_isnt_logged">何がログに記録され、何が記録されないかの詳細については、\n<annotation link="helpCenter">JAM Vaultヘルプセンター</annotation>をご覧ください。</string>
     <string name="logging_duration">ロギング時間</string>
     <string name="flight_recorder_one_hour">1時間</string>

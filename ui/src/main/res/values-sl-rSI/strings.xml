@@ -775,7 +775,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Preverite e-pošto</string>
     <string name="open_email_app">Odpri e-poštno aplikacijo</string>
     <string name="email_verified">E-pošta preverjena</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Prejemajte e-pošto od JAM Vault z obvestili, nasveti in raziskovalnimi priložnostmi. Kadar koli se lahko <annotation link="unsubscribe">odjavite</annotation>.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Prejemajte e-pošto od JAM IT &amp; Design z obvestili, nasveti in raziskovalnimi priložnostmi. Kadar koli se lahko <annotation link="unsubscribe">odjavite</annotation>.</string>
     <string name="security_prioritized">Varnost na prvem mestu</string>
     <string name="welcome_message_1">Shranjujte prijave, kartice in identitete v svoj varni trezor. JAM Vault uporablja šifriranje z ničelnim znanjem in od konca do konca, da zaščiti tisto, kar vam je pomembno.</string>
     <string name="welcome_message_2">Nastavite biometrično odklepanje in samodejno izpolnjevanje za prijavo v račune brez vnosa niti ene črke.</string>
@@ -1015,7 +1015,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Imate težave?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Omogočite začasno beleženje za zbiranje in pregledovanje dnevnikov lokalno. Ko je omogočeno, se lahko beležijo stanja aplikacij in omrežni klici – nikoli občutljivi podatki iz trezorja.</string>
     <string name="to_get_started_set_a_logging_duration">Za začetek nastavite trajanje beleženja. Beleženje se bo po tem obdobju samodejno izklopilo, kar vam bo dalo čas za zajemanje dejavnosti med reprodukcijo morebitnih težav.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Dnevniki bodo samodejno izbrisani po 30 dneh. JAM Vault lahko dostopa do vaših dnevniških podatkov samo, ko jih delite.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Dnevniki bodo samodejno izbrisani po 30 dneh. JAM IT &amp; Design lahko dostopa do vaših dnevniških podatkov samo, ko jih delite.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Za podrobnosti o tem, kaj se beleži in kaj ne, obiščite\n<annotation link="helpCenter">JAM Vault center za pomoč.</annotation></string>
     <string name="logging_duration">Trajanje beleženja</string>
     <string name="flight_recorder_one_hour">1 ura</string>

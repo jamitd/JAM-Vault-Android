@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">ඔබගේ විද්‍යුත් තැපෑල පරීක්ෂා කරන්න</string>
     <string name="open_email_app">විද්‍යුත් තැපැල් යෙදුම විවෘත කරන්න</string>
     <string name="email_verified">විද්‍යුත් තැපෑල සත්‍යාපනය කරන ලදී</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">නිවේදන, උපදෙස් සහ පර්යේෂණ අවස්ථා සඳහා JAM Vault වෙතින් විද්‍යුත් තැපෑල ලබා ගන්න. ඕනෑම වේලාවක <annotation link="unsubscribe">දායකත්වය අවලංගු කරන්න</annotation>.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">නිවේදන, උපදෙස් සහ පර්යේෂණ අවස්ථා සඳහා JAM IT &amp; Design වෙතින් විද්‍යුත් තැපෑල ලබා ගන්න. ඕනෑම වේලාවක <annotation link="unsubscribe">දායකත්වය අවලංගු කරන්න</annotation>.</string>
     <string name="security_prioritized">ආරක්ෂාව, ප්‍රමුඛතාව</string>
     <string name="welcome_message_1">පිවිසුම්, කාඩ්පත් සහ අනන්‍යතා ඔබගේ ආරක්ෂිත සුරක්ෂිතාගාරයට සුරකින්න. JAM Vault ඔබට වැදගත් දේ ආරක්ෂා කිරීමට ශුන්‍ය-දැනුම, අන්ත-සිට-අන්ත ගුප්තකේතනය භාවිතා කරයි.</string>
     <string name="welcome_message_2">එක අකුරක්වත් ටයිප් නොකර ඔබගේ ගිණුම්වලට පිවිසීමට ජෛවමිතික අගුළු ඇරීම සහ ස්වයං පිරවුම් සකසන්න.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">ගැටළුවක් අත්විඳිනවාද?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">දේශීයව ලොග එකතු කිරීමට සහ පරීක්ෂා කිරීමට තාවකාලික ලොග්කිරීම සක්‍රිය කරන්න. සක්‍රිය කළ විට, යෙදුම් තත්ත්ව සහ ජාල ඇමතුම් ලොග් කළ හැක—කිසිදු සංවේදී සුරක්ෂිතාගාර තොරතුරු නොවේ.</string>
     <string name="to_get_started_set_a_logging_duration">ආරම්භ කිරීමට, ලොග්කිරීමේ කාල සීමාවක් සකසන්න. මෙම කාලයෙන් පසු ලොග්කිරීම ස්වයංක්‍රීයව අක්‍රිය වන අතර, ගැටළු ප්‍රතිනිෂ්පාදනය කරන අතරතුර ක්‍රියාකාරකම් ග්‍රහණය කර ගැනීමට ඔබට කාලය ලබා දෙයි.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">දින 30 කට පසු ලොග් ස්වයංක්‍රීයව මකා දමනු ලැබේ. JAM Vault ට ඔබගේ ලොග් දත්ත වෙත ප්‍රවේශ විය හැක්කේ ඔබ එය බෙදාගන්නා විට පමණි.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">දින 30 කට පසු ලොග් ස්වයංක්‍රීයව මකා දමනු ලැබේ. JAM IT &amp; Design ට ඔබගේ ලොග් දත්ත වෙත ප්‍රවේශ විය හැක්කේ ඔබ එය බෙදාගන්නා විට පමණි.</string>
     <string name="for_details_on_what_is_and_isnt_logged">ලොග් කරනු ලබන සහ නොලැබෙන දේ පිළිබඳ විස්තර සඳහා, \n<annotation link="helpCenter">JAM Vault උපකාරක මධ්‍යස්ථානයට</annotation> පිවිසෙන්න.</string>
     <string name="logging_duration">ලොග්කිරීමේ කාල සීමාව</string>
     <string name="flight_recorder_one_hour">පැය 1</string>

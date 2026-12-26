@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Vérifiez votre courriel</string>
     <string name="open_email_app">Ouvrir mon application d\'e-mail</string>
     <string name="email_verified">Courriel vérifié</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Recevez des courriels de JAM Vault pour des annonces, des conseils et des opportunités de recherche. <annotation link="unsubscribe">Désabonnez-vous</annotation> à tout moment.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Recevez des courriels de JAM IT &amp; Design pour des annonces, des conseils et des opportunités de recherche. <annotation link="unsubscribe">Désabonnez-vous</annotation> à tout moment.</string>
     <string name="security_prioritized">Priorité à la sécurité</string>
     <string name="welcome_message_1">Sauvegardez identifiants, cartes de paiement et informations d\'identité dans votre coffre sécurisé. JAM Vault utilise un chiffrement de bout-en-bout à divulgation nulle de connaissance pour protéger ce qui est important pour vous.</string>
     <string name="welcome_message_2">Configurez le déverrouillage biométrique et la saisie automatique pour vous connecter à vos comptes sans avoir à taper une seule lettre.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Vous rencontrez un problème ?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Activez la journalisation temporaire pour collecter et inspecter les journaux localement. Lorsqu\'ils sont activés, les états des applications et les appels réseau peuvent être enregistrés — jamais d\'informations sensibles sur le coffre-fort.</string>
     <string name="to_get_started_set_a_logging_duration">Pour commencer, définissez une durée de journalisation. La journalisation s\'éteindra automatiquement après cette période, vous donnant le temps de capturer les changements lors de la reproduction des enjeux.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Les journaux seront automatiquement supprimés après 30 jours. JAM Vault ne peux accéder à vos données de journalisation que lorsque vous les partagez.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Les journaux seront automatiquement supprimés après 30 jours. JAM IT &amp; Design ne peux accéder à vos données de journalisation que lorsque vous les partagez.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Pour plus de détails sur ce qui est et n\'est pas enregistré, visitez le centre d\'aide\n<annotation link="helpCenter">JAM Vault.</annotation></string>
     <string name="logging_duration">Durée de journalisation</string>
     <string name="flight_recorder_one_hour">1 heure</string>

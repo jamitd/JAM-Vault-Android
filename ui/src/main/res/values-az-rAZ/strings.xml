@@ -766,7 +766,7 @@ Bu hesaba keçmək istəyirsiniz?</string>
     <string name="check_your_email">E-poçtunuzu yoxlayın</string>
     <string name="open_email_app">E-poçt tətbiqini aç</string>
     <string name="email_verified">E-poçt doğrulandı</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Elanlar, məsləhətlər və araşdırma fürsətləri üçün JAM Vault-dən e-poçt alın. İstənilən vaxt <annotation link="unsubscribe">abunəlikdən çıxa bilərsiniz</annotation>.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Elanlar, məsləhətlər və araşdırma fürsətləri üçün JAM IT &amp; Design-dən e-poçt alın. İstənilən vaxt <annotation link="unsubscribe">abunəlikdən çıxa bilərsiniz</annotation>.</string>
     <string name="security_prioritized">Təhlükəsizlik, prioritet</string>
     <string name="welcome_message_1">Girişləri, kart və kimlik məlumatlarınızı güvənli seyfinizdə saxlayın. JAM Vault, sizin üçün mühüm olanları qorumaq üçün zero-knowledge və ucdan-uca şifrələmə istifadə edir.</string>
     <string name="welcome_message_2">Tək bir hərf yazmadan hesablarınıza giriş etmək üçün biometrik kilid açma və avto-doldurma seçimlərini qurun.</string>
@@ -1004,7 +1004,7 @@ Bu hesaba keçmək istəyirsiniz?</string>
     <string name="to_get_started_set_a_logging_duration">Başlamaq üçün, jurnala yazma müddətini təyin edin.
 Jurnala yazma, bu müddətdən sonra avtomatik söndürüləcək, hər hansısa problemi yenidən yaradarkən
 fəaliyyəti yaxalamaq üçün sizə vaxt verəcək.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Qeydlər 30 gün sonra avtomatik silinəcək. JAM Vault, jurnal verilərinizə yalnız siz paylaşdığınız zaman erişə bilər.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Qeydlər 30 gün sonra avtomatik silinəcək. JAM IT &amp; Design, jurnal verilərinizə yalnız siz paylaşdığınız zaman erişə bilər.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Nəyin yazılıb-yazılmadığını barədə ayrıntılı məlumat üçün \n<annotation link="helpCenter">JAM Vault kömək mərkəzini ziyarət edin.</annotation></string>
     <string name="logging_duration">Jurnala yazma müddəti</string>
     <string name="flight_recorder_one_hour">1 saat</string>

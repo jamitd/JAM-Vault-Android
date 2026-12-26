@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Sjekk e-posten din</string>
     <string name="open_email_app">Opne e-postapp</string>
     <string name="email_verified">E-post stadfesta</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Få e-post frå JAM Vault for kunngjeringar, råd og forskingsmoglegheiter. Slutt å abonnere på det når som helst.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Få e-post frå JAM IT &amp; Design for kunngjeringar, råd og forskingsmoglegheiter. Slutt å abonnere på det når som helst.</string>
     <string name="security_prioritized">Sikkerheit, prioritert</string>
     <string name="welcome_message_1">Lagre påloggingar, kort og identitetar i det trygge kvelvet ditt. JAM Vault bruker nullkunnskap, ende-til-ende-kryptering for å beskytte det som er viktig for deg.</string>
     <string name="welcome_message_2">Set opp biometrisk opplåsing og autoutfyll for å logge inn på kontoane dine utan å skrive ein einaste bokstav.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Opplever du eit problem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktiver mellombels logging for å samle og inspisere loggar lokalt. Når aktivert, kan applikasjonstilstandar og nettverkskall bli logga – aldri sensitiv kvelvinformasjon.</string>
     <string name="to_get_started_set_a_logging_duration">For å komme i gang, set ein loggvarigheit. Logginga vil automatisk slå seg av etter denne perioden, og gi deg tid til å fange aktivitet medan du reproduserer eventuelle problem.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Loggar blir automatisk sletta etter 30 dagar. JAM Vault kan berre få tilgang til loggdataa dine når du deler dei.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Loggar blir automatisk sletta etter 30 dagar. JAM IT &amp; Design kan berre få tilgang til loggdataa dine når du deler dei.</string>
     <string name="for_details_on_what_is_and_isnt_logged">For detaljar om kva som blir logga og ikkje, besøk\n<annotation link="helpCenter">JAM Vault hjelpesenter.</annotation></string>
     <string name="logging_duration">Loggvarigheit</string>
     <string name="flight_recorder_one_hour">1 time</string>

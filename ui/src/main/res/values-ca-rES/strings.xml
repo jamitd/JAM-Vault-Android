@@ -767,7 +767,7 @@ Voleu canviar a aquest compte?</string>
     <string name="check_your_email">Comprova el correu</string>
     <string name="open_email_app">Obri l\'aplicació de correu</string>
     <string name="email_verified">Correu electrònic verificat</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Rep correus electrònics de JAM Vault per a anuncis, consells i oportunitats de recerca. <annotation link="unsubscribe">Donar-se de baixa</annotation> en qualsevol moment.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Rep correus electrònics de JAM IT &amp; Design per a anuncis, consells i oportunitats de recerca. <annotation link="unsubscribe">Donar-se de baixa</annotation> en qualsevol moment.</string>
     <string name="security_prioritized">Seguretat, prioritzada</string>
     <string name="welcome_message_1">Guardeu els inicis de sessió, les targetes i les identitats a la caixa forta. JAM Vault utilitza un xifratge d\'extrem a extrem de coneixement zero per protegir el que és important per a vosaltres.</string>
     <string name="welcome_message_2">Configura el desbloqueig biomètric i l\'emplenament automàtic per iniciar sessió als teus comptes sense escriure ni una lletra.</string>
@@ -1003,7 +1003,7 @@ Voleu canviar a aquest compte?</string>
     <string name="experiencing_an_issue">Estàs experimentant un problema?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Activa el registre temporal per recollir i inspeccionar els registres localment. Quan està activat, es poden registrar els estats de l\'aplicació i les trucades de xarxa—mai informació sensible del cofre.</string>
     <string name="to_get_started_set_a_logging_duration">Per començar, estableix una durada de registre. El registre s\'apagarà automàticament després d\'aquest període, donant-te temps per capturar l\'activitat mentre reprodueixes qualsevol problema.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Els registres s\'eliminaran automàticament després de 30 dies. JAM Vault només pot accedir a les teves dades de registre quan les comparteixes.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Els registres s\'eliminaran automàticament després de 30 dies. JAM IT &amp; Design només pot accedir a les teves dades de registre quan les comparteixes.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Per obtenir detalls sobre què es registra i què no, visita el\n<annotation link="helpCenter">Centre d\'ajuda de JAM Vault.</annotation></string>
     <string name="logging_duration">Durada del registre</string>
     <string name="flight_recorder_one_hour">1 hora</string>

@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Tarkasta sähköpostisi</string>
     <string name="open_email_app">Avaa sähköpostisovellus</string>
     <string name="email_verified">Sähköpostiosoite on vahvistettu</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Vastaanota JAM Vault uutiskirjeitä julkaisuista, tukiresursseista ja tutkimusmahdollisuuksista. Lopeta tilaus milloin tahansa.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Vastaanota JAM IT &amp; Design uutiskirjeitä julkaisuista, tukiresursseista ja tutkimusmahdollisuuksista. Lopeta tilaus milloin tahansa.</string>
     <string name="security_prioritized">Tietoturva etusijalla</string>
     <string name="welcome_message_1">Tallenna kirjautumistiedot, kortit and henkilöllisyydet suojattuun holviisi. JAM Vault suojaa tärkeät tietosi nollatietoisella päästä pähän -salauksella.</string>
     <string name="welcome_message_2">Määritä biometrinen avaus ja automaattitäyttö kirjautuaksesi tileillesi kirjoittamatta yhtään kirjainta.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Oletko kohdannut ongelmia?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktivoi tilapäinen lokikirjaus paikallista tallennusta ja tarkastelua varten. Kun käytössä, sovelluksen tilat ja verkkopyynnöt saatetaan kirjata – ei koskaan arkaluonteisia holvin tietoja.</string>
     <string name="to_get_started_set_a_logging_duration">Aloita asettamalla lokituksen kesto. Lokitustiedot sammuvat automaattisesti tämän ajan jälkeen, jolloin sinulla on aikaa tallentaa toimintaa ongelmien toistamisen aikana.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. JAM Vault voi tarkastella lokitietojasi vain, jos jaat ne.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Lokitiedot poistetaan automaattisesti 30 päivän kuluttua. JAM IT &amp; Design voi tarkastella lokitietojasi vain, jos jaat ne.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Lisätietoja siitä, mitä lokitetaan ja mitä ei, on\n<annotation link="helpCenter">JAM Vault ohjekeskuksessa.</annotation></string>
     <string name="logging_duration">Lokikirjauksen kesto</string>
     <string name="flight_recorder_one_hour">1 tunti</string>

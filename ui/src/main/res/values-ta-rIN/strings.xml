@@ -176,7 +176,7 @@
     <string name="no_items_for_vault">உம் பெட்டகத்தில் “%1$s”-உடன் பொருந்தும் உருப்படிகள் இல்லை</string>
     <string name="search_for_a_login_or_add_a_new_login">உள்நுழைவைத் தேடு அல்லது புது உள்நுழைவைச் சேர்</string>
     <string name="disabled">முடக்கத்தில்</string>
-    <string name="bitwarden_autofill_service_alert2">புதிய உள்நுழைவுகளை உங்கள் பெட்டகத்தில் சேர்க்க எளிதான வழி, பிட்வார்டன் தானாக நிரப்புதல் சேவையிலிருந்து ஆகும். \"அமைப்புகள்\" திரைக்குச் சென்று பிட்வார்டன் தானாக நிரப்புதல் சேவையைப் பயன்படுத்துவது பற்றி மேலும் அறிக.</string>
+    <string name="bitwarden_autofill_service_alert2">புதிய உள்நுழைவுகளை உங்கள் பெட்டகத்தில் சேர்க்க எளிதான வழி, JAM Vault தானாக நிரப்புதல் சேவையிலிருந்து ஆகும். \"அமைப்புகள்\" திரைக்குச் சென்று JAM Vault தானாக நிரப்புதல் சேவையைப் பயன்படுத்துவது பற்றி மேலும் அறிக.</string>
     <string name="autofill_noun">தன்னிரப்பு</string>
     <string name="autofill_verb">தன்னிரப்பு</string>
     <string name="autofill_or_view">இவ்வுருப்படியை தன்னிரப்ப அல்லது பார்க்க வேண்டுமா?</string>
@@ -422,7 +422,7 @@
     <string name="password_generator_policy_in_effect">ஒன்று அ மேற்பட்ட நிறுவன கொள்கைகள் உமது உருவாக்கி அமைப்புகளை பாதிக்கிறது</string>
     <string name="unable_to_save_attachment">இவ்விணைப்பை சேமிப்பதில் ஏதோ சிக்கல். சிக்கல் தொடர்ந்தால், வலைப்பெட்டகத்திலிருந்து இதைச் சேமிக்கலாம்.</string>
     <string name="save_attachment_success">சேர்ப்பு வெற்றிகரமாக சேமிக்கப்பட்டது</string>
-    <string name="autofill_tile_accessibility_required">தானாக நிரப்புதல் டைலை பயன்படுத்த பிட்வார்டன் அமைப்புகளிலிருந்து \"தானாக நிரப்புதல் அணுகல் சேவை\" என்பதை இயக்கவும்.</string>
+    <string name="autofill_tile_accessibility_required">தானாக நிரப்புதல் டைலை பயன்படுத்த JAM Vault அமைப்புகளிலிருந்து \"தானாக நிரப்புதல் அணுகல் சேவை\" என்பதை இயக்கவும்.</string>
     <string name="autofill_tile_uri_not_found">கடவுச்சொல் புலங்களேதும் கண்டறியப்படவில்லை</string>
     <string name="soft_deleting">குப்பைக்கு அனுப்புகிறது…</string>
     <string name="item_soft_deleted">உருப்படி குப்பைக்கு அனுப்பப்பட்டது.</string>
@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">உங்கள் மின்னஞ்சலை சரிபார்க்கவும்</string>
     <string name="open_email_app">மின்னஞ்சல் பயன்பாட்டைத் திற</string>
     <string name="email_verified">மின்னஞ்சல் சரிபார்க்கப்பட்டது</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">அறிவிப்புகள், ஆலோசனைகள் மற்றும் ஆராய்ச்சி வாய்ப்புகளுக்கான மின்னஞ்சல்களை JAM Vault-இடமிருந்து பெறுங்கள். எந்த நேரத்திலும் <annotation link="unsubscribe">குழுவிலக</annotation>வும்.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">அறிவிப்புகள், ஆலோசனைகள் மற்றும் ஆராய்ச்சி வாய்ப்புகளுக்கான மின்னஞ்சல்களை JAM IT &amp; Design-இடமிருந்து பெறுங்கள். எந்த நேரத்திலும் <annotation link="unsubscribe">குழுவிலக</annotation>வும்.</string>
     <string name="security_prioritized">பாதுகாப்பு, முன்னுரிமை</string>
     <string name="welcome_message_1">உள்நுழைவுகள், அட்டைகள் மற்றும் அடையாளங்களை உங்கள் பாதுகாப்பான பெட்டகத்தில் சேமிக்கவும். JAM Vault உங்களுக்கு முக்கியமானதை பாதுகாக்க பூஜ்ஜிய-அறிவு, இறுதி-முதல்-இறுதி மறைகுறியாக்கத்தைப் பயன்படுத்துகிறது.</string>
     <string name="welcome_message_2">ஒற்றை எழுத்தை கூட தட்டச்சு செய்யாமல் உங்கள் கணக்குகளில் உள்நுழைய பயோமெட்ரிக் திறப்பு மற்றும் தானியங்கு நிரப்புதல் ஆகியவற்றை அமைக்கவும்.</string>
@@ -955,7 +955,7 @@ Do you want to switch to this account?</string>
     <string name="coachmark_5_of_6">5/6</string>
     <string name="coachmark_6_of_6">6/6</string>
     <string name="use_these_options_to_adjust_your_password_to_your_account_requirements">உங்கள் கணக்கு வலைத்தளத்தின் தேவைகளைப் பூர்த்தி செய்ய உங்கள் கடவுச்சொல்லை சரிசெய்ய இந்த விருப்பங்களைப் பயன்படுத்தவும்.</string>
-    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">உங்கள் புதிய கடவுச்சொல்லை பிட்வார்டனில் சேமித்த பிறகு, உங்கள் கணக்கு வலைத்தளத்தில் அதைப் புதுப்பிக்க மறக்க வேண்டாம்.</string>
+    <string name="after_you_save_your_new_password_to_bitwarden_don_t_forget_to_update_it_on_your_account_website">உங்கள் புதிய கடவுச்சொல்லை JAM Vault-இல் சேமித்த பிறகு, உங்கள் கணக்கு வலைத்தளத்தில் அதைப் புதுப்பிக்க மறக்க வேண்டாம்.</string>
     <string name="verify_your_identity">உங்கள் அடையாளத்தை சரிபார்க்கவும்</string>
     <string name="error_loading_certificate">சான்றிதழை ஏற்றுவதில் பிழை</string>
     <string name="certificate_alias">சான்றிதழ் புனைப்பெயர்</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">ஒரு சிக்கலை எதிர்கொள்கிறீர்களா?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">பதிவுகளை உள்ளூரில் சேகரிக்க மற்றும் ஆய்வு செய்ய தற்காலிக பதிவை இயக்கவும். இயக்கப்படும்போது, பயன்பாட்டு நிலைகள் மற்றும் நெட்வொர்க் அழைப்புகள் பதிவு செய்யப்படலாம் - முக்கியமான பெட்டகத் தகவல் ஒருபோதும் இல்லை.</string>
     <string name="to_get_started_set_a_logging_duration">தொடங்குவதற்கு, ஒரு பதிவு கால அளவை அமைக்கவும். சிக்கல்களை மீண்டும் உருவாக்கும்போது செயல்பாட்டைப் பிடிக்க உங்களுக்கு நேரம் கொடுக்கும் வகையில் பதிவு தானாகவே இந்த காலத்திற்குப் பிறகு அணைக்கப்படும்.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">பதிவுகள் 30 நாட்களுக்குப் பிறகு தானாகவே நீக்கப்படும். நீங்கள் பகிரும்போது மட்டுமே JAM Vault உங்கள் பதிவு தரவை அணுக முடியும்.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">பதிவுகள் 30 நாட்களுக்குப் பிறகு தானாகவே நீக்கப்படும். நீங்கள் பகிரும்போது மட்டுமே JAM IT &amp; Design உங்கள் பதிவு தரவை அணுக முடியும்.</string>
     <string name="for_details_on_what_is_and_isnt_logged">பதிவு செய்யப்பட்டது மற்றும் பதிவு செய்யப்படாதது பற்றிய விவரங்களுக்கு, \n<annotation link="helpCenter">JAM Vault உதவி மையம்.</annotation></string>
     <string name="logging_duration">பதிவு கால அளவு</string>
     <string name="flight_recorder_one_hour">1 மணிநேரம்</string>

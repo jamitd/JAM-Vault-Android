@@ -766,7 +766,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Controlla la casella di posta</string>
     <string name="open_email_app">Apri l\'app email</string>
     <string name="email_verified">Indirizzo email verificato</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Ricevi email da JAM Vault per annunci, consigli e opportunità di ricerca. Disiscriviti in qualsiasi momento.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Ricevi email da JAM IT &amp; Design per annunci, consigli e opportunità di ricerca. Disiscriviti in qualsiasi momento.</string>
     <string name="security_prioritized">Sicurezza come priorità</string>
     <string name="welcome_message_1">Salva login, carte e identità nella tua cassaforte sicura. JAM Vault usa la crittografia end-to-end e zero-knowledge per proteggere ciò che è importante.</string>
     <string name="welcome_message_2">Imposta lo sblocco biometrico e il riempimento automatico per accedere ai tuoi account senza digitare una sola lettera.</string>
@@ -1002,7 +1002,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Hai un problema con l\'app JAM Vault?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Abilita il tracciamento (log) temporaneo di stati dell\'app e chiamate di rete, che saranno memorizzati localmente: se richiesti, potrai inviarli all\'assistenza per la risoluzione di problemi. Non saranno memorizzati o inviati dati sensibili né contenuti della cassaforte.</string>
     <string name="to_get_started_set_a_logging_duration">Per iniziare, imposta una durata della registrazione. Questa si disattiverà automaticamente dopo il periodo indicato, dandoti il tempo di acquisire informazioni durante la riproduzione del problema.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">I file di log verranno automaticamente eliminati dopo 30 giorni. JAM Vault può accedere ai dati dei log solo quando li condividi.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">I file di log verranno automaticamente eliminati dopo 30 giorni. JAM IT &amp; Design può accedere ai dati dei log solo quando li condividi.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Per maggiori dettagli sui dati memorizzati dal tracciamento, visita il centro di aiuto\n<annotation link="helpCenter">JAM Vault.</annotation></string>
     <string name="logging_duration">Durata del tracciamento (log)</string>
     <string name="flight_recorder_one_hour">1 ora</string>

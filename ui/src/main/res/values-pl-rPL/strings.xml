@@ -774,7 +774,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="check_your_email">Sprawdź swoją pocztę e-mail</string>
     <string name="open_email_app">Otwórz aplikację poczty e-mail</string>
     <string name="email_verified">Adres e-mail został zweryfikowany</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Otrzymuj wiadomości e-mail od JAM Vault z ogłoszeniami, poradami i możliwościami badawczymi. <annotation link="unsubscribe">Możesz anulować subskrypcję</annotation> w dowolnym momencie.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Otrzymuj wiadomości e-mail od JAM IT &amp; Design z ogłoszeniami, poradami i możliwościami badawczymi. <annotation link="unsubscribe">Możesz anulować subskrypcję</annotation> w dowolnym momencie.</string>
     <string name="security_prioritized">Priorytetowe bezpieczeństwo</string>
     <string name="welcome_message_1">Zapisz dane logowania, karty i tożsamości w bezpiecznym sejfie. JAM Vault używa szyfrowania end-to-end w celu ochrony tego, co jest dla Ciebie ważne.</string>
     <string name="welcome_message_2">Skonfiguruj odblokowywanie biometryczne i autouzupełnianie, aby logować się do swoich kont bez wpisywania nawet jednej litery.</string>
@@ -1014,7 +1014,7 @@ Czy chcesz przełączyć się na to konto?</string>
     <string name="experiencing_an_issue">Doświadczasz problemów?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Włącz tymczasowy rejestrowanie, aby zbierać i sprawdzać logi lokalnie. Po włączeniu tej opcji możliwe jest rejestrowanie stanów aplikacji i żądań sieciowych — żadnych poufnych informacji z sejfu.</string>
     <string name="to_get_started_set_a_logging_duration">Aby rozpocząć, ustaw czas rejestrowania logów. Rejestrowanie zostanie automatycznie wyłączone po tym okresie, dając czas na zapisanie aktywności podczas odtwarzania wszelkich problemów.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Logi zostaną automatycznie usunięte po 30 dniach. JAM Vault może uzyskać dostęp do logów tylko wtedy, gdy je udostępnisz.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Logi zostaną automatycznie usunięte po 30 dniach. JAM IT &amp; Design może uzyskać dostęp do logów tylko wtedy, gdy je udostępnisz.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Szczegółowe informacje na temat tego, co jest, a co nie jest rejestrowane, możesz znaleźć w <annotation link="helpCenter">centrum pomocy JAM Vault.</annotation></string>
     <string name="logging_duration">Czas rejestrowania logów</string>
     <string name="flight_recorder_one_hour">1 godzina</string>

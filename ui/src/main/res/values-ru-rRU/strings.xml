@@ -775,7 +775,7 @@
     <string name="check_your_email">Проверьте свою почту</string>
     <string name="open_email_app">Открыть приложение электронной почты</string>
     <string name="email_verified">Email подтвержден</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Получайте электронные письма от JAM Vault с анонсами, советами и возможностями для исследований. <annotation link="unsubscribe">Отписаться</annotation> можно в любое время.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Получайте электронные письма от JAM IT &amp; Design с анонсами, советами и возможностями для исследований. <annotation link="unsubscribe">Отписаться</annotation> можно в любое время.</string>
     <string name="security_prioritized">Безопасность, приоритет</string>
     <string name="welcome_message_1">Сохраняйте логины, карты и личную информацию в своем защищенном хранилище. JAM Vault использует сквозное шифрование, чтобы защитить то, что для вас важно.</string>
     <string name="welcome_message_2">Настройте биометрическую разблокировку и автозаполнение, чтобы входить в свои аккаунты, не набирая ни одной буквы.</string>
@@ -1015,7 +1015,7 @@
     <string name="experiencing_an_issue">Испытываете проблемы?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Включите временное логирование для сбора и изучения логов локально. Если эта опция включена, в журнал могут записываться состояния приложений и сетевые вызовы, но не конфиденциальная информация хранилища.</string>
     <string name="to_get_started_set_a_logging_duration">Чтобы начать работу, задайте продолжительность записи логов. По истечении этого периода запись логов автоматически отключится, что обеспечит вам возможность зафиксировать действия при воспроизведении любых проблем.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Логи автоматически удаляются через 30 дней. JAM Vault может получить доступ к данным журнала только в том случае, если вы их предоставите.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Логи автоматически удаляются через 30 дней. JAM IT &amp; Design может получить доступ к данным журнала только в том случае, если вы их предоставите.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Для получения подробной информации о том, что логируется, а что нет, посетите\n<annotation link="helpCenter">Справочный центр JAM Vault.</annotation></string>
     <string name="logging_duration">Продолжительность записи логов</string>
     <string name="flight_recorder_one_hour">1 час</string>

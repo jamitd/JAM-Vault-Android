@@ -227,7 +227,7 @@
     <string name="environment_saved">എന്വിയാണമെന്റ് URL സംരക്ഷിച്ചു.</string>
     <string name="identity_url">ഐഡന്റിറ്റി സെർവർ URL</string>
     <string name="self_hosted_environment">സ്വയം ഹോസ്റ്റുചെയ്‌ത എൻവിയോണ്മെന്റ്</string>
-    <string name="self_hosted_environment_footer">തങ്ങളുടെ  പരിസരത്ത് ചെയ്യുന്ന ബിറ്റ് വാർഡൻ ഇൻസ്റ്റാളേഷന്റെ അടിസ്ഥാന URL വ്യക്തമാക്കുക.</string>
+    <string name="self_hosted_environment_footer">തങ്ങളുടെ  പരിസരത്ത് ചെയ്യുന്ന JAM Vault ഇൻസ്റ്റാളേഷന്റെ അടിസ്ഥാന URL വ്യക്തമാക്കുക.</string>
     <string name="server_url">സെർവർ URL</string>
     <string name="web_vault_url">വെബ് വാൾട് സെർവർ URL</string>
     <string name="custom_fields">ഇഷ്‌ടാനുസൃത ഫീൽഡുകൾ</string>
@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">നിങ്ങളുടെ ഇമെയിൽ പരിശോധിക്കുക</string>
     <string name="open_email_app">ഇമെയിൽ ആപ്പ് തുറക്കുക</string>
     <string name="email_verified">ഇമെയിൽ പരിശോധിച്ചു</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">പ്രഖ്യാപനങ്ങൾ, ഉപദേശങ്ങൾ, ഗവേഷണ അവസരങ്ങൾ എന്നിവയ്ക്കായി JAM Vault-ൽ നിന്ന് ഇമെയിലുകൾ നേടുക. ഏത് സമയത്തും <annotation link="unsubscribe">അൺസബ്സ്ക്രൈബ് ചെയ്യുക</annotation>.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">പ്രഖ്യാപനങ്ങൾ, ഉപദേശങ്ങൾ, ഗവേഷണ അവസരങ്ങൾ എന്നിവയ്ക്കായി JAM IT &amp; Design-ൽ നിന്ന് ഇമെയിലുകൾ നേടുക. ഏത് സമയത്തും <annotation link="unsubscribe">അൺസബ്സ്ക്രൈബ് ചെയ്യുക</annotation>.</string>
     <string name="security_prioritized">സുരക്ഷ, മുൻഗണന</string>
     <string name="welcome_message_1">ലോഗിനുകൾ, കാർഡുകൾ, ഐഡന്റിറ്റികൾ എന്നിവ നിങ്ങളുടെ സുരക്ഷിത വോൾട്ടിലേക്ക് സംരക്ഷിക്കുക. നിങ്ങൾക്ക് പ്രധാനപ്പെട്ട കാര്യങ്ങൾ സംരക്ഷിക്കാൻ JAM Vault സീറോ-നോളജ്, എൻഡ്-ടു-എൻഡ് എൻക്രിപ്ഷൻ ഉപയോഗിക്കുന്നു.</string>
     <string name="welcome_message_2">ഒരു അക്ഷരം പോലും ടൈപ്പ് ചെയ്യാതെ നിങ്ങളുടെ അക്കൗണ്ടുകളിലേക്ക് ലോഗിൻ ചെയ്യാൻ ബയോമെട്രിക് അൺലോക്കും ഓട്ടോഫില്ലും സജ്ജീകരിക്കുക.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">ഒരു പ്രശ്നം അനുഭവപ്പെടുന്നുണ്ടോ?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">ലോഗുകൾ പ്രാദേശികമായി ശേഖരിക്കാനും പരിശോധിക്കാനും താൽക്കാലിക ലോഗിംഗ് പ്രവർത്തനക്ഷമമാക്കുക. പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, ആപ്ലിക്കേഷൻ അവസ്ഥകളും നെറ്റ്വർക്ക് കോളുകളും ലോഗ് ചെയ്യപ്പെട്ടേക്കാം—ഒരിക്കലും സെൻസിറ്റീവ് വോൾട്ട് വിവരങ്ങളല്ല.</string>
     <string name="to_get_started_set_a_logging_duration">ആരംഭിക്കുന്നതിന്, ഒരു ലോഗിംഗ് ദൈർഘ്യം സജ്ജീകരിക്കുക. ഈ കാലയളവിനുശേഷം ലോഗിംഗ് യാന്ത്രികമായി ഓഫാകും, ഏതെങ്കിലും പ്രശ്നങ്ങൾ പുനർനിർമ്മിക്കുമ്പോൾ പ്രവർത്തനം ക്യാപ്ചർ ചെയ്യാൻ നിങ്ങൾക്ക് സമയം നൽകുന്നു.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">30 ദിവസങ്ങൾക്ക് ശേഷം ലോഗുകൾ യാന്ത്രികമായി ഇല്ലാതാക്കപ്പെടും. നിങ്ങൾ അത് പങ്കിടുമ്പോൾ മാത്രമേ JAM Vault-ന് നിങ്ങളുടെ ലോഗ് ഡാറ്റ ആക്സസ് ചെയ്യാൻ കഴിയൂ.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">30 ദിവസങ്ങൾക്ക് ശേഷം ലോഗുകൾ യാന്ത്രികമായി ഇല്ലാതാക്കപ്പെടും. നിങ്ങൾ അത് പങ്കിടുമ്പോൾ മാത്രമേ JAM IT &amp; Design-ന് നിങ്ങളുടെ ലോഗ് ഡാറ്റ ആക്സസ് ചെയ്യാൻ കഴിയൂ.</string>
     <string name="for_details_on_what_is_and_isnt_logged">എന്താണ് ലോഗ് ചെയ്യപ്പെടുന്നതെന്നും അല്ലാത്തതെന്നും വിശദാംശങ്ങൾക്ക്, \n<annotation link="helpCenter">JAM Vault സഹായ കേന്ദ്രം.</annotation> സന്ദർശിക്കുക</string>
     <string name="logging_duration">ലോഗിംഗ് ദൈർഘ്യം</string>
     <string name="flight_recorder_one_hour">1 മണിക്കൂർ</string>

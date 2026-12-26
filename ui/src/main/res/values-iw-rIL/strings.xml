@@ -771,7 +771,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">בדוק את הדוא\"ל שלך</string>
     <string name="open_email_app">פתח יישום דוא\"ל</string>
     <string name="email_verified">דוא\"ל אומת</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">קבל הודעות דוא\"ל מאת JAM Vault עבור הכרזות, ייעוץ, והזדמנויות מחקר. <annotation link="unsubscribe">בטל הרשמה</annotation> בכל עת.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">קבל הודעות דוא\"ל מאת JAM IT &amp; Design עבור הכרזות, ייעוץ, והזדמנויות מחקר. <annotation link="unsubscribe">בטל הרשמה</annotation> בכל עת.</string>
     <string name="security_prioritized">אבטחה, מועדפת</string>
     <string name="welcome_message_1">שמור כניסות, כרטיסים, וזהויות לכספת המאובטחת שלך. JAM Vault משתמש בהצפנה מקצה־לקצה באפס ידיעה כדי להגן על מה שחשוב לך.</string>
     <string name="welcome_message_2">הגדר ביטול נעילה ביומטרי ומילוי אוטומטי כדי להיכנס לחשבונות שלך מבלי להקליד אות אחת.</string>
@@ -1009,7 +1009,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">חווה בעיה?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">אפשר תיעוד זמני כדי לאסוף ולבחון יומנים באופן מקומי. כאשר מופעל, מצבי היישום וקריאות רשת עשויות להיות מתועדות—לעולם לא מידע כספת רגיש.</string>
     <string name="to_get_started_set_a_logging_duration">כדי להתחיל בעבודה, הגדר משך זמן תיעוד. התיעוד יכובה באופן אוטומטי לאחר תקופה זו, מה שנותן לך זמן כדי ללכוד פעילות בזמן שחזור בעיות כלשהן.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">היומנים יימחקו באופן אוטומטי לאחר 30 ימים. JAM Vault יכול לגשת לנתוני היומנים שלך רק כאשר אתה משתף אותם.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">היומנים יימחקו באופן אוטומטי לאחר 30 ימים. JAM IT &amp; Design יכול לגשת לנתוני היומנים שלך רק כאשר אתה משתף אותם.</string>
     <string name="for_details_on_what_is_and_isnt_logged">לפרטים על מה שמתועד ומה שלא מתועד, בקר את \n<annotation link="helpCenter">מרכז העזרה של JAM Vault.</annotation></string>
     <string name="logging_duration">משך זמן התיעוד</string>
     <string name="flight_recorder_one_hour">שעה</string>

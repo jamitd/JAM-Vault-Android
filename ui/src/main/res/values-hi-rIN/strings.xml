@@ -766,7 +766,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">अपना ईमेल जांचें</string>
     <string name="open_email_app">ईमेल ऐप खोलें</string>
     <string name="email_verified">ईमेल सत्यापित</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">घोषणाओं, सलाह और शोध के अवसरों के लिए JAM Vault से ईमेल प्राप्त करें। किसी भी समय <annotation link="unsubscribe">सदस्यता समाप्त करें</annotation>।</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">घोषणाओं, सलाह और शोध के अवसरों के लिए JAM IT &amp; Design से ईमेल प्राप्त करें। किसी भी समय <annotation link="unsubscribe">सदस्यता समाप्त करें</annotation>।</string>
     <string name="security_prioritized">सुरक्षा, प्राथमिकता पर</string>
     <string name="welcome_message_1">लॉगिन, कार्ड और पहचान को अपने सुरक्षित वॉल्ट में सहेजें। JAM Vault आपके लिए महत्वपूर्ण चीज़ों की सुरक्षा के लिए जीरो-नॉलेज, एंड-टू-एंड एन्क्रिप्शन का उपयोग करता है।</string>
     <string name="welcome_message_2">एक भी अक्षर टाइप किए बिना अपने खातों में लॉग इन करने के लिए बायोमेट्रिक अनलॉक और ऑटोफिल सेट करें।</string>
@@ -1002,7 +1002,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">कोई समस्या आ रही है?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">स्थानीय रूप से लॉग एकत्र करने और निरीक्षण करने के लिए अस्थायी लॉगिंग सक्षम करें। सक्षम होने पर, एप्लिकेशन स्थितियों और नेटवर्क कॉल को लॉग किया जा सकता है—कभी भी संवेदनशील वॉल्ट जानकारी नहीं।</string>
     <string name="to_get_started_set_a_logging_duration">शुरू करने के लिए, लॉगिंग अवधि निर्धारित करें। इस अवधि के बाद लॉगिंग स्वचालित रूप से बंद हो जाएगी, जिससे आपको किसी भी समस्या को पुन: उत्पन्न करते समय गतिविधि को कैप्चर करने का समय मिलेगा।</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">30 दिनों के बाद लॉग स्वचालित रूप से हटा दिए जाएंगे। JAM Vault आपके लॉग डेटा तभी पहुँच सकता है जब आप इसे साझा करते हैं।</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">30 दिनों के बाद लॉग स्वचालित रूप से हटा दिए जाएंगे। JAM IT &amp; Design आपके लॉग डेटा तभी पहुँच सकता है जब आप इसे साझा करते हैं।</string>
     <string name="for_details_on_what_is_and_isnt_logged">क्या लॉग किया जाता है और क्या नहीं, इसके विवरण के लिए,\n<annotation link="helpCenter">JAM Vault सहायता केंद्र</annotation> पर जाएँ।</string>
     <string name="logging_duration">लॉगिंग अवधि</string>
     <string name="flight_recorder_one_hour">1 घंटा</string>

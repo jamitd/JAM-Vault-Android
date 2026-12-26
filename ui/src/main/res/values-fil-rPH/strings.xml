@@ -740,8 +740,8 @@ Do you want to switch to this account?</string>
     <string name="duo_two_step_login_is_required_for_your_account">Kinakailangan ang Duo two-step login para sa iyong account.</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Sundin ang mga hakbang mula sa Duo upang matapos ang pag-log in.</string>
     <string name="launch_duo">Ilunsad ang Duo</string>
-    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Ang iyong passkey ay ise-save sa iyong JAM Vault vault para sa %1$s</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ang iyong password ay ise-save sa iyong JAM Vault vault para sa %1$s</string>
+    <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Ang iyong passkey ay ise-save sa iyong JAM Vault para sa %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Ang iyong password ay ise-save sa iyong JAM Vault para sa %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Hindi sinusuportahan ang mga passkey para sa app na ito</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Nabigo ang operasyon ng passkey dahil hindi privileged ang browser</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Nabigo ang operasyon ng passkey dahil hindi tumutugma ang signature ng browser</string>
@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Tingnan ang iyong email</string>
     <string name="open_email_app">Buksan ang email app</string>
     <string name="email_verified">Na-verify ang email</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Makatanggap ng mga email mula sa JAM Vault para sa mga anunsyo, payo, at mga pagkakataon sa pananaliksik. <annotation link="unsubscribe">Mag-unsubscribe</annotation> anumang oras.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Makatanggap ng mga email mula sa JAM IT &amp; Design para sa mga anunsyo, payo, at mga pagkakataon sa pananaliksik. <annotation link="unsubscribe">Mag-unsubscribe</annotation> anumang oras.</string>
     <string name="security_prioritized">Seguridad, prayoridad</string>
     <string name="welcome_message_1">I-save ang mga login, card, at pagkakakilanlan sa iyong secure na baul. Gumagamit ang JAM Vault ng zero-knowledge, end-to-end encryption upang protektahan ang mahalaga sa iyo.</string>
     <string name="welcome_message_2">Mag-set up ng biometric unlock at autofill upang mag-log in sa iyong mga account nang hindi nagta-type ng kahit isang letra.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Nakakaranas ng isyu?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">I-enable ang pansamantalang pag-log upang mangolekta at siyasatin ang mga log nang lokal. Kapag naka-enable, maaaring ma-log ang mga estado ng application at mga network call—hindi kailanman sensitibong impormasyon ng baul.</string>
     <string name="to_get_started_set_a_logging_duration">Upang magsimula, magtakda ng tagal ng pag-log. Awtomatikong mag-o-off ang pag-log pagkatapos ng panahong ito, na nagbibigay sa iyo ng oras upang makuha ang aktibidad habang ginagaya ang anumang mga isyu.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Awtomatikong tatanggalin ang mga log pagkatapos ng 30 araw. Ang JAM Vault ay makaka-access lamang sa iyong log data kapag ibinahagi mo ito.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Awtomatikong tatanggalin ang mga log pagkatapos ng 30 araw. Ang JAM IT &amp; Design ay makaka-access lamang sa iyong log data kapag ibinahagi mo ito.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Para sa mga detalye kung ano ang nalo-log at hindi, bisitahin ang\n<annotation link="helpCenter">JAM Vault help center.</annotation></string>
     <string name="logging_duration">Tagal ng pag-log</string>
     <string name="flight_recorder_one_hour">1 oras</string>
@@ -1128,7 +1128,7 @@ Do you want to switch to this account?</string>
     <string name="take_me_to_app_settings">Dalhin ako sa mga setting ng app</string>
     <string name="something_went_wrong">May nangyaring mali</string>
     <string name="please_try_again">Mangyaring subukan muli</string>
-    <string name="copy_to_bitwarden_vault">Kopyahin sa JAM Vault vault</string>
+    <string name="copy_to_bitwarden_vault">Kopyahin sa JAM Vault</string>
     <string name="default_save_option">Default na opsyon sa pag-save</string>
     <string name="save_to_bitwarden">I-save sa JAM Vault</string>
     <string name="save_here">I-save dito</string>
@@ -1194,7 +1194,7 @@ Do you want to switch to this account?</string>
     <string name="verify_your_master_password">I-verify ang iyong master password</string>
     <string name="having_trouble_with_autofill">Nagkakaroon ng problema sa autofill?</string>
     <string name="access_help_and_troubleshooting_documentation_here">I-access ang tulong at dokumentasyon sa pag-troubleshoot dito</string>
-    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Mag-import ng mga password, passkey, at iba pang uri ng item mula sa iyong JAM Vault vault.</string>
+    <string name="import_passwords_passkeys_and_other_item_types_from_your_vault">Mag-import ng mga password, passkey, at iba pang uri ng item mula sa iyong JAM Vault.</string>
     <string name="items_to_import">Mga item na i-import</string>
     <string name="exporting_items">Nag-e-export ng mga item…</string>
     <string name="passwords">Mga password</string>

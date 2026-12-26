@@ -770,7 +770,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Provjerite svoju e-poštu</string>
     <string name="open_email_app">Otvori aplikaciju e-pošte</string>
     <string name="email_verified">E-pošta potvrđena</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Primajte e-poštu od JAM Vault za najave, savjete i mogućnosti istraživanja. <annotation link="unsubscribe">Odjavite se</annotation> bilo kada.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Primajte e-poštu od JAM IT &amp; Design za najave, savjete i mogućnosti istraživanja. <annotation link="unsubscribe">Odjavite se</annotation> bilo kada.</string>
     <string name="security_prioritized">Sigurnost na prvom mjestu</string>
     <string name="welcome_message_1">Spremite prijave, kartice i identitete u svoj sigurni trezor. JAM Vault koristi enkripciju bez znanja i kraja do kraja kako bi zaštitio ono što vam je važno.</string>
     <string name="welcome_message_2">Postavite biometrijsko otključavanje i automatsko popunjavanje za prijavu na svoje račune bez kucanja ijednog slova.</string>
@@ -1008,7 +1008,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Imate problem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Omogućite privremeno evidentiranje za prikupljanje i pregled dnevnika lokalno. Kada je omogućeno, stanja aplikacije i mrežni pozivi mogu biti evidentirani—nikada osjetljive informacije iz trezora.</string>
     <string name="to_get_started_set_a_logging_duration">Za početak, postavite trajanje evidentiranja. Evidentiranje  će se automatski isključiti nakon ovog perioda, dajući vam vremena da zabilježite aktivnost dok reproducirate  bilo kakve probleme.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Dnevnici će biti automatski obrisani nakon 30 dana. JAM Vault može pristupiti vašim podacima dnevnika samo kada ih podijelite.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Dnevnici će biti automatski obrisani nakon 30 dana. JAM IT &amp; Design može pristupiti vašim podacima dnevnika samo kada ih podijelite.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Za detalje o tome šta se evidentira, a šta ne, posjetite\n<annotation link="helpCenter">JAM Vault centar za pomoć.</annotation></string>
     <string name="logging_duration">Trajanje evidentiranja</string>
     <string name="flight_recorder_one_hour">1 sat</string>

@@ -783,7 +783,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">تحقق من بريدك الإلكتروني</string>
     <string name="open_email_app">افتح تطبيق البريد الإلكتروني</string>
     <string name="email_verified">تم التحقق من البريد الإلكتروني</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">الحصول على رسائل بريد إلكتروني من JAM Vault للإعلانات، والنصائح، وفرص البحث. <annotation link="unsubscribe">يمكنك إلغاء الاشتراك</annotation> في أي وقت.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">الحصول على رسائل بريد إلكتروني من JAM IT &amp; Design للإعلانات، والنصائح، وفرص البحث. <annotation link="unsubscribe">يمكنك إلغاء الاشتراك</annotation> في أي وقت.</string>
     <string name="security_prioritized">الأمن، مرتب حسب الأولوية</string>
     <string name="welcome_message_1">حفظ تسجيلات الدخول والبطاقات والهويات إلى خزنتك الآمنة. يستخدم JAM Vault المعرفة الصفرية، التشفير من النهاية إلى النهاية لحماية ما هو مهم بالنسبة لك.</string>
     <string name="welcome_message_2">قم بإعداد فتح فتح القفل بالمصادقة البيومترية  والتعبئة التلقائية لتسجيل الدخول إلى حساباتك دون كتابة حرف واحد.</string>
@@ -991,7 +991,7 @@ Do you want to switch to this account?</string>
     <string name="unsupported_certificate_type">نوع الشهادة غير مدعوم</string>
     <string name="certificate_password_incorrect">كلمة مرور الشهادة غير صحيحة</string>
     <string name="invalid_certificate_chain">سلسلة الشهادات غير صالحة</string>
-    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">واستخدام شهادة النظام أقل أمنا من تخزين الشهادة مع شركة بت وردين. سيتم عرض قائمة من شهادات النظام المتاحة إذا تم تثبيت واحدة بالفعل.</string>
+    <string name="system_certificates_are_not_as_secure_as_importing_certificates_to_bitwarden">واستخدام شهادة النظام أقل أمنا من تخزين الشهادة مع شركة JAM Vault. سيتم عرض قائمة من شهادات النظام المتاحة إذا تم تثبيت واحدة بالفعل.</string>
     <string name="link">رابط</string>
     <string name="passkey_operation_failed_because_host_url_is_not_present_in_request">فشلت عملية إدخال مفتاح المرور لأن عنوان URL المضيف غير موجود في الطلب.</string>
     <string name="passkey_operation_failed_because_app_signature_is_invalid">فشلت عملية مفتاح المرور لأن توقيع التطبيق غير صالح.</string>
@@ -1028,7 +1028,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">تجربة مشكلة؟</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">تمكين التسجيل المؤقت لجمع السجلات وفحصها محليا. عند التمكين، قد يتم تسجيل حالات التطبيق والمكالمات الشبكية - لا يتم أبدا تسجيل معلومات المخزن الحساسة.</string>
     <string name="to_get_started_set_a_logging_duration">للبدء، قم بتعيين مدة تسجيل السجلات. سيتم إيقاف التسجيل تلقائيا بعد هذه الفترة، مما يتيح لك الوقت لالتقاط النشاط في حالة تكرر حدوث أي مشاكل.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">سيتم حذف السجلات تلقائيًا بعد 30 يومًا. JAM Vault قادر على الوصول إلى بيانات السجل الخاص بك فقط عند مشاركته.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">سيتم حذف السجلات تلقائيًا بعد 30 يومًا. JAM IT &amp; Design قادر على الوصول إلى بيانات السجل الخاص بك فقط عند مشاركته.</string>
     <string name="for_details_on_what_is_and_isnt_logged">للحصول على تفاصيل حول ما هو ولا يتم تسجيله، قم بزيارة\n<annotation link="helpCenter">JAM Vault مركز المساعدة.</annotation></string>
     <string name="logging_duration">مدة التسجيل</string>
     <string name="flight_recorder_one_hour">ساعة واحدة</string>

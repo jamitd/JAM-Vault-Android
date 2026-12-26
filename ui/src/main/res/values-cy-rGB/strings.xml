@@ -783,7 +783,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Gwiriwch eich e-bost</string>
     <string name="open_email_app">Agor ap e-bost</string>
     <string name="email_verified">E-bost wedi\'i ddilysu</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Cewch e-byst gan JAM Vault am gyhoeddiadau, cyngor, a chyfleoedd ymchwil. <annotation link="unsubscribe">Dadgofrestru</annotation> unrhyw bryd.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Cewch e-byst gan JAM IT &amp; Design am gyhoeddiadau, cyngor, a chyfleoedd ymchwil. <annotation link="unsubscribe">Dadgofrestru</annotation> unrhyw bryd.</string>
     <string name="security_prioritized">Diogelwch, yn flaenoriaeth</string>
     <string name="welcome_message_1">Cadwch fewngofnodiadau, cardiau, a hunaniaethau i\'ch cwpwrdd diogel. Mae JAM Vault yn defnyddio amgryptio di-gwybodaeth, pen-i-ben i ddiogelu\'r hyn sy\'n bwysig i chi.</string>
     <string name="welcome_message_2">Sefydlwch ddatgloi biometrig a llenwi awtomatig i fewngofnodi i\'ch cyfrifon heb deipio un llythyren.</string>
@@ -1027,7 +1027,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Yn cael problem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Galluogi logio dros dro i gasglu ac archwilio logiau\'n lleol. Pan fydd wedi\'i alluogi, gellir logio cyflyrau cymhwysiad a galwadau rhwydwaith—byth gwybodaeth sensitif cwpwrdd.</string>
     <string name="to_get_started_set_a_logging_duration">I ddechrau, gosodwch hyd logio. Bydd logio yn diffodd yn awtomatig ar ôl y cyfnod hwn, gan roi amser i chi ddal gweithgaredd wrth ailgynhyrchu unrhyw broblemau.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Bydd logiau\'n cael eu dileu\'n awtomatig ar ôl 30 diwrnod. Dim ond pan fyddwch yn ei rannu y gall JAM Vault gael mynediad at eich data log.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Bydd logiau\'n cael eu dileu\'n awtomatig ar ôl 30 diwrnod. Dim ond pan fyddwch yn ei rannu y gall JAM IT &amp; Design gael mynediad at eich data log.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Am fanylion am yr hyn sy\'n cael ei logio a\'r hyn nad yw\'n cael ei logio, ewch i\n<annotation link="helpCenter">ganolfan gymorth JAM Vault.</annotation></string>
     <string name="logging_duration">Hyd logio</string>
     <string name="flight_recorder_one_hour">ar ôl awr</string>

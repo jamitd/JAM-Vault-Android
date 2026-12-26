@@ -765,7 +765,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Begiratu zure posta elektronikoa</string>
     <string name="open_email_app">Ireki posta elektronikoko aplikazioa</string>
     <string name="email_verified">Helbide elektronikoa egiaztatuta</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Jaso JAM Vault-en mezu elektronikoak iragarpenetarako, aholkuetarako eta ikerketa-aukeretarako. <annotation link="unsubscribe">Harpidetza kendu</annotation> nahi duzunean.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Jaso JAM IT &amp; Design-en mezu elektronikoak iragarpenetarako, aholkuetarako eta ikerketa-aukeretarako. <annotation link="unsubscribe">Harpidetza kendu</annotation> nahi duzunean.</string>
     <string name="security_prioritized">Segurtasuna, lehentasunezkoa</string>
     <string name="welcome_message_1">Gorde saioak, txartelak eta identitateak zure kutxa seguruan. JAM Vault-ek zero-ezagutza eta muturretik muturrerako enkriptatzea erabiltzen du zuretzat garrantzitsua dena babesteko.</string>
     <string name="welcome_message_2">Konfiguratu desblokeo biometrikoa eta autobeteketa zure kontuetan saioa hasteko letrarik idatzi gabe.</string>
@@ -1001,7 +1001,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Arazo bat jasaten ari zara?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Gaitu aldi baterako erregistroa logak tokian biltzeko eta ikuskatzeko. Gaituta dagoenean, aplikazioaren egoerak eta sare-deiak erregistra daitezke—inoiz kutxako informazio sentikorra.</string>
     <string name="to_get_started_set_a_logging_duration">Hasteko, ezarri erregistroaren iraupena. Erregistroa automatikoki itzaliko da epe hori igaro ondoren, jarduera harrapatzeko eta arazoak erreproduzitzeko denbora emanez.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Erregistroak automatikoki ezabatuko dira 30 egunen buruan. JAM Vault-ek zure erregistro-datuak atzi ditzake soilik partekatzen dituzunean.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Erregistroak automatikoki ezabatuko dira 30 egunen buruan. JAM IT &amp; Design-ek zure erregistro-datuak atzi ditzake soilik partekatzen dituzunean.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Zer erregistratzen den eta zer ez jakiteko, bisitatu\n<annotation link="helpCenter">JAM Vault laguntza-zentroa.</annotation></string>
     <string name="logging_duration">Erregistroaren iraupena</string>
     <string name="flight_recorder_one_hour">Ordu 1</string>

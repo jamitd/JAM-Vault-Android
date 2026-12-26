@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Gaan u e-pos na</string>
     <string name="open_email_app">Maak e-posprogram oop</string>
     <string name="email_verified">E-pos geverifieer</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Ontvang e-posse van JAM Vault vir aankondigings, advies en navorsingsgeleenthede. <annotation link="unsubscribe">Teken te eniger tyd uit</annotation>.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Ontvang e-posse van JAM IT &amp; Design vir aankondigings, advies en navorsingsgeleenthede. <annotation link="unsubscribe">Teken te eniger tyd uit</annotation>.</string>
     <string name="security_prioritized">Sekuriteit, geprioritiseer</string>
     <string name="welcome_message_1">Stoor aanmeldings, kaarte en identiteite in u veilige kluis. JAM Vault gebruik nul-kennis, end-tot-end-enkripsie om te beskerm wat vir u belangrik is.</string>
     <string name="welcome_message_2">Stel biometriese ontsluiting en outovul op om by u rekeninge aan te meld sonder om \'n enkele letter te tik.</string>
@@ -1004,7 +1004,7 @@ Hier is hoe:</string>
     <string name="experiencing_an_issue">Ondervind u \'n probleem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktiveer tydelike logging om logs plaaslik te versamel en te inspekteer. Wanneer geaktiveer, kan programtoestande en netwerkoproepe gelog word—nooit sensitiewe kluisinligting nie.</string>
     <string name="to_get_started_set_a_logging_duration">Om te begin, stel ’n logduur. Loghouding sal outomaties ná hierdie tydperk afskakel, sodat u aktiwiteit kan vasvang terwyl u probleme reproduceer.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Logs sal outomaties na 30 dae uitgevee word. JAM Vault kan slegs toegang tot u logdata kry wanneer u dit deel.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Logs sal outomaties na 30 dae uitgevee word. JAM IT &amp; Design kan slegs toegang tot u logdata kry wanneer u dit deel.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Vir besonderhede oor wat gelog word en wat nie, besoek die
 <annotation link="helpCenter">JAM Vault-hulpsentrum.</annotation></string>
     <string name="logging_duration">Logduur</string>

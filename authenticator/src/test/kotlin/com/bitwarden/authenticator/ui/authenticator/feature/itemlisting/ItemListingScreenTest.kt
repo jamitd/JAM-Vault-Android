@@ -367,7 +367,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
             .performClick()
 
         composeTestRule
-            .onNodeWithText(text = "Copy to JAM Vault vault")
+            .onNodeWithText(text = "Copy to JAM Vault")
             .performClick()
 
         verify {
@@ -396,7 +396,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
             .performTouchInput { longClick() }
 
         composeTestRule
-            .onNodeWithText(text = "Copy to JAM Vault vault")
+            .onNodeWithText(text = "Copy to JAM Vault")
             .assertDoesNotExist()
     }
 

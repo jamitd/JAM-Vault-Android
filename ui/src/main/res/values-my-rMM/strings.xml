@@ -763,7 +763,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">သင့်အီးမေးလ်ကို စစ်ဆေးပါ</string>
     <string name="open_email_app">အီးမေးလ်အက်ပ် ဖွင့်ပါ</string>
     <string name="email_verified">အီးမေးလ် အတည်ပြုပြီ</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM Vault မှ ကြေညာချက်များ၊ အကြံဉာဏ်များနှင့် သုတေသနအခွင့်အလမ်းများအတွက် အီးမေးလ်များ ရယူပါ။ အချိန်မရွေး <annotation link="unsubscribe">စာရင်းဖြုတ်ပါ</annotation>။</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM IT &amp; Design မှ ကြေညာချက်များ၊ အကြံဉာဏ်များနှင့် သုတေသနအခွင့်အလမ်းများအတွက် အီးမေးလ်များ ရယူပါ။ အချိန်မရွေး <annotation link="unsubscribe">စာရင်းဖြုတ်ပါ</annotation>။</string>
     <string name="security_prioritized">လုံခြုံရေး၊ ဦးစားပေး</string>
     <string name="welcome_message_1">ဝင်ရောက်မှုများ၊ ကဒ်များနှင့် ကိုယ်ရေးအချက်အလက်များကို သင့်လုံခြုံသော ဗော်လ်တ်တွင် သိမ်းဆည်းပါ။ JAM Vault သည် သင့်အတွက် အရေးကြီးသောအရာများကို ကာကွယ်ရန် zero-knowledge၊ end-to-end ကုဒ်ဝှက်ခြင်းကို သုံးပါသည်။</string>
     <string name="welcome_message_2">စာလုံးတစ်လုံးမျှ မရိုက်ဘဲ သင့်အကောင့်များသို့ ဝင်ရောက်ရန် ဇီဝဗေဒဆိုင်ရာ သော့ဖွင့်ခြင်းနှင့် အလိုအလျောက်ဖြည့်ခြင်းကို သတ်မှတ်ပါ။</string>
@@ -997,7 +997,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">ပြဿနာတစ်ခု ကြုံတွေ့နေပါသလား?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">မှတ်တမ်းများ စုဆောင်းရန်နှင့် ဒေသတွင်း စစ်ဆေးရန် ယာယီ မှတ်တမ်းပြုခြင်းကို ဖွင့်ပါ။ ဖွင့်ထားသောအခါ၊ အက်ပ် အခြေအနေများနှင့် ကွန်ရက်ခေါ်ဆိုမှုများကို မှတ်တမ်းပြုနိုင်သည်—အရေးကြီး ဗော်လ်တ်အချက်အလက်ကို ဘယ်တော့မှ မဟုတ်ပါ။</string>
     <string name="to_get_started_set_a_logging_duration">စတင်ရန်၊ မှတ်တမ်းပြုချိန် သတ်မှတ်ပါ။ ဤကာလပြီးနောက် မှတ်တမ်းပြုခြင်းကို အလိုအလျောက် ပိတ်မည်ဖြစ်ပြီး၊ ပြဿနာများကို ပြန်လည်ဖန်တီးနေစဉ် လုပ်ဆောင်ချက်ကို ဖမ်းယူရန် အချိန်ပေးမည်။</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">မှတ်တမ်းများကို ရက် 30 ပြီးနောက် အလိုအလျောက် ဖျက်ပါမည်။ JAM Vault သည် သင့်မှတ်တမ်းဒေတာကို သင်မျှဝေမှသာ ဝင်ရောက်နိုင်သည်။</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">မှတ်တမ်းများကို ရက် 30 ပြီးနောက် အလိုအလျောက် ဖျက်ပါမည်။ JAM IT &amp; Design သည် သင့်မှတ်တမ်းဒေတာကို သင်မျှဝေမှသာ ဝင်ရောက်နိုင်သည်။</string>
     <string name="for_details_on_what_is_and_isnt_logged">မှတ်တမ်းပြုသည်နှင့် မပြုသည်အကြောင်း အသေးစိတ်အတွက်၊ \n<annotation link="helpCenter">JAM Vault Help Center</annotation> သို့ သွားရောက်ပါ။</string>
     <string name="logging_duration">မှတ်တမ်းပြုချိန်</string>
     <string name="flight_recorder_one_hour">၁ နာရီ</string>

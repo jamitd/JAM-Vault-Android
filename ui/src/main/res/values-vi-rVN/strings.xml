@@ -764,7 +764,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Kiểm tra email của bạn</string>
     <string name="open_email_app">Mở ứng dụng email</string>
     <string name="email_verified">Đã xác minh email</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Nhận email từ JAM Vault để cập nhật thông tin, lời khuyên và cơ hội nghiên cứu. <annotation link="unsubscribe">Hủy đăng ký</annotation> bất cứ lúc nào.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Nhận email từ JAM IT &amp; Design để cập nhật thông tin, lời khuyên và cơ hội nghiên cứu. <annotation link="unsubscribe">Hủy đăng ký</annotation> bất cứ lúc nào.</string>
     <string name="security_prioritized">Bảo mật, ưu tiên hàng đầu</string>
     <string name="welcome_message_1">Lưu trữ thông tin đăng nhập, thẻ tín dụng và thông tin cá nhân vào kho lưu trữ an toàn của bạn. JAM Vault sử dụng mã hóa đầu cuối không tiết lộ thông tin (zero-knowledge) để bảo vệ những gì quan trọng đối với bạn.</string>
     <string name="welcome_message_2">Cài đặt tính năng mở khóa bằng sinh trắc học và tự động điền thông tin để đăng nhập vào các tài khoản của bạn mà không cần nhập bất kỳ ký tự nào.</string>
@@ -1000,7 +1000,7 @@ Do you want to switch to this account?</string>
     <string name="to_get_started_set_a_logging_duration">Để bắt đầu, hãy thiết lập thời gian ghi nhật ký. Ghi nhật ký 
 sẽ tự động tắt sau khoảng thời gian này, cho phép bạn ghi lại hoạt động trong quá trình tái hiện 
 các vấn đề.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Nhật ký sẽ được tự động xóa sau 30 ngày. JAM Vault chỉ có thể truy cập dữ liệu nhật ký của bạn khi bạn chia sẻ nó.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Nhật ký sẽ được tự động xóa sau 30 ngày. JAM IT &amp; Design chỉ có thể truy cập dữ liệu nhật ký của bạn khi bạn chia sẻ nó.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Để biết chi tiết về những gì được và không được ghi lại, hãy truy cập\n<annotation link="helpCenter">Trung tâm hỗ trợ JAM Vault.</annotation></string>
     <string name="logging_duration">Thời gian ghi nhật ký</string>
     <string name="flight_recorder_one_hour">1 giờ</string>

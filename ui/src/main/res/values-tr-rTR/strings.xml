@@ -766,7 +766,7 @@ Bu hesaba geçmek ister misiniz?</string>
     <string name="check_your_email">E-postanızı kontrol edin</string>
     <string name="open_email_app">E-Posta uygulamasını aç</string>
     <string name="email_verified">E-posta doğrulandı</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM Vault\'dan duyurular, öneriler ve araştırmalarla ilgili e-postalar alın. İstediğiniz zaman aboneliğinizi <annotation link="unsubscribe">iptal edebilirsiniz</annotation>.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM IT &amp; Design\'dan duyurular, öneriler ve araştırmalarla ilgili e-postalar alın. İstediğiniz zaman aboneliğinizi <annotation link="unsubscribe">iptal edebilirsiniz</annotation>.</string>
     <string name="security_prioritized">Önce güvenlik</string>
     <string name="welcome_message_1">Hesaplarınızı, kartlarınızı ve kimliklerinizi güvenli kasanıza kaydedin. JAM Vault\'ın sıfır bilgi ispatlı uçtan uca şifrelemesi sizin için önemli olan her şeyi korur.</string>
     <string name="welcome_message_2">Hesaplarınıza parola yazmadan giriş yapmak için biyometrik kilit açmayı ayarlayabilirsiniz.</string>
@@ -1002,7 +1002,7 @@ Bu hesaba geçmek ister misiniz?</string>
     <string name="experiencing_an_issue">Sorun mu yaşıyorsunuz?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Geçici günlüğü etkinleştirerek günlükleri yerel olarak toplayın ve inceleyin. Etkinleştirildiğinde, uygulama durumları ve ağ çağrıları günlüğe kaydedilebilir; hassas kasa bilgileri asla kaydedilmez.</string>
     <string name="to_get_started_set_a_logging_duration">Başlamak için, günlük kaydı süresini ayarlayın. Bu süre sonunda günlük kaydı otomatik olarak kapanır ve sorunları yeniden oluştururken etkinlikleri yakalamak için zaman kazanırsınız.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Günlükler 30 gün sonra otomatik olarak silinecektir. JAM Vault günlük verilerinize yalnızca siz paylaştığınızda erişebilir.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Günlükler 30 gün sonra otomatik olarak silinecektir. JAM IT &amp; Design günlük verilerinize yalnızca siz paylaştığınızda erişebilir.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Nelerin günlüğe kaydedilip kaydedilmediği hakkında ayrıntılı bilgi için\n<annotation link="helpCenter">JAM Vault yardım merkezini ziyaret edin.</annotation></string>
     <string name="logging_duration">Log kayıt süresi</string>
     <string name="flight_recorder_one_hour">1 saat</string>

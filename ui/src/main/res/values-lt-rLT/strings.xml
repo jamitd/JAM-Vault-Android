@@ -775,7 +775,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Patikrinkite savo el. paštą</string>
     <string name="open_email_app">Atidaryti el. pašto programą</string>
     <string name="email_verified">Patvirtintas el. paštas</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Gaukite el. laiškus iš „JAM Vault“ su pranešimais, patarimais ir galimybėmis dalyvauti tyrimuose. <annotation link="unsubscribe">Atsisakyti prenumeratos</annotation> galite bet kada.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Gaukite el. laiškus iš „JAM IT &amp; Design“ su pranešimais, patarimais ir galimybėmis dalyvauti tyrimuose. <annotation link="unsubscribe">Atsisakyti prenumeratos</annotation> galite bet kada.</string>
     <string name="security_prioritized">Saugumas, kaip prioritetas</string>
     <string name="welcome_message_1">Išsaugokite prisijungimus, korteles ir tapatybes savo saugioje saugykloje. „JAM Vault“ naudoja nulinio žinojimo, galinio-galio šifravimą, kad apsaugotų tai, kas jums svarbu.</string>
     <string name="welcome_message_2">Nustatykite atrakinimą biometrija ir automatinį pildymą, kad galėtumėte prisijungti prie paskyrų neįvesdami nė vienos raidės.</string>
@@ -1015,7 +1015,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Susidūrėte su problema?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Įjunkite laikiną registravimą, kad galėtumėte rinkti ir peržiūrėti žurnalus vietoje. Kai įjungta, gali būti registruojamos programos būsenos ir tinklo užklausos – niekada jautri saugyklos informacija.</string>
     <string name="to_get_started_set_a_logging_duration">Norėdami pradėti, nustatykite registravimo trukmę. Registravimas automatiškai išsijungs pasibaigus šiam laikotarpiui, suteikdamas jums laiko užfiksuoti veiklą atkuriant problemas.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnalai bus automatiškai ištrinti po 30 dienų. „JAM Vault“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Žurnalai bus automatiškai ištrinti po 30 dienų. „JAM IT &amp; Design“ gali pasiekti jūsų žurnalo duomenis tik tada, kai juos bendrinate.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Išsamią informaciją apie tai, kas ir kas nėra registruojama, rasite\n<annotation link="helpCenter">„JAM Vault“ pagalbos centre.</annotation></string>
     <string name="logging_duration">Registravimo trukmė</string>
     <string name="flight_recorder_one_hour">1 valanda</string>

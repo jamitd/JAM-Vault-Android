@@ -767,7 +767,7 @@ Wil je naar dit account wisselen?</string>
     <string name="check_your_email">Check je e-mail</string>
     <string name="open_email_app">E-mail-app openen</string>
     <string name="email_verified">E-mailadres geverifieerd</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Ontvang e-mailberichten van JAM Vault voor aankondigingen, advies en onderzoeksmogelijkheden. Afmelden kan op ieder moment.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Ontvang e-mailberichten van JAM IT &amp; Design voor aankondigingen, advies en onderzoeksmogelijkheden. Afmelden kan op ieder moment.</string>
     <string name="security_prioritized">Security, geprioriteerd</string>
     <string name="welcome_message_1">Logins, kaarten en identiteiten in je beveiligde kluis opslaan. JAM Vault gebruikt zero-knowledge, end-to-end versleuteling om te beschermen wat belangrijk voor jou is.</string>
     <string name="welcome_message_2">Biometrische ontgrendelen en automatisch invullen instellen zodat je kunt inloggen op je accounts zonder één letter te typen.</string>
@@ -1003,7 +1003,7 @@ Wil je naar dit account wisselen?</string>
     <string name="experiencing_an_issue">Ervaar je een probleem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Ttijdelijke logging inschakelen voor het lokaal verzamelen en inspecteren van logs. Wanneer ingeschakeld, kunnen applicatie-staten en netwerkverzoeken worden gelogd—nooit gevoelige kluisinformatie.</string>
     <string name="to_get_started_set_a_logging_duration">Stel een loginduur in om te beginnen. Loggen zal automatisch uitschakelen na deze periode, waardoor je tijd hebt voor het opnemen van acties tijdens het reproduceren van problemen.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">We verwijderen logs automatisch na 30 dagen. JAM Vault heeft alleen toegang tot je loggegevens als je deze deelt.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">We verwijderen logs automatisch na 30 dagen. JAM IT &amp; Design heeft alleen toegang tot je loggegevens als je deze deelt.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Wil je meer weten over wat wel en niet wordt gelogd, bezoek dan het\n<annotation link="helpCenter">JAM Vault helpcentrum.</annotation></string>
     <string name="logging_duration">Duur van het loggen</string>
     <string name="flight_recorder_one_hour">1 uur</string>

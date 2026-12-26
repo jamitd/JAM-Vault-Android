@@ -743,7 +743,7 @@ Do you want to switch to this account?</string>
     <string name="follow_the_steps_from_duo_to_finish_logging_in">Pratite Duo korake za dovršetak prijave.</string>
     <string name="launch_duo">Pokreni Duo</string>
     <string name="your_passkey_will_be_saved_to_your_bitwarden_vault_for_x">Tvoj pristupni ključ za %1$s će biti spremljen u trezor</string>
-    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Tvoja će lozinka biti spremljena u tvoj Bitwatden trezor za %1$s</string>
+    <string name="your_password_will_be_saved_to_your_bitwarden_vault_for_x">Tvoja će lozinka biti spremljena u tvoj JAM Vault trezor za %1$s</string>
     <string name="passkeys_not_supported_for_this_app">Pristupni ključ nije podržan za ovu aplikaciju</string>
     <string name="passkey_operation_failed_because_browser_is_not_privileged">Operacija lozinke nije uspjela jer preglednik nema privilegiju</string>
     <string name="passkey_operation_failed_because_browser_signature_does_not_match">Operacija pristupnog ključa nije uspjela jer se potpis preglednika ne podudara</string>
@@ -769,7 +769,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Provjeri svoju e-poštu</string>
     <string name="open_email_app">Otvori aplikaciju za e-poštu</string>
     <string name="email_verified">e-pošta potvrđena</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Primaj e-poštu od JAM Vault s najavamam savjetima i mogućnostima istraživanja. <annotation link="unsubscribe">Otkaži pretplatu</annotation> u bilo kojem trenutku.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Primaj e-poštu od JAM IT &amp; Design s najavamam savjetima i mogućnostima istraživanja. <annotation link="unsubscribe">Otkaži pretplatu</annotation> u bilo kojem trenutku.</string>
     <string name="security_prioritized">Sigurnost je imperativ</string>
     <string name="welcome_message_1">Spremi prijave, kartice i identitete u svoj sigurni trezor. JAM Vault koristi end-to-end enkripciju bez znanja kako bi zaštitio ono što ti je važno.</string>
     <string name="welcome_message_2">Uključi biometrijsko otključavanje i auto-ispunu za prijavu bez utipkavanja ijednog slova.</string>
@@ -1009,7 +1009,7 @@ Do you want to switch to this account?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Omogući privremeno zapisivanje za lokalno prikupljanje i pregled zapisnika. Kada je omogućeno, mogu se zapisivati ​​stanja aplikacija i mrežni pozivi - nikada osjetljive informacije o trezoru.</string>
     <string name="to_get_started_set_a_logging_duration">Za početak postavi trajanje zapisivanja. Zapisivanje će se automatski isključiti nakon zadanog vremena, dajući ti vrijeme za bilježenje aktivnosti dok reproduciraš
 bilo kakav problem.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Zapisnici će se automatski izbrisati nakon 30 dana. JAM Vault može pristupiti tvojim podacima zapisnika samo kada ih podijeliš.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Zapisnici će se automatski izbrisati nakon 30 dana. JAM IT &amp; Design može pristupiti tvojim podacima zapisnika samo kada ih podijeliš.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Za detalje o tome što se bilježi, a što ne, posjeti\n<annotation link="helpCenter">JAM Vault centar za pomoć.</annotation></string>
     <string name="logging_duration">Trajanje zapisivanja</string>
     <string name="flight_recorder_one_hour">1 sat</string>

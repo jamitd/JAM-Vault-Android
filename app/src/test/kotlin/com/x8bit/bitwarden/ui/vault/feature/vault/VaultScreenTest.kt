@@ -2817,7 +2817,7 @@ class VaultScreenTest : BitwardenComposeTest() {
 
     @Test
     fun `trial welcome bottom sheet should show based on state`() {
-        val headline = "Welcome to your free JAM Vault vault"
+        val headline = "Welcome to your free JAM Vault"
         composeTestRule.onNodeWithText(headline).assertDoesNotExist()
 
         mutableStateFlow.update {
@@ -2864,7 +2864,7 @@ class VaultScreenTest : BitwardenComposeTest() {
             )
         }
 
-        composeTestRule.onNodeWithText("Welcome to your free JAM Vault vault").assertDoesNotExist()
+        composeTestRule.onNodeWithText("Welcome to your free JAM Vault").assertDoesNotExist()
     }
 
     @Test

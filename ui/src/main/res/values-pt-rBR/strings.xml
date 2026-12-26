@@ -766,7 +766,7 @@ Você deseja alternar para esta conta?</string>
     <string name="check_your_email">Confira seu e-mail</string>
     <string name="open_email_app">Abrir aplicativo de e-mail</string>
     <string name="email_verified">E-mail verificado</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Receba e-mails do JAM Vault para comunicados, conselhos e oportunidades de pesquisa. <annotation link="unsubscribe">Deinscreva-se</annotation> a qualquer momento.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Receba e-mails do JAM IT &amp; Design para comunicados, conselhos e oportunidades de pesquisa. <annotation link="unsubscribe">Deinscreva-se</annotation> a qualquer momento.</string>
     <string name="security_prioritized">Segurança, priorizada</string>
     <string name="welcome_message_1">Guarde suas senhas, cartões e documentos no seu cofre seguro. O JAM Vault usa criptografia de ponta a ponta de conhecimento zero, protegendo o que é valioso para você.</string>
     <string name="welcome_message_2">Configure o desbloqueio biométrico e o preenchimento automático para acessar suas contas sem digitar uma única letra.</string>
@@ -1002,7 +1002,7 @@ Você deseja alternar para esta conta?</string>
     <string name="experiencing_an_issue">Está tendo algum problema?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Ative o registro temporário para coletar e inspecioná-los localmente. Ao ativar, estados do aplicativo e solicitações de rede podem ser registrados - mas nunca informações sensíveis do cofre.</string>
     <string name="to_get_started_set_a_logging_duration">Para começar, configure uma duração para a coleta de registros. A coleta será desativada automaticamente depois deste período, te dando tempo para capturar atividade enquanto reproduz quaisquer problemas.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Os registros serão automaticamente apagados após 30 dias. O JAM Vault só poderá acessar os dados do registro quando você os compartilhar.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Os registros serão automaticamente apagados após 30 dias. O JAM IT &amp; Design só poderá acessar os dados do registro quando você os compartilhar.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Para mais detalhes sobre o que é ou não registrado, acesse a\n<annotation link="helpCenter">Central de Ajuda do JAM Vault.</annotation></string>
     <string name="logging_duration">Duração da coleta de registros</string>
     <string name="flight_recorder_one_hour">1 hora</string>

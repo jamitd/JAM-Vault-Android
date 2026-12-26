@@ -761,7 +761,7 @@ pilih Tambahkan TOTP untuk menyimpan kunci dengan aman</string>
     <string name="check_your_email">Periksa email Anda</string>
     <string name="open_email_app">Buka apl email</string>
     <string name="email_verified">Email berhasil terverifikasi</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Dapatkan email dari JAM Vault berisi pengumuman, tips, dan peluang riset. <annotation link="unsubscribe">Berhenti berlangganan</annotation> kapan saja.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Dapatkan email dari JAM IT &amp; Design berisi pengumuman, tips, dan peluang riset. <annotation link="unsubscribe">Berhenti berlangganan</annotation> kapan saja.</string>
     <string name="security_prioritized">Keamanan, jadi prioritas</string>
     <string name="welcome_message_1">Simpan login, kartu, dan identitas ke brankas aman Anda. JAM Vault menggunakan zero-knowledge, enkripsi end-to-end untuk melindungi data penting Anda.</string>
     <string name="welcome_message_2">Siapkan buka kunci biometrik dan isi otomatis untuk masuk ke akun tanpa mengetik satu huruf pun.</string>
@@ -995,7 +995,7 @@ pilih Tambahkan TOTP untuk menyimpan kunci dengan aman</string>
     <string name="experiencing_an_issue">Mengalami masalah?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktifkan pencatatan sementara untuk mengumpulkan dan memeriksa log secara lokal. Saat diaktifkan, status aplikasi dan panggilan jaringan mungkin dicatat—tidak pernah termasuk informasi brankas yang sensitif.</string>
     <string name="to_get_started_set_a_logging_duration">Untuk memulai, atur durasi pencatatan. Pencatatan akan otomatis berhenti setelah periode ini, memberi Anda waktu untuk menangkap aktivitas saat mereproduksi masalah.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Log akan otomatis dihapus setelah 30 hari. JAM Vault hanya dapat mengakses data log Anda ketika Anda membagikannya.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Log akan otomatis dihapus setelah 30 hari. JAM IT &amp; Design hanya dapat mengakses data log Anda ketika Anda membagikannya.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Untuk detail tentang apa yang dicatat dan tidak, kunjungi\n<annotation link="helpCenter">Pusat bantuan JAM Vault.</annotation></string>
     <string name="logging_duration">Durasi pencatatan log</string>
     <string name="flight_recorder_one_hour">1 jam</string>

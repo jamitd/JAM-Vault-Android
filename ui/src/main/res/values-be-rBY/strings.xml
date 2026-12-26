@@ -773,7 +773,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Праверце сваю электронную пошту</string>
     <string name="open_email_app">Адкрыць паштовую праграму</string>
     <string name="email_verified">Email пацверджаны</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Атрымлівайце лісты ад JAM Vault з навінамі, парадамі і магчымасцямі ўдзелу ў даследаваннях. <annotation link="unsubscribe">Адпісацца</annotation> можна ў любы час.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Атрымлівайце лісты ад JAM IT &amp; Design з навінамі, парадамі і магчымасцямі ўдзелу ў даследаваннях. <annotation link="unsubscribe">Адпісацца</annotation> можна ў любы час.</string>
     <string name="security_prioritized">Бяспека ў прыярытэце</string>
     <string name="welcome_message_1">Захоўвайце ўваходы, карты і ідэнтыфікацыйныя даныя ў вашым бяспечным сховішчы. JAM Vault выкарыстоўвае скразное шыфраванне з нулявым веданнем, каб абараніць тое, што для вас важна.</string>
     <string name="welcome_message_2">Наладзьце біяметрычную адблакіроўку і аўтазапаўненне, каб уваходзіць у свае акаўнты без уводу ніводнага знака.</string>
@@ -1013,7 +1013,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Узнікла праблема?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Уключыце часовае лагаванне, каб збіраць і праглядаць лагі лакальна. Пры ўключэнні могуць лагавацца станы праграмы і сеткавыя выклікі — ніколі канфідэнцыйная інфармацыя з сховішча.</string>
     <string name="to_get_started_set_a_logging_duration">Каб пачаць, усталяйце працягласць запісу журналаў. Запіс аўтаматычна выключыцца пасля гэтага перыяду, даючы вам час зафіксаваць дзеянні падчас узнаўлення любых праблем.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Лагі будуць аўтаматычна выдалены праз 30 дзён. JAM Vault можа атрымаць доступ да вашых лагаў толькі калі вы імі падзяліцеся.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Лагі будуць аўтаматычна выдалены праз 30 дзён. JAM IT &amp; Design можа атрымаць доступ да вашых лагаў толькі калі вы імі падзяліцеся.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Каб даведацца, што запісваецца, а што не, наведайце <annotation link="helpCenter">Даведачны цэнтр JAM Vault.</annotation></string>
     <string name="logging_duration">Працягласць лагавання</string>
     <string name="flight_recorder_one_hour">1 гадзіна</string>

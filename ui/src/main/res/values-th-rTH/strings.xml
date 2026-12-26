@@ -763,7 +763,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">ตรวจสอบอีเมลของคุณ</string>
     <string name="open_email_app">เปิดแอปอีเมล</string>
     <string name="email_verified">ยืนยันอีเมลแล้ว</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">รับอีเมลข่าวสาร คำแนะนำ และโอกาสในการวิจัยจาก JAM Vault <annotation link="unsubscribe">เลิกรับข่าวสาร</annotation>ได้ตลอดเวลา</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">รับอีเมลข่าวสาร คำแนะนำ และโอกาสในการวิจัยจาก JAM IT &amp; Design <annotation link="unsubscribe">เลิกรับข่าวสาร</annotation>ได้ตลอดเวลา</string>
     <string name="security_prioritized">ความปลอดภัยต้องมาก่อน</string>
     <string name="welcome_message_1">บันทึกข้อมูลเข้าสู่ระบบ บัตร และข้อมูลระบุตัวตนไว้ในตู้นิรภัยที่ปลอดภัย JAM Vault ใช้การเข้ารหัสแบบ Zero-knowledge และต้นทางถึงปลายทางเพื่อปกป้องสิ่งที่สำคัญสำหรับคุณ</string>
     <string name="welcome_message_2">ตั้งค่าการปลดล็อกด้วยไบโอเมตริกและการป้อนอัตโนมัติเพื่อเข้าสู่ระบบบัญชีของคุณโดยไม่ต้องพิมพ์แม้แต่ตัวอักษรเดียว</string>
@@ -997,7 +997,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">พบปัญหาใช่ไหม</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">เปิดใช้งานการบันทึกชั่วคราวเพื่อรวบรวมและตรวจสอบบันทึกภายในเครื่อง เมื่อเปิดใช้งาน สถานะของแอปพลิเคชันและการเรียกเครือข่ายอาจถูกบันทึก—แต่จะไม่บันทึกข้อมูลตู้นิรภัยที่สำคัญ</string>
     <string name="to_get_started_set_a_logging_duration">ในการเริ่มต้น ให้กำหนดระยะเวลาการบันทึก การบันทึกจะปิดอัตโนมัติเมื่อครบกำหนดเวลา เพื่อให้คุณมีเวลาจับภาพกิจกรรมขณะจำลองปัญหา</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">บันทึกจะถูกลบโดยอัตโนมัติหลังจาก 30 วัน JAM Vault สามารถเข้าถึงข้อมูลบันทึกของคุณได้เมื่อคุณแชร์เท่านั้น</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">บันทึกจะถูกลบโดยอัตโนมัติหลังจาก 30 วัน JAM IT &amp; Design สามารถเข้าถึงข้อมูลบันทึกของคุณได้เมื่อคุณแชร์เท่านั้น</string>
     <string name="for_details_on_what_is_and_isnt_logged">สำหรับรายละเอียดเกี่ยวกับสิ่งที่บันทึกและไม่บันทึก โปรดไปที่\n<annotation link="helpCenter">ศูนย์ช่วยเหลือ JAM Vault</annotation></string>
     <string name="logging_duration">ระยะเวลาการบันทึก</string>
     <string name="flight_recorder_one_hour">1 ชั่วโมง</string>

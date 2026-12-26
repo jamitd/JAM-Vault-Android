@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">შეამოწმეთ თქვენი ელფოსტა</string>
     <string name="open_email_app">ელ. ფოსტის აპლიკაციის გახსნა</string>
     <string name="email_verified">ელფოსტა გადამოწმებულია</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">მიიღეთ ელ. წერილები JAM Vault-ისგან განცხადებების, რჩევებისა და კვლევის შესაძლებლობების შესახებ. <annotation link="unsubscribe">გამოწერა</annotation> ნებისმიერ დროს.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">მიიღეთ ელ. წერილები JAM IT &amp; Design-ისგან განცხადებების, რჩევებისა და კვლევის შესაძლებლობების შესახებ. <annotation link="unsubscribe">გამოწერა</annotation> ნებისმიერ დროს.</string>
     <string name="security_prioritized">უსაფრთხოება, პრიორიტეტული</string>
     <string name="welcome_message_1">შეინახეთ შესვლები, ბარათები და პირადობები თქვენს უსაფრთხო სეიფში. JAM Vault იყენებს ნულოვანი ცოდნის, ბოლომდე დაშიფვრას, რათა დაიცვას ის, რაც თქვენთვის მნიშვნელოვანია.</string>
     <string name="welcome_message_2">დააყენეთ ბიომეტრიული განბლოკვა და ავტოშევსება, რათა შეხვიდეთ თქვენს ანგარიშებში არც ერთი სიმბოლოს აკრეფის გარეშე.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">გაქვთ პრობლემა?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">ჩართეთ დროებითი ჟურნალირება ჟურნალების ადგილობრივად შესაგროვებლად და შესამოწმებლად. ჩართვისას, აპლიკაციის მდგომარეობები და ქსელური გამოძახებები შეიძლება ჩაიწეროს — არასოდეს მგრძნობიარე სეიფის ინფორმაცია.</string>
     <string name="to_get_started_set_a_logging_duration">დასაწყებად, დააყენეთ ჟურნალირების ხანგრძლივობა. ჟურნალირება  ავტომატურად გამოირთვება ამ პერიოდის შემდეგ, რაც მოგცემთ დროს აქტივობის ჩასაწერად ნებისმიერი  პრობლემის რეპროდუცირებისას.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">ჟურნალები ავტომატურად წაიშლება 30 დღის შემდეგ. JAM Vault-ს შეუძლია წვდომა თქვენს ჟურნალის მონაცემებზე მხოლოდ მაშინ, როცა თქვენ გააზიარებთ მას.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">ჟურნალები ავტომატურად წაიშლება 30 დღის შემდეგ. JAM IT &amp; Design-ს შეუძლია წვდომა თქვენს ჟურნალის მონაცემებზე მხოლოდ მაშინ, როცა თქვენ გააზიარებთ მას.</string>
     <string name="for_details_on_what_is_and_isnt_logged">დეტალებისთვის, თუ რა ჩაიწერება და არ ჩაიწერება, ეწვიეთ\n<annotation link="helpCenter">JAM Vault-ის დახმარების ცენტრს.</annotation></string>
     <string name="logging_duration">ჟურნალირების ხანგრძლივობა</string>
     <string name="flight_recorder_one_hour">1 საათი</string>

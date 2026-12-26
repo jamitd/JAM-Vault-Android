@@ -775,7 +775,7 @@
     <string name="check_your_email">Перевірте свою електронну пошту</string>
     <string name="open_email_app">Відкрийте програму електронної пошти</string>
     <string name="email_verified">Електронну пошту підтверджено</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Отримуйте електронні листи від JAM Vault з оголошеннями, порадами та інформацією про нові можливості. <annotation link="unsubscribe">Відписатися</annotation> можна будь-коли.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Отримуйте електронні листи від JAM IT &amp; Design з оголошеннями, порадами та інформацією про нові можливості. <annotation link="unsubscribe">Відписатися</annotation> можна будь-коли.</string>
     <string name="security_prioritized">Безпека понад усе</string>
     <string name="welcome_message_1">Зберігайте записи входу, картки та посвідчення в захищеному сховищі. Для захисту ваших даних JAM Vault використовує наскрізне шифрування з нульовим рівнем доступу.</string>
     <string name="welcome_message_2">Налаштуйте біометричне розблокування та автозаповнення, щоб миттєво входити в облікові записи.</string>
@@ -1017,7 +1017,7 @@
     <string name="to_get_started_set_a_logging_duration">Для початку встановіть тривалість запису. 
 Запис автоматично вимкнеться після вказаного періоду, забезпечивши час на виявлення дій,
 що могли спричинити проблеми.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Записи автоматично видаляться через 30 днів. JAM Vault може отримати до них доступ лише якщо ви ними поділитесь.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Записи автоматично видаляться через 30 днів. JAM IT &amp; Design може отримати до них доступ лише якщо ви ними поділитесь.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Щоб дізнатися про те, які дані записуються, відвідайте\n<annotation link="helpCenter">Довідковий центр JAM Vault.</annotation></string>
     <string name="logging_duration">Тривалість запису</string>
     <string name="flight_recorder_one_hour">1 година</string>

@@ -771,7 +771,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Verifică-ți e-mailul</string>
     <string name="open_email_app">Deschide aplicația de email</string>
     <string name="email_verified">E-mail verificat</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Primește e-mailuri de la JAM Vault pentru anunțuri, sfaturi și oportunități de cercetare. <annotation link="unsubscribe">Dezabonează-te</annotation> în orice moment.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Primește e-mailuri de la JAM IT &amp; Design pentru anunțuri, sfaturi și oportunități de cercetare. <annotation link="unsubscribe">Dezabonează-te</annotation> în orice moment.</string>
     <string name="security_prioritized">Securitate, prioritară</string>
     <string name="welcome_message_1">Salvează autentificări, carduri și identități în seiful tău securizat. JAM Vault utilizează criptare end-to-end cu cunoștințe zero pentru a proteja ceea ce este important pentru tine.</string>
     <string name="welcome_message_2">Configurează deblocarea biometrică și completarea automată pentru a te autentifica în conturile tale fără a tasta nici o literă.</string>
@@ -1009,7 +1009,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Întâmpini o problemă?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Activează înregistrarea temporară pentru a colecta și inspecta jurnalele local. Când este activată, stările aplicației și apelurile de rețea pot fi înregistrate—niciodată informații sensibile din seif.</string>
     <string name="to_get_started_set_a_logging_duration">Pentru a începe, setează o durată de înregistrare. Înregistrarea se va opri automat după această perioadă, oferindu-ți timp să capturezi activitatea în timp ce reproduci orice problemă.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Jurnalele vor fi șterse automat după 30 de zile. JAM Vault poate accesa datele tale de jurnal doar atunci când le distribui.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Jurnalele vor fi șterse automat după 30 de zile. JAM IT &amp; Design poate accesa datele tale de jurnal doar atunci când le distribui.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Pentru detalii despre ce este și ce nu este înregistrat, vizitează\n<annotation link="helpCenter">centrul de ajutor JAM Vault.</annotation></string>
     <string name="logging_duration">Durata înregistrării</string>
     <string name="flight_recorder_one_hour">1 oră</string>

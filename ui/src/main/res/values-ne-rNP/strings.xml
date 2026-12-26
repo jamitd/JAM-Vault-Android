@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">आफ्नो इमेल जाँच गर्नुहोस्</string>
     <string name="open_email_app">इमेल एप खोल्नुहोस्</string>
     <string name="email_verified">इमेल प्रमाणित गरियो</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">घोषणाहरू, सल्लाह, र अनुसन्धान अवसरहरूको लागि JAM Vault बाट इमेलहरू प्राप्त गर्नुहोस्। कुनै पनि समयमा <annotation link="unsubscribe">सदस्यता रद्द गर्नुहोस्</annotation>।</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">घोषणाहरू, सल्लाह, र अनुसन्धान अवसरहरूको लागि JAM IT &amp; Design बाट इमेलहरू प्राप्त गर्नुहोस्। कुनै पनि समयमा <annotation link="unsubscribe">सदस्यता रद्द गर्नुहोस्</annotation>।</string>
     <string name="security_prioritized">सुरक्षा, प्राथमिकता दिइएको</string>
     <string name="welcome_message_1">लगइनहरू, कार्डहरू, र पहिचानहरू आफ्नो सुरक्षित भल्टमा बचत गर्नुहोस्। JAM Vault ले तपाईंको लागि महत्त्वपूर्ण कुराहरू सुरक्षित गर्न शून्य-ज्ञान, अन्त-देखि-अन्त इन्क्रिप्सन प्रयोग गर्छ।</string>
     <string name="welcome_message_2">कुनै अक्षर टाइप नगरी आफ्नो खाताहरूमा लग इन गर्न बायोमेट्रिक अनलक र स्वत: भरण सेट अप गर्नुहोस्।</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">समस्या भइरहेको छ?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">लगहरू स्थानीय रूपमा सङ्कलन र निरीक्षण गर्न अस्थायी लगिङ सक्षम गर्नुहोस्। सक्षम गर्दा, एप्लिकेसन अवस्थाहरू र नेटवर्क कलहरू लग गर्न सकिन्छ—कहिल्यै संवेदनशील भल्ट जानकारी होइन।</string>
     <string name="to_get_started_set_a_logging_duration">सुरु गर्न, लगिङ अवधि सेट गर्नुहोस्। यस अवधि पछि लगिङ स्वचालित रूपमा बन्द हुनेछ, जसले तपाईंलाई कुनै पनि समस्या पुन: उत्पन्न गर्दा गतिविधि क्याप्चर गर्न समय दिन्छ।</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">३० दिन पछि लगहरू स्वचालित रूपमा मेटिनेछन्। JAM Vault ले तपाईंको लग डाटा तपाईंले साझेदारी गर्दा मात्र पहुँच गर्न सक्छ।</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">३० दिन पछि लगहरू स्वचालित रूपमा मेटिनेछन्। JAM IT &amp; Design ले तपाईंको लग डाटा तपाईंले साझेदारी गर्दा मात्र पहुँच गर्न सक्छ।</string>
     <string name="for_details_on_what_is_and_isnt_logged">के लग गरिन्छ र के गरिँदैन भन्ने विवरणको लागि, \n<annotation link="helpCenter">JAM Vault सहायता केन्द्र</annotation> मा जानुहोस्।</string>
     <string name="logging_duration">लगिङ अवधि</string>
     <string name="flight_recorder_one_hour">१ घण्टा</string>

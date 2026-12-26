@@ -81,4 +81,4 @@ body:
       description: |
         Issue tracking information
       options:
-        - label: I understand that work is tracked outside of Github. A PR will be linked to this issue should one be opened to address it, but JAM Vault doesn't use fields like "assigned", "milestone", or "project" to track progress.
+        - label: I understand that work is tracked outside of Github. A PR will be linked to this issue should one be opened to address it, but JAM IT & Design doesn't use fields like "assigned", "milestone", or "project" to track progress.

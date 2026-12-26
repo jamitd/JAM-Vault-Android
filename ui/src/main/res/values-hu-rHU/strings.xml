@@ -766,7 +766,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Email cím postaláda ellenőrzése</string>
     <string name="open_email_app">Email alkalmazás megnyitása</string>
     <string name="email_verified">Az email cím ellenőrzésre került.</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Emaileket kaphatunk a JAM Vaultől bejelentésekről, tanácsokról és kutatási lehetőségekről. Bármikor leiratkozhatunk.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Emaileket kaphatunk a JAM IT &amp; Designől bejelentésekről, tanácsokról és kutatási lehetőségekről. Bármikor leiratkozhatunk.</string>
     <string name="security_prioritized">Biztonság, prioritásos</string>
     <string name="welcome_message_1">Mentsük el a bejelentkezési adatokat, kártyákat és azonosításokat a biztonságos széfbe. A JAM Vault tudás nélküli, végpontok közötti titkosítást használ a felhasználók számára fontos dolgok védelmére.</string>
     <string name="welcome_message_2">Állítsuk be a biometrikus feloldást és az automatikus kitöltést, hogy egyetlen betű beírása nélkül jelentkezzünk be a fiókokba.</string>
@@ -805,8 +805,8 @@ Do you want to switch to this account?</string>
     <string name="select_the_link_in_the_email_to_verify_your_email_address_and_continue_creating_your_account">Válasszuk ki az emailben található hivatkozást az email cím ellenőrzéséhez és folytassuk a fiók létrehozását. </string>
     <string name="change_email_address">Email cím megváltoztatása</string>
     <string name="next">Következő</string>
-    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">A Bitward nem tudja visszaállítani az elveszett vagy elfelejtett mesterjelszót.</string>
-    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">A Bitward nem tudja visszaállítani az elveszett vagy elfelejtett mesterjelszót.</string>
+    <string name="bitwarden_cannot_recover_a_lost_or_forgotten_master_password">A JAM Vault nem tudja visszaállítani az elveszett vagy elfelejtett mesterjelszót.</string>
+    <string name="bitwarden_cannot_reset_a_lost_or_forgotten_master_password">A JAM Vault nem tudja visszaállítani az elveszett vagy elfelejtett mesterjelszót.</string>
     <string name="choose_your_master_password">Mesterjelszó kiválasztása</string>
     <string name="choose_a_unique_and_strong_password_to_keep_your_information_safe">Válasszunk egyedi és erős jelszót az adatok biztonságának megőrzése érdekében.</string>
     <plurals name="minimum_characters">
@@ -1002,7 +1002,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Problémát tapasztalunk?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Az ideiglenes naplózás engedélyezése a naplók helyi gyűjtéséhez és ellenőrzéséhez. Ha engedélyezve van, előfordulhat, hogy az alkalmazások állapotai és a hálózati hívások naplózásra kerülnek – soha nem érzékeny széf információk.</string>
     <string name="to_get_started_set_a_logging_duration">A kezdéshez állítsuk be a naplózás időtartamát. A naplózás ezen időszak letelte után automatikusan kikapcsol, így időt hagyva a tevékenységek rögzítésére a problémákat reprodukálása mellett.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">A naplók 30 nap elteltével automatikusan törlődnek. A JAM Vault csak akkor fér hozzá a naplóadatokhoz, ha megosztjuk vele azokat.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">A naplók 30 nap elteltével automatikusan törlődnek. A JAM IT &amp; Design csak akkor fér hozzá a naplóadatokhoz, ha megosztjuk vele azokat.</string>
     <string name="for_details_on_what_is_and_isnt_logged">A naplózott és nem naplózott részletekért keressük fel a\n <annotation link="helpCenter">JAM Vault súgóját</annotation></string>
     <string name="logging_duration">Naplózási időtartaam</string>
     <string name="flight_recorder_one_hour">1 óra</string>

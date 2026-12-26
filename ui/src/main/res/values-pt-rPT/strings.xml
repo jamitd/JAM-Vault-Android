@@ -766,7 +766,7 @@ Pretende mudar para esta conta?</string>
     <string name="check_your_email">Verifique o seu e-mail</string>
     <string name="open_email_app">Abrir a app de e-mail</string>
     <string name="email_verified">E-mail verificado</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Receba e-mails do JAM Vault com anúncios, conselhos e oportunidades de investigação.
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Receba e-mails do JAM IT &amp; Design com anúncios, conselhos e oportunidades de investigação.
 <annotation link="unsubscribe">Anule a subscrição</annotation> a qualquer altura.</string>
     <string name="security_prioritized">Segurança, com prioridade</string>
     <string name="welcome_message_1">Guarde credenciais, cartões e identidades no seu cofre seguro. O JAM Vault utiliza encriptação de ponto a ponto e conhecimento zero para proteger o que é importante para si.</string>
@@ -1003,7 +1003,7 @@ Pretende mudar para esta conta?</string>
     <string name="experiencing_an_issue">Está a ter algum problema?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Ative o registo temporário para recolher e inspecionar os registos localmente. Quando ativado, os estados da aplicação e as chamadas de rede podem ser registados — nunca informações sensíveis do cofre.</string>
     <string name="to_get_started_set_a_logging_duration">Para começar, defina uma duração para o registo. O registo será automaticamente desligado após este período, dando-lhe tempo para capturar a atividade e reproduzir quaisquer problemas.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Os registos serão automaticamente eliminados após 30 dias. O JAM Vault só pode aceder aos seus dados de registo quando os partilha.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Os registos serão automaticamente eliminados após 30 dias. O JAM IT &amp; Design só pode aceder aos seus dados de registo quando os partilha.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Para obter detalhes sobre o que é e o que não é registado, visite o\n<annotation link="helpCenter">Centro de ajuda do JAM Vault.</annotation></string>
     <string name="logging_duration">Duração do registo</string>
     <string name="flight_recorder_one_hour">1 hora</string>

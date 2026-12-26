@@ -767,7 +767,7 @@ Vill du byta till det här kontot?</string>
     <string name="check_your_email">Kontrollera din e-post</string>
     <string name="open_email_app">Öppna e-postappen</string>
     <string name="email_verified">E-postadress verifierad</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Få e-postmeddelanden från JAM Vault med meddelanden, råd och forskningsmöjligheter. <annotation link="unsubscribe">Avsluta prenumerationen</annotation> när som helst.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Få e-postmeddelanden från JAM IT &amp; Design med meddelanden, råd och forskningsmöjligheter. <annotation link="unsubscribe">Avsluta prenumerationen</annotation> när som helst.</string>
     <string name="security_prioritized">Säkerhet, prioriterat</string>
     <string name="welcome_message_1">Spara inloggningar, kort och identiteter i ditt säkra valv. JAM Vault använder nollkunskaps- och totalsträckskryptering för att skydda det som är viktigt för dig.</string>
     <string name="welcome_message_2">Ställ in biometrisk upplåsning och automatisk ifyllning för att logga in på dina konton utan att skriva ett enda bokstav.</string>
@@ -1003,7 +1003,7 @@ Vill du byta till det här kontot?</string>
     <string name="experiencing_an_issue">Upplever du ett problem?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Aktivera tillfällig loggning för att samla in och inspektera loggar lokalt. När det är aktiverat kan programstatus och nätverksanrop loggas - aldrig känslig valvinformation.</string>
     <string name="to_get_started_set_a_logging_duration">För att komma igång ställer du in en loggningsperiod. Loggningen  stängs av automatiskt efter denna period, vilket ger dig tid att registrera aktivitet och samtidigt återskapa  eventuella problem.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Loggar raderas automatiskt efter 30 dagar. JAM Vault kan endast komma åt dina loggdata när du delar dem.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Loggar raderas automatiskt efter 30 dagar. JAM IT &amp; Design kan endast komma åt dina loggdata när du delar dem.</string>
     <string name="for_details_on_what_is_and_isnt_logged">För mer information om vad som loggas och inte loggas, besök\nJAM Vault<annotation link="helpCenter">hjälpcenter.</annotation></string>
     <string name="logging_duration">Loggningens varaktighet</string>
     <string name="flight_recorder_one_hour">1 timme</string>

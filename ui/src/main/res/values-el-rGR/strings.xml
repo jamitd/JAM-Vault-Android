@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Ελέγξτε το ηλ. ταχυδρομείο σας</string>
     <string name="open_email_app">Άνοιγμα εφαρμογής ηλ. ταχυδρομείου</string>
     <string name="email_verified">Η διεύθυνση ηλ. ταχυδρομείου επιβεβαιώθηκε</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Λάβετε μηνύματα ηλ. ταχυδρομείου από το JAM Vault για ανακοινώσεις, συμβουλές και ερευνητικές ευκαιρίες. Ακυρώστε τη συνδρομή σας ανα πάσα στιγμή.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">Λάβετε μηνύματα ηλ. ταχυδρομείου από το JAM IT &amp; Design για ανακοινώσεις, συμβουλές και ερευνητικές ευκαιρίες. Ακυρώστε τη συνδρομή σας ανα πάσα στιγμή.</string>
     <string name="security_prioritized">Ασφάλεια, σε προτεραιότητα</string>
     <string name="welcome_message_1">Αποθηκεύστε συνδέσεις, κάρτες και ταυτότητες στο ασφαλές θησαυ/κιό σας. Το JAM Vault χρησιμοποιεί κρυπτογράφηση από άκρο σε άκρο και μηδενικής γνώσης για να προστατεύσει ό,τι είναι σημαντικό για εσάς.</string>
     <string name="welcome_message_2">Ρυθμίστε το βιομετρικό ξεκλείδωμα και την αυτόματη συμπλήρωση για σύνδεση στους λογαριασμούς σας χωρίς να πληκτρολογήσετε ούτε ένα γράμμα.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Αντιμετωπίζετε πρόβλημα;</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Ενεργοποιήστε την προσωρινή καταγραφή για να συλλέξετε και να επιθεωρήσετε αρχεία καταγραφής τοπικά. Όταν είναι ενεργοποιημένη, μπορεί να καταγράφονται καταστάσεις εφαρμογής και κλήσεις δικτύου — ποτέ ευαίσθητες πληροφορίες θησαυροφυλακίου.</string>
     <string name="to_get_started_set_a_logging_duration">Για να ξεκινήσετε, ορίστε μια διάρκεια καταγραφής. Η καταγραφή θα απενεργοποιηθεί αυτόματα μετά από αυτό το διάστημα, δίνοντάς σας χρόνο να καταγράψετε δραστηριότητα κατά την αναπαραγωγή τυχόν προβλημάτων.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το JAM Vault μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Τα αρχεία καταγραφής θα διαγράφονται αυτόματα μετά από 30 ημέρες. Το JAM IT &amp; Design μπορεί να έχει πρόσβαση στα δεδομένα καταγραφής σας μόνο όταν τα μοιράζεστε.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Για λεπτομέρειες σχετικά με το τι καταγράφεται και τι όχι, επισκεφτείτε το\n<annotation link="helpCenter">Κέντρο βοήθειας JAM Vault.</annotation></string>
     <string name="logging_duration">Διάρκεια καταγραφής</string>
     <string name="flight_recorder_one_hour">1 ώρα</string>

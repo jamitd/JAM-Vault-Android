@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">Электрондук почтаңызды текшериңиз</string>
     <string name="open_email_app">Электрондук почта колдонмосун ачуу</string>
     <string name="email_verified">Электрондук почта текшерилди</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM Vaultден жарыялар, кеңештер жана изилдөө мүмкүнчүлүктөрү үчүн электрондук каттарды алыңыз. Каалаган убакта <annotation link="unsubscribe">Жазылуудан баш тартуу</annotation>.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">JAM IT &amp; Designден жарыялар, кеңештер жана изилдөө мүмкүнчүлүктөрү үчүн электрондук каттарды алыңыз. Каалаган убакта <annotation link="unsubscribe">Жазылуудан баш тартуу</annotation>.</string>
     <string name="security_prioritized">Коопсуздук, биринчи орунда</string>
     <string name="welcome_message_1">Кирүүлөрдү, карталарды жана иденттүүлүктөрдү коопсуз купчулуңузга сактаңыз. JAM Vault сиз үчүн маанилүү нерселерди коргоо үчүн нөлдүк билимди, учтан-учка шифрлөөнү колдонот.</string>
     <string name="welcome_message_2">Бир да тамга терип кирбестен эсептериңизге кирүү үчүн биометриялык ачууну жана автолуктоону орнотуңуз.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">Көйгөйгө туш болуп жатасызбы?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">Журналдарды жергиликтүү түрдө чогултуу жана текшерүү үчүн убактылуу журналдоону иштетиңиз. Иштетилгенде, колдонмонун абалдары жана тармактык чакыруулар журналга жазылышы мүмкүн—эч качан купчулдун купуя маалыматтары эмес.</string>
     <string name="to_get_started_set_a_logging_duration">Баштоо үчүн, журналдоо узактыгын коюңуз. Бул мөөнөттөн кийин журналдоо автоматтык түрдө өчөт, бул сизге көйгөйлөрдү кайра жаратуу учурунда активдүүлүктү жазууга убакыт берет.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. JAM Vault сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">Журналдар 30 күндөн кийин автоматтык түрдө өчүрүлөт. JAM IT &amp; Design сиздин журнал маалыматтарыңызга аны бөлүшкөнүңүздө гана кире алат.</string>
     <string name="for_details_on_what_is_and_isnt_logged">Эмне жазылып, эмне жазылбаганы тууралуу маалымат алуу үчүн\n<annotation link="helpCenter">JAM Vault жардам борборуна</annotation> кириңиз.</string>
     <string name="logging_duration">Журналдоо узактыгы</string>
     <string name="flight_recorder_one_hour">1 саат</string>

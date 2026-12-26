@@ -767,7 +767,7 @@ Do you want to switch to this account?</string>
     <string name="check_your_email">మీ ఇమెయిల్ తనిఖీ చేయండి</string>
     <string name="open_email_app">ఇమెయిల్ యాప్ తెరవండి</string>
     <string name="email_verified">ఇమెయిల్ ధృవీకరించబడింది</string>
-    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">ప్రకటనలు, సలహా మరియు పరిశోధన అవకాశాల కోసం JAM Vault నుండి ఇమెయిల్‌లను పొందండి. ఎప్పుడైనా <annotation link="unsubscribe">అన్‌సబ్‌స్క్రయిబ్</annotation> చేయండి.</string>
+    <string name="get_emails_from_bitwarden_for_announcements_advices_and_research_opportunities_unsubscribe_any_time">ప్రకటనలు, సలహా మరియు పరిశోధన అవకాశాల కోసం JAM IT &amp; Design నుండి ఇమెయిల్‌లను పొందండి. ఎప్పుడైనా <annotation link="unsubscribe">అన్‌సబ్‌స్క్రయిబ్</annotation> చేయండి.</string>
     <string name="security_prioritized">భద్రత, ప్రాధాన్యత</string>
     <string name="welcome_message_1">లాగిన్‌లు, కార్డ్‌లు మరియు గుర్తింపులను మీ సురక్షిత ఖజానాలో భద్రపరచండి. JAM Vault మీకు ముఖ్యమైన వాటిని రక్షించడానికి జీరో-నాలెడ్జ్, ఎండ్-టు-ఎండ్ ఎన్క్రిప్షన్ ఉపయోగిస్తుంది.</string>
     <string name="welcome_message_2">ఒక్క అక్షరం కూడా టైప్ చేయకుండా మీ ఖాతాలలో లాగిన్ అవ్వడానికి బయోమెట్రిక్ అన్లాక్ మరియు ఆటోఫిల్ సెటప్ చేయండి.</string>
@@ -1003,7 +1003,7 @@ Do you want to switch to this account?</string>
     <string name="experiencing_an_issue">సమస్య ఎదుర్కొంటున్నారా?</string>
     <string name="enable_temporary_logging_to_collect_and_inspect_logs_locally">లాగ్‌లను సేకరించడానికి మరియు స్థానికంగా తనిఖీ చేయడానికి తాత్కాలిక లాగింగ్ ప్రారంభించండి. ప్రారంభించినప్పుడు, అప్లికేషన్ స్థితులు మరియు నెట్‌వర్క్ కాల్‌లు లాగ్ చేయబడవచ్చు—సున్నితమైన ఖజానా సమాచారం ఎప్పుడూ లాగ్ చేయబడదు.</string>
     <string name="to_get_started_set_a_logging_duration">ప్రారంభించడానికి, లాగింగ్ వ్యవధిని సెట్ చేయండి. ఈ వ్యవధి తర్వాత లాగింగ్ ఆటోమేటిక్‌గా ఆఫ్ అవుతుంది, ఏవైనా సమస్యలను పునరుత్పత్తి చేస్తున్నప్పుడు కార్యాచరణను సంగ్రహించడానికి మీకు సమయం ఇస్తుంది.</string>
-    <string name="logs_will_be_automatically_deleted_after_30_days">30 రోజుల తర్వాత లాగ్‌లు ఆటోమేటిక్‌గా తొలగించబడతాయి. మీరు భాగస్వామ్యం చేసినప్పుడు మాత్రమే JAM Vault మీ లాగ్ డేటాను యాక్సెస్ చేయగలదు.</string>
+    <string name="logs_will_be_automatically_deleted_after_30_days">30 రోజుల తర్వాత లాగ్‌లు ఆటోమేటిక్‌గా తొలగించబడతాయి. మీరు భాగస్వామ్యం చేసినప్పుడు మాత్రమే JAM IT &amp; Design మీ లాగ్ డేటాను యాక్సెస్ చేయగలదు.</string>
     <string name="for_details_on_what_is_and_isnt_logged">ఏది లాగ్ చేయబడుతుంది మరియు ఏది లాగ్ చేయబడదు అనే వివరాల కోసం,\n<annotation link="helpCenter">JAM Vault సహాయ కేంద్రాన్ని సందర్శించండి.</annotation></string>
     <string name="logging_duration">లాగింగ్ వ్యవధి</string>
     <string name="flight_recorder_one_hour">1 గంట</string>
