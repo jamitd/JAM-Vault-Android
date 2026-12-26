@@ -43,7 +43,7 @@ class ViewNodeTraversalDataExtensionsTest {
             urlBarWebsites = emptyList(),
         )
         val expected = "uk.co.jamitd.jamvault"
-        every { windowNode.title } returns "com.x8bit.bitwarden/path.deeper.into.app"
+        every { windowNode.title } returns "uk.co.jamitd.jamvault/path.deeper.into.app"
 
         // Test
         val actual = listOf(viewNodeTraversalData).buildPackageNameOrNull(

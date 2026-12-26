@@ -84,7 +84,7 @@ class StringExtensionsTest {
         val expected = "x8bit.com"
 
         // Test
-        val actual = "androidapp://uk.co.jamitd.jamvault".getWebHostFromAndroidUriOrNull()
+        val actual = "androidapp://com.x8bit.bitwarden".getWebHostFromAndroidUriOrNull()
 
         // Verify
         assertEquals(expected, actual)

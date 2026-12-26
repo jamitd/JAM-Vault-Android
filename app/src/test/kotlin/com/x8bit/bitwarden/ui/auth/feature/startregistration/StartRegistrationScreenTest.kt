@@ -205,8 +205,6 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
 
     @Test
     fun `when environment selected in dialog should send EnvironmentTypeSelect action`() {
-        val selectedEnvironment = Environment.Prod.Eu
-
         // Clicking to open dialog
         composeTestRule
             .onNodeWithText(Environment.Prod.Us.label)
@@ -215,13 +213,13 @@ class StartRegistrationScreenTest : BitwardenComposeTest() {
 
         // Clicking item on dialog
         composeTestRule
-            .onNodeWithText(selectedEnvironment.label)
+            .onNodeWithText("Self-hosted")
             .assert(hasAnyAncestor(isDialog()))
             .performClick()
 
         verify {
             viewModel.trySendAction(
-                StartRegistrationAction.EnvironmentTypeSelect(selectedEnvironment.type),
+                StartRegistrationAction.EnvironmentTypeSelect(Environment.Type.SELF_HOSTED),
             )
         }
 

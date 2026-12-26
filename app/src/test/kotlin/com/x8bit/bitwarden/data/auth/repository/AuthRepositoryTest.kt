@@ -5128,7 +5128,7 @@ class AuthRepositoryTest {
 
     @Test
     fun `register should send a trimmed and lowercased salt`() = runTest {
-        val email = "  Test@JAM Vault.com "
+        val email = "  Test@JamITD.co.uk "
         coEvery {
             authSdkSource.postKeysForUserPasswordRegistration(
                 email = email,
@@ -5163,7 +5163,7 @@ class AuthRepositoryTest {
     @Test
     fun `register should send a trimmed and lowercased salt with v1 encryption`() = runTest {
         every { featureFlagManager.getFeatureFlag(FlagKey.V2EncryptionPassword) } returns false
-        val email = "  Test@JAM Vault.com "
+        val email = "  Test@JamITD.co.uk "
         val kdf = Kdf.Pbkdf2(DEFAULT_KDF_ITERATIONS.toUInt())
         coEvery {
             authSdkSource.makeRegisterKeys(email = email, password = PASSWORD, kdf = kdf)

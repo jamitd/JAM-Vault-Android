@@ -371,8 +371,6 @@ class LandingScreenTest : BitwardenComposeTest() {
 
     @Test
     fun `selecting environment should send EnvironmentOptionSelect action`() {
-        val selectedEnvironment = Environment.Prod.Eu
-
         // Clicking to open dialog
         composeTestRule
             .onNodeWithText(Environment.Prod.Us.label)
@@ -380,12 +378,14 @@ class LandingScreenTest : BitwardenComposeTest() {
 
         // Clicking item on dialog
         composeTestRule
-            .onNodeWithText(selectedEnvironment.label)
+            .onNodeWithText("Self-hosted")
             .assert(hasAnyAncestor(isDialog()))
             .performClick()
 
         verify {
-            viewModel.trySendAction(LandingAction.EnvironmentTypeSelect(selectedEnvironment.type))
+            viewModel.trySendAction(
+                LandingAction.EnvironmentTypeSelect(Environment.Type.SELF_HOSTED),
+            )
         }
 
         // Make sure dialog is hidden:
