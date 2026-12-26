@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">Башкы сырсөз текшерилгенге чейин бул аккаунт үчүн биометриялык ачуу өчүрүлгөн.</string>
     <string name="enable_sync_on_refresh">Жаңыртууда синхрондоого уруксат берүү</string>
     <string name="enable_sync_on_refresh_description">Төмөн сыдыруу кыймылы менен купчулду синхрондоштуруу.</string>
-    <string name="log_in_sso">Ишкананын бирдиктүү кирүүсү</string>
     <string name="log_in_sso_summary">Уюмуңуздун бирдиктүү кирүү порталы аркылуу тез кириңиз. Баштоо үчүн уюмуңуздун идентификаторун киргизиңиз.</string>
     <string name="org_identifier">Уюм идентификатору</string>
     <string name="login_sso_error">Учурда SSO менен кирүү мүмкүн эмес</string>

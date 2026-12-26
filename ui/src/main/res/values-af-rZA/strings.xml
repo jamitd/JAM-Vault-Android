@@ -436,7 +436,6 @@ Skandering gebeur outomaties.</string>
     <string name="account_biometric_invalidated">Biometriese ontgrendeling vir hierdie rekening is gedeaktiveer hangende bevestiging van hoofwagwoord.</string>
     <string name="enable_sync_on_refresh">Aktiveer sinchronisering by verfrissing</string>
     <string name="enable_sync_on_refresh_description">Sinchroniseer kluis met aftreekgebaar.</string>
-    <string name="log_in_sso">Onderneming-enkelaanteken</string>
     <string name="log_in_sso_summary">Meld vinnig aan met u organisasie se enkeltekenportaal. Voer asseblief u organisasie se identifiseerder in om te begin.</string>
     <string name="org_identifier">Organisasie-identifiseerder</string>
     <string name="login_sso_error">Kan nie tans met SSO aanteken nie</string>

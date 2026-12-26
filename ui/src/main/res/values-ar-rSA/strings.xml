@@ -444,7 +444,6 @@
     <string name="account_biometric_invalidated">تم تعطيل فتح فتح القفل بالمصادقة البيومترية  لهذا الحساب في انتظار التحقق من كلمة المرور الرئيسية.</string>
     <string name="enable_sync_on_refresh">تمكين المزامنة عند التحديث</string>
     <string name="enable_sync_on_refresh_description">مزامنة الخزنة مع إيماءة السحب لأسفل.</string>
-    <string name="log_in_sso">تسجيل الدخول الفردي للمؤسسة</string>
     <string name="log_in_sso_summary">لتسجيل الدخول السريع باستخدام بوابة تسجيل الدخول الوحيدة لمنظمتك. الرجاء إدخال معرف منظمتك للبدء.</string>
     <string name="org_identifier">معرف المؤسسة</string>
     <string name="login_sso_error">يتعذر حاليا تسجيل الدخول باستخدام SSO</string>

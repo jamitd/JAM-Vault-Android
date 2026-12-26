@@ -434,7 +434,6 @@ Proses pindai akan terjadi secara otomatis.</string>
     <string name="account_biometric_invalidated">Buka kunci biometrik untuk akun ini dinonaktifkan sampai sandi utama diverifikasi.</string>
     <string name="enable_sync_on_refresh">Aktifkan sinkron saat segarkan</string>
     <string name="enable_sync_on_refresh_description">Sinkronkan brankas dengan gerakan tarik ke bawah.</string>
-    <string name="log_in_sso">Masuk tunggal perusahaan</string>
     <string name="log_in_sso_summary">Masuk dengan cepat menggunakan portal single sign-on organisasi Anda. Masukkan pengenal organisasi untuk memulai.</string>
     <string name="org_identifier">Pengenal Organisasi</string>
     <string name="login_sso_error">Saat ini tidak dapat masuk dengan SSO</string>

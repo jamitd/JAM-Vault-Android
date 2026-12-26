@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">या खात्यासाठी बायोमेट्रिक अनलॉक मुख्य संकेतशब्द सत्यापन होईपर्यंत अक्षम आहे.</string>
     <string name="enable_sync_on_refresh">रिफ्रेशवर समक्रमण करण्यास अनुमती द्या</string>
     <string name="enable_sync_on_refresh_description">खाली ओढण्याच्या हावभावाने तिजोरीचे समक्रमण.</string>
-    <string name="log_in_sso">एंटरप्राइझ सिंगल साइन-ऑन</string>
     <string name="log_in_sso_summary">तुमच्या संस्थेच्या सिंगल साइन-ऑन पोर्टलचा वापर करून त्वरीत लॉग इन करा. सुरू करण्यासाठी कृपया तुमच्या संस्थेचा ओळखपत्र प्रविष्ट करा.</string>
     <string name="org_identifier">संस्था ओळखपत्र</string>
     <string name="login_sso_error">सध्या SSO सह लॉगिन करण्यास असमर्थ</string>

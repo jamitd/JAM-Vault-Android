@@ -440,7 +440,6 @@
     <string name="account_biometric_invalidated">Биометрическая разблокировка для этого аккаунта отключена в ожидании проверки мастер-пароля.</string>
     <string name="enable_sync_on_refresh">Включить синхронизацию жестом</string>
     <string name="enable_sync_on_refresh_description">Синхронизация хранилища жестом смахивания вниз.</string>
-    <string name="log_in_sso">Единая корпоративная авторизация</string>
     <string name="log_in_sso_summary">Авторизуйтесь при помощи единого корпоративного портала. Чтобы начать, введите идентификатор вашей организации.</string>
     <string name="org_identifier">Идентификатор организации</string>
     <string name="login_sso_error">В настоящее время невозможно авторизоваться посредством SSO</string>

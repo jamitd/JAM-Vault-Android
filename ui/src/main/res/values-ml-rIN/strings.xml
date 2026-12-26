@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">മാസ്റ്റർ പാസ്വേഡ് പരിശോധന വരെ ഈ അക്കൗണ്ടിനുള്ള ബയോമെട്രിക് അൺലോക്ക് പ്രവർത്തനരഹിതമാക്കി.</string>
     <string name="enable_sync_on_refresh">റിഫ്രഷ് ചെയ്യുമ്പോൾ സമന്വയം പ്രാപ്തമാക്കുക</string>
     <string name="enable_sync_on_refresh_description">പുൾ ഡൗൺ ജെസ്റ്റർ ഉപയോഗിച്ച് വാൾട്ടിനെ സമന്വയിപ്പിക്കുന്നു.</string>
-    <string name="log_in_sso">എന്റർപ്രൈസ് സിംഗിൾ സൈൻ-ഓൺ</string>
     <string name="log_in_sso_summary">നിങ്ങളുടെ സംഘടനയുടെ സിംഗിൾ സൈൻ-ഓൺ പോർട്ടൽ ഉപയോഗിച്ച് വേഗത്തിൽ ലോഗിൻ ചെയ്യുക. ആരംഭിക്കുന്നതിന് നിങ്ങളുടെ സംഘടനയുടെ തിരിച്ചറിയൽ നൽകുക.</string>
     <string name="org_identifier">സംഘടനയുടെ ഐഡന്റിഫയർ</string>
     <string name="login_sso_error">നിലവിൽ SSO ഉപയോഗിച്ച് പ്രവേശിക്കാൻ  കഴിയില്ല</string>

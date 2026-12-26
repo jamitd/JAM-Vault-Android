@@ -436,7 +436,6 @@ Escanearase automaticamente.</string>
     <string name="account_biometric_invalidated">O desbloqueo biométrico está deshabilitado esperando pola verificación do contrasinal mestre.</string>
     <string name="enable_sync_on_refresh">Permitir sincronizar ó actualizar</string>
     <string name="enable_sync_on_refresh_description">Sincronizar co xesto de tirar abaixo.</string>
-    <string name="log_in_sso">Inicio de sesión único empresarial</string>
     <string name="log_in_sso_summary">Inicia sesión rapidamente usando o portal de inicio de sesión único da túa organización. Introduce o identificador da túa organización para comezar.</string>
     <string name="org_identifier">A organización está desactivada</string>
     <string name="login_sso_error">Inicio de sesión con SSO non dispoñible</string>

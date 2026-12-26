@@ -438,7 +438,6 @@
     <string name="account_biometric_invalidated">Биометријско откључавање је онемогућено до верификације главне лозинке.</string>
     <string name="enable_sync_on_refresh">Омогући синхронизацију при освежавању</string>
     <string name="enable_sync_on_refresh_description">Синхронизација сефа с покретом према доле.</string>
-    <string name="log_in_sso">Enterprise Једна Пријава</string>
     <string name="log_in_sso_summary">Брзо се пријавите помоћу портала за јединствену пријаву ваше организације. Унесите идентификатор организације да бисте започели.</string>
     <string name="org_identifier">Идентификатор организације</string>
     <string name="login_sso_error">Тренутно није могуће пријавити се са SSO</string>

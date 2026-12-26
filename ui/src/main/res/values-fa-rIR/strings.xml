@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">قفل‌گشایی بیومتریک برای این حساب کاربری غیرفعال شده است تا زمانی که کلمه عبور اصلی تأیید شود.</string>
     <string name="enable_sync_on_refresh">فعال کردن همگام‌سازی در نوسازی</string>
     <string name="enable_sync_on_refresh_description">همگام‌سازی گاوصندوق با کشیدن به پایین.</string>
-    <string name="log_in_sso">ورود یکپارچه سازمانی</string>
     <string name="log_in_sso_summary">با استفاده از پورتال ورود یکپارچه سازمانی خود، سریع وارد سیستم شوید. لطفاً برای شروع شناسه سازمانی خود را وارد کنید.</string>
     <string name="org_identifier">شناسه سازمان</string>
     <string name="login_sso_error">در حال حاضر نمی‌توانید با SSO وارد شوید</string>

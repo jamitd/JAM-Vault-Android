@@ -5,6 +5,8 @@ package com.x8bit.bitwarden.ui.auth.feature.login
 import android.os.Parcelable
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
+import com.bitwarden.data.datasource.disk.model.ServerConfig
+import com.bitwarden.data.repository.ServerConfigRepository
 import com.bitwarden.data.repository.util.baseWebVaultUrlOrDefault
 import com.bitwarden.ui.platform.base.BaseViewModel
 import com.bitwarden.ui.platform.components.account.model.AccountSummary
@@ -26,6 +28,9 @@ import dagger.assisted.AssistedInject
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.collections.immutable.ImmutableList
 import kotlinx.collections.immutable.toImmutableList
+import kotlinx.coroutines.flow.launchIn
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.parcelize.IgnoredOnParcel
@@ -43,6 +48,7 @@ class LoginViewModel @AssistedInject constructor(
     private val environmentRepository: EnvironmentRepository,
     private val authRepository: AuthRepository,
     private val vaultRepository: VaultRepository,
+    serverConfigRepository: ServerConfigRepository,
 ) : BaseViewModel<LoginState, LoginEvent, LoginAction>(
     // We load the state from the savedStateHandle for testing purposes.
     initialState = savedStateHandle[KEY_STATE] ?: LoginState(
@@ -58,6 +64,10 @@ class LoginViewModel @AssistedInject constructor(
             .orEmpty()
             .toImmutableList(),
         shouldShowLoginWithDevice = false,
+        shouldShowSignInWithMicrosoft = serverConfigRepository
+            .serverConfigStateFlow
+            .value
+            .isMicrosoftSsoEnabled,
     ),
 ) {
     /**
@@ -79,6 +89,11 @@ class LoginViewModel @AssistedInject constructor(
                 ),
             )
         }
+        serverConfigRepository
+            .serverConfigStateFlow
+            .map { LoginAction.Internal.ServerConfigReceive(serverConfig = it) }
+            .onEach(::sendAction)
+            .launchIn(viewModelScope)
     }
 
     override fun handleAction(action: LoginAction) {
@@ -103,6 +118,8 @@ class LoginViewModel @AssistedInject constructor(
             is LoginAction.Internal.ReceiveKnownDeviceResult -> {
                 handleKnownDeviceResultReceived(action)
             }
+
+            is LoginAction.Internal.ServerConfigReceive -> handleServerConfigReceive(action)
         }
     }
 
@@ -124,6 +141,14 @@ class LoginViewModel @AssistedInject constructor(
 
     private fun handleSwitchAccountClicked(action: LoginAction.SwitchAccountClick) {
         authRepository.switchAccount(userId = action.accountSummary.userId)
+    }
+
+    private fun handleServerConfigReceive(action: LoginAction.Internal.ServerConfigReceive) {
+        mutableStateFlow.update {
+            it.copy(
+                shouldShowSignInWithMicrosoft = action.serverConfig.isMicrosoftSsoEnabled,
+            )
+        }
     }
 
     private fun handleKnownDeviceResultReceived(
@@ -307,6 +332,7 @@ data class LoginState(
     val dialogState: DialogState?,
     val accountSummaries: ImmutableList<AccountSummary>,
     val shouldShowLoginWithDevice: Boolean,
+    val shouldShowSignInWithMicrosoft: Boolean,
 ) : Parcelable {
     /**
      * Represents the current state of any dialogs on the screen.
@@ -430,7 +456,7 @@ sealed class LoginAction {
     data object MasterPasswordHintClick : LoginAction()
 
     /**
-     * Indicates that the Enterprise single sign-on button has been clicked.
+     * Indicates that the "Sign in with Microsoft" button has been clicked.
      */
     data object SingleSignOnClick : LoginAction()
 
@@ -462,5 +488,15 @@ sealed class LoginAction {
         data class ReceiveLoginResult(
             val loginResult: LoginResult,
         ) : Internal()
+
+        /**
+         * Indicates that the server configuration has been received or changed.
+         */
+        data class ServerConfigReceive(
+            val serverConfig: ServerConfig?,
+        ) : Internal()
     }
 }
+
+private val ServerConfig?.isMicrosoftSsoEnabled: Boolean
+    get() = this?.serverData?.settings?.enableMicrosoftSso == true

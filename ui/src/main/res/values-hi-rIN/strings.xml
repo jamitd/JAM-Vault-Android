@@ -435,7 +435,6 @@
     <string name="account_biometric_invalidated">मास्टर पासवर्ड का वेरिफिकेशन खत्म ना होने तक इस अकाउंट के लिए बायोमेट्रिक बंद है।</string>
     <string name="enable_sync_on_refresh">रिफ्रेश पर सिंक करने दें</string>
     <string name="enable_sync_on_refresh_description">नीचे खींचने के इशारे के साथ वॉल्ट सिंक करना।</string>
-    <string name="log_in_sso">बिज़नेस सिंगल साइन-ऑन</string>
     <string name="log_in_sso_summary">अपने संगठन के सिंगल साइन-ऑन पोर्टल का उपयोग करके त्वरित रूप से लॉग इन करें। शुरू करने के लिए कृपया अपने संगठन का पहचानकर्ता दर्ज करें।</string>
     <string name="org_identifier">संगठन पहचानकर्ता</string>
     <string name="login_sso_error">वर्तमान में SSO के साथ लॉगिन करने में असमर्थ</string>

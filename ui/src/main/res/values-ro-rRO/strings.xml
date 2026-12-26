@@ -438,7 +438,6 @@ Scanarea se va face automat.</string>
     <string name="account_biometric_invalidated">Deblocarea biometrică pentru acest cont este dezactivată în așteptarea verificării parolei principale.</string>
     <string name="enable_sync_on_refresh">Activare sincronizare la reîmprospătare</string>
     <string name="enable_sync_on_refresh_description">Sincronizare seif cu tragere în jos</string>
-    <string name="log_in_sso">Conectare unică organizație (SSO)</string>
     <string name="log_in_sso_summary">Autentifică-te rapid folosind portalul de autentificare unică a organizației tale. Introdu identificatorul organizației tale pentru a începe.</string>
     <string name="org_identifier">Identificator organizație</string>
     <string name="login_sso_error">În prezent nu se poate conecta cu SSO</string>

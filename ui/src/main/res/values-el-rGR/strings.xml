@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">Το βιομετρικό ξεκλείδωμα για αυτόν τον λογαριασμό είναι απενεργοποιημένο εν αναμονή της επαλήθευσης του κύριου κωδικού πρόσβασης.</string>
     <string name="enable_sync_on_refresh">Ενεργοποίηση συγχρονισμού κατά την ανανέωση</string>
     <string name="enable_sync_on_refresh_description">Συγχρονισμός vault με κύληση προς τα κάτω.</string>
-    <string name="log_in_sso">Ενιαία είσοδος για επιχειρήσεις</string>
     <string name="log_in_sso_summary">Συνδεθείτε γρήγορα χρησιμοποιώντας την πύλη single sign-on του οργανισμού σας. Παρακαλώ εισάγετε το αναγνωριστικό του οργανισμού σας για να ξεκινήσετε.</string>
     <string name="org_identifier">Αναγνωριστικό οργανισμού</string>
     <string name="login_sso_error">Δεν είναι δυνατή η σύνδεση με SSO</string>

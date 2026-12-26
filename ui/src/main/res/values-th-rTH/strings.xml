@@ -434,7 +434,6 @@
     <string name="account_biometric_invalidated">การปลดล็อกด้วยไบโอเมตริกสำหรับบัญชีนี้ถูกปิดใช้งานระหว่างรอการยืนยันรหัสผ่านหลัก</string>
     <string name="enable_sync_on_refresh">อนุญาตการซิงค์เมื่อรีเฟรช</string>
     <string name="enable_sync_on_refresh_description">ซิงค์ตู้นิรภัยด้วยการดึงหน้าจอลง</string>
-    <string name="log_in_sso">การเข้าสู่ระบบครั้งเดียว (SSO) ระดับองค์กร</string>
     <string name="log_in_sso_summary">เข้าสู่ระบบอย่างรวดเร็วโดยใช้พอร์ทัล SSO ขององค์กร โปรดระบุตัวระบุองค์กรเพื่อเริ่มต้น</string>
     <string name="org_identifier">ตัวระบุองค์กร</string>
     <string name="login_sso_error">ไม่สามารถเข้าสู่ระบบด้วย SSO ได้ในขณะนี้</string>

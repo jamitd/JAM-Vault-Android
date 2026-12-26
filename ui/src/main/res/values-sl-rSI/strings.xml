@@ -440,7 +440,6 @@ Skeniranje bo potekalo samodejno.</string>
     <string name="account_biometric_invalidated">Biometrično odklepanje za ta račun je onemogočeno do potrditve glavnega gesla.</string>
     <string name="enable_sync_on_refresh">Dovoli sihnronizacijo ob osvežitvi</string>
     <string name="enable_sync_on_refresh_description">Sinhroniziraj ob potegu navzdol</string>
-    <string name="log_in_sso">Enotna prijava za podjetja</string>
     <string name="log_in_sso_summary">Hitro se prijavite prek portala za enotno prijavo vaše organizacije. Za začetek vnesite identifikator svoje organizacije.</string>
     <string name="org_identifier">Identifikator organizacije</string>
     <string name="login_sso_error">Trenutno ni mogoče odkleniti s SSO</string>

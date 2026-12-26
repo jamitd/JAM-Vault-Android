@@ -132,10 +132,15 @@ data class ConfigResponseJson(
      *
      * @param disableUserRegistration If `true`, the environment does not allow for new user
      * registration.
+     * @param enableMicrosoftSso If `true`, the environment can sign people in with Microsoft. It is
+     * `false` for environments that do not say.
      */
     @Serializable
     data class SettingJson(
         @SerialName("disableUserRegistration")
         val disableUserRegistration: Boolean,
+
+        @SerialName("enableMicrosoftSso")
+        val enableMicrosoftSso: Boolean = false,
     )
 }

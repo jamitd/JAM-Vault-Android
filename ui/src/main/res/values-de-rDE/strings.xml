@@ -436,7 +436,6 @@ Das Scannen erfolgt automatisch.</string>
     <string name="account_biometric_invalidated">Das Entsperren über Biometrie ist für dieses Konto deaktiviert, bis das Master-Passwort verifiziert wurde.</string>
     <string name="enable_sync_on_refresh">Synchronisation beim Aktualisieren aktivieren</string>
     <string name="enable_sync_on_refresh_description">Tresor durch Runterziehen Geste synchronisieren.</string>
-    <string name="log_in_sso">Enterprise Single-Sign-On</string>
     <string name="log_in_sso_summary">Melde dich schnell über das Single Sign-On-Portal deiner Organisation an. Bitte gib die Organisationskennung ein, um zu beginnen.</string>
     <string name="org_identifier">Organisationskennung</string>
     <string name="login_sso_error">Anmeldung mit SSO derzeit nicht möglich</string>

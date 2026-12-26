@@ -436,7 +436,6 @@ A leitura será efetuada automaticamente.</string>
     <string name="account_biometric_invalidated">O desbloqueio biométrico desta conta está desativado enquanto se aguarda a verificação da palavra-passe mestra.</string>
     <string name="enable_sync_on_refresh">Permitir a sincronização ao atualizar</string>
     <string name="enable_sync_on_refresh_description">Sincronizar o cofre com o gesto de deslizar para baixo.</string>
-    <string name="log_in_sso">Início de sessão único para empresas</string>
     <string name="log_in_sso_summary">Inicie sessão rapidamente através do portal de início de sessão único da sua organização. Introduza o identificador da sua organização para começar.</string>
     <string name="org_identifier">Identificador da organização</string>
     <string name="login_sso_error">Atualmente não é possível iniciar sessão com SSO</string>

@@ -440,7 +440,6 @@ Skanowanie nastąpi automatycznie.</string>
     <string name="account_biometric_invalidated">Odblokowywanie biometryczne jest wyłączone z powodu oczekiwania na weryfikację hasła głównego.</string>
     <string name="enable_sync_on_refresh">Synchronizacja podczas odświeżenia</string>
     <string name="enable_sync_on_refresh_description">Synchronizuje sejf podczas gestu przeciągnięcia w dół.</string>
-    <string name="log_in_sso">Logowanie jednokrotne</string>
     <string name="log_in_sso_summary">Zaloguj się szybko za pomocą logowania jednokrotnego swojej organizacji. Aby rozpocząć, wpisz swój identyfikator organizacji.</string>
     <string name="org_identifier">Identyfikator organizacji</string>
     <string name="login_sso_error">Nie można zalogować się za pomocą logowania jednokrotnego</string>

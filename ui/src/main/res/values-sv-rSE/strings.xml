@@ -436,7 +436,6 @@ Skanningen sker automatiskt.</string>
     <string name="account_biometric_invalidated">Biometrisk upplåsning har inaktiverats för det här kontot tills huvudlösenordet har angetts.</string>
     <string name="enable_sync_on_refresh">Aktivera synkronisering vid uppdatering</string>
     <string name="enable_sync_on_refresh_description">Synkronisera valv genom att dra ned.</string>
-    <string name="log_in_sso">Single Sign-On för företag</string>
     <string name="log_in_sso_summary">Logga in snabbt med din organisations enkla inloggningsportal. Ange din organisations identifierare för att börja.</string>
     <string name="org_identifier">Organisationens identifierare</string>
     <string name="login_sso_error">Det gick för närvarande inte att logga in med SSO</string>

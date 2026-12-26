@@ -435,7 +435,6 @@
     <string name="account_biometric_invalidated">A biometrikus feloldás ennél a fióknál letiltásra került a mesterjelszó ellenőrzéséig.</string>
     <string name="enable_sync_on_refresh">Szinkronizálás engedélyezése frissítéskor</string>
     <string name="enable_sync_on_refresh_description">A széf szinkronizálása lehúzó művelettel.</string>
-    <string name="log_in_sso">Vállalati egyszeri bejelentkezés</string>
     <string name="log_in_sso_summary">Quickly log in using your organization’s single sign-on portal. Please enter your organization’s identifier to begin.</string>
     <string name="org_identifier">Szervezeti azonosító</string>
     <string name="login_sso_error">Jelenleg nem lehet bejelentkezni SSO segítségével</string>

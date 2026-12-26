@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">ఈ ఖాతా కోసం బయోమెట్రిక్ అన్లాక్ మాస్టర్ పాస్వర్డ్ ధృవీకరణ పెండింగ్‌లో నిష్క్రియం చేయబడింది.</string>
     <string name="enable_sync_on_refresh">రిఫ్రెష్‌లో సింక్‌ను అనుమతించు</string>
     <string name="enable_sync_on_refresh_description">క్రిందికి లాగే సంజ్ఞతో ఖజానాను సింక్ చేస్తోంది.</string>
-    <string name="log_in_sso">ఎంటర్‌ప్రైజ్ సింగిల్ సైన్-ఆన్</string>
     <string name="log_in_sso_summary">మీ సంస్థ యొక్క సింగిల్ సైన్-ఆన్ పోర్టల్ ద్వారా త్వరగా లాగిన్ అవ్వండి. ప్రారంభించడానికి మీ సంస్థ యొక్క గుర్తింపును నమోదు చేయండి.</string>
     <string name="org_identifier">సంస్థ గుర్తింపు</string>
     <string name="login_sso_error">ప్రస్తుతం SSOతో లాగిన్ అవ్వలేకపోతున్నాము</string>

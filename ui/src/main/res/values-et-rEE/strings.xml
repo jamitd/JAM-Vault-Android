@@ -436,7 +436,6 @@ Skaneerimine toimub automaatselt.</string>
     <string name="account_biometric_invalidated">Biomeetriaga lahtilukustamine on keelatud. Oodatakse ülemparooli sisestamist.</string>
     <string name="enable_sync_on_refresh">Luba allatõmbel sünkroniseerimine</string>
     <string name="enable_sync_on_refresh_description">Hoidla sünkroonimine ekraanil allatõmbamisel.</string>
-    <string name="log_in_sso">Enterprise Single Sign-On</string>
     <string name="log_in_sso_summary">Logige kiiresti sisse oma organisatsiooni ühekordse sisselogimise portaali kaudu. Alustamiseks sisestage oma organisatsiooni identifikaator.</string>
     <string name="org_identifier">Organisatsiooni identifikaator</string>
     <string name="login_sso_error">Hetkel pole SSO-ga sisselogimine võimalik</string>

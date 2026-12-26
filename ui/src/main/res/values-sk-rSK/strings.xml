@@ -440,7 +440,6 @@ Skenovanie prebehne automaticky.</string>
     <string name="account_biometric_invalidated">Biometrické odomknutie pre tento účet je vypnuté až do overenia hlavným heslom.</string>
     <string name="enable_sync_on_refresh">Povoliť synchronizáciu pri obnovení</string>
     <string name="enable_sync_on_refresh_description">Synchronizácia trezora potiahnutím nadol</string>
-    <string name="log_in_sso">Jednotné prihlásenie pre podniky (SSO)</string>
     <string name="log_in_sso_summary">Prihláste sa rýchlo prostredníctvom prihlasovacieho portálu (SSO) vašej organizácie. Najskôr zadajte identifikátor vašej organizácie.</string>
     <string name="org_identifier">Identifikátor organizácie</string>
     <string name="login_sso_error">Prihlásenie prostredníctvom SSO je momentálne nedostupné</string>

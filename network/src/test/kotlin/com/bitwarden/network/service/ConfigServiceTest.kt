@@ -52,7 +52,8 @@ private const val CONFIG_RESPONSE_JSON = """
     }
   },
   "settings":{
-    "disableUserRegistration":false
+    "disableUserRegistration":false,
+    "enableMicrosoftSso":true
   }
 }
 """
@@ -86,5 +87,6 @@ private val CONFIG_RESPONSE = ConfigResponseJson(
     ),
     settings = ConfigResponseJson.SettingJson(
         disableUserRegistration = false,
+        enableMicrosoftSso = true,
     ),
 )

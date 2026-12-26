@@ -440,7 +440,6 @@ Načtení proběhne automaticky.</string>
     <string name="account_biometric_invalidated">Biometrické odemknutí pro tento účet je vypnuto a čeká na ověření hlavního hesla.</string>
     <string name="enable_sync_on_refresh">Povolit synchronizaci při obnovení</string>
     <string name="enable_sync_on_refresh_description">Trezor se synchronizuje gestem potažení dolů.</string>
-    <string name="log_in_sso">Jednotné podnikové přihlášení</string>
     <string name="log_in_sso_summary">Rychle se přihlaste pomocí přihlašovacího portálu Vaší organizace. Chcete-li začít, zadejte identifikátor Vaší organizace.</string>
     <string name="org_identifier">Identifikátor organizace</string>
     <string name="login_sso_error">Aktuálně se nelze přihlásit pomocí SSO</string>

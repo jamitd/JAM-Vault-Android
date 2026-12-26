@@ -436,7 +436,6 @@ Skanning skjer automatisk.</string>
     <string name="account_biometric_invalidated">Biometric unlock for this account is disabled pending verification of master password.</string>
     <string name="enable_sync_on_refresh">Aktiver synkronisering ved oppdatering</string>
     <string name="enable_sync_on_refresh_description">Synkroniser hvelvet med nedtrekksbevegelse.</string>
-    <string name="log_in_sso">Bedriftsinnlogging (SSO)</string>
     <string name="log_in_sso_summary">Quickly log in using your organization’s single sign-on portal. Please enter your organization’s identifier to begin.</string>
     <string name="org_identifier">Organisasjons identifikator</string>
     <string name="login_sso_error">Kan ikke logge inn med SSO</string>
