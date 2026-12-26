@@ -2,6 +2,7 @@ package com.x8bit.bitwarden.ui.auth.feature.landing
 
 import androidx.lifecycle.SavedStateHandle
 import app.cash.turbine.test
+import com.bitwarden.core.data.manager.BuildInfoManager
 import com.bitwarden.core.data.manager.model.FlagKey
 import com.bitwarden.core.data.repository.util.bufferedMutableSharedFlow
 import com.bitwarden.data.datasource.disk.model.ServerConfig
@@ -47,6 +48,9 @@ class LandingViewModelTest : BaseViewModelTest() {
         every { lockVault(any(), any()) } just runs
     }
     private val fakeEnvironmentRepository = FakeEnvironmentRepository()
+    private val buildInfoManager: BuildInfoManager = mockk {
+        every { versionData } returns "2026.12.0 (1)"
+    }
     private val mutableServerConfigFlow = MutableStateFlow<ServerConfig?>(null)
     private val serverConfigRepository: ServerConfigRepository = mockk {
         every { serverConfigStateFlow } returns mutableServerConfigFlow
@@ -272,6 +276,15 @@ class LandingViewModelTest : BaseViewModelTest() {
                 ),
                 awaitItem(),
             )
+        }
+    }
+
+    @Test
+    fun `LegalNoticesClick should emit NavigateToLegalNotices`() = runTest {
+        val viewModel = createViewModel()
+        viewModel.eventFlow.test {
+            viewModel.trySendAction(LandingAction.LegalNoticesClick)
+            assertEquals(LandingEvent.NavigateToLegalNotices, awaitItem())
         }
     }
 
@@ -680,6 +693,7 @@ class LandingViewModelTest : BaseViewModelTest() {
         },
         vaultRepository = vaultRepository,
         environmentRepository = fakeEnvironmentRepository,
+        buildInfoManager = buildInfoManager,
         serverConfigRepository = serverConfigRepository,
         snackbarRelayManager = snackbarRelayManager,
         featureFlagManager = featureFlagManager,
@@ -700,6 +714,7 @@ private val DEFAULT_STATE = LandingState(
     accountSummaries = persistentListOf(),
     isFedRampEnabled = true,
     disableCreateAccount = false,
+    version = "2026.12.0 (1)",
 )
 
 private fun createServerConfig(

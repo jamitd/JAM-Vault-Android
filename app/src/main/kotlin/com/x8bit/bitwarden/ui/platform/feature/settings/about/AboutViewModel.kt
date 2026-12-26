@@ -92,6 +92,7 @@ class AboutViewModel @Inject constructor(
         AboutAction.PrivacyPolicyClick -> handlePrivacyPolicyClick()
         AboutAction.LearnAboutOrganizationsClick -> handleLearnAboutOrganizationsClick()
         is AboutAction.SubmitCrashLogsClick -> handleSubmitCrashLogsClick(action)
+        AboutAction.LegalNoticesClick -> handleLegalNoticesClick()
         AboutAction.VersionClick -> handleVersionClick()
         AboutAction.WebVaultClick -> handleWebVaultClick()
         is AboutAction.FlightRecorderCheckedChange -> handleFlightRecorderCheckedChange(action)
@@ -142,6 +143,10 @@ class AboutViewModel @Inject constructor(
         mutableStateFlow.update { currentState ->
             currentState.copy(isSubmitCrashLogsEnabled = action.enabled)
         }
+    }
+
+    private fun handleLegalNoticesClick() {
+        sendEvent(AboutEvent.NavigateToLegalNotices)
     }
 
     private fun handleVersionClick() {
@@ -226,6 +231,11 @@ sealed class AboutEvent {
     data object NavigateToRecordedLogs : AboutEvent()
 
     /**
+     * Navigates to the legal notices.
+     */
+    data object NavigateToLegalNotices : AboutEvent()
+
+    /**
      * Navigates to the help center.
      */
     data object NavigateToHelpCenter : AboutEvent()
@@ -276,6 +286,11 @@ sealed class AboutAction {
     data class SubmitCrashLogsClick(
         val enabled: Boolean,
     ) : AboutAction()
+
+    /**
+     * User clicked the legal notices row.
+     */
+    data object LegalNoticesClick : AboutAction()
 
     /**
      * User clicked the version row.

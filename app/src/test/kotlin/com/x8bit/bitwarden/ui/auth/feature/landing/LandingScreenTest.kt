@@ -52,6 +52,7 @@ class LandingScreenTest : BitwardenComposeTest() {
     private var onNavigateToEnvironmentCalled = false
     private var onNavigateToStartRegistrationCalled = false
     private var onNavigateToPreAuthSettingsCalled = false
+    private var onNavigateToLegalNoticesCalled = false
 
     private val mutableEventFlow = bufferedMutableSharedFlow<LandingEvent>()
     private val mutableStateFlow = MutableStateFlow(DEFAULT_STATE)
@@ -71,6 +72,7 @@ class LandingScreenTest : BitwardenComposeTest() {
                 onNavigateToEnvironment = { onNavigateToEnvironmentCalled = true },
                 onNavigateToStartRegistration = { onNavigateToStartRegistrationCalled = true },
                 onNavigateToPreAuthSettings = { onNavigateToPreAuthSettingsCalled = true },
+                onNavigateToLegalNotices = { onNavigateToLegalNoticesCalled = true },
                 viewModel = viewModel,
             )
         }
@@ -291,6 +293,38 @@ class LandingScreenTest : BitwardenComposeTest() {
         verify {
             viewModel.trySendAction(LandingAction.AppSettingsClick)
         }
+    }
+
+    @Test
+    fun `footer should name the company and the version without the copyright notice`() {
+        composeTestRule
+            .onNodeWithText(text = "JAM IT & Design Ltd ·")
+            .performScrollTo()
+            .assertIsDisplayed()
+        composeTestRule
+            .onNodeWithText(text = "2026.12.0 (1)")
+            .performScrollTo()
+            .assertIsDisplayed()
+        composeTestRule
+            .onNodeWithText(text = "Bitwarden Inc.", substring = true)
+            .assertDoesNotExist()
+    }
+
+    @Test
+    fun `on legal notices click should send LegalNoticesClick action`() {
+        composeTestRule
+            .onNodeWithText(text = "Legal notices")
+            .performScrollTo()
+            .performClick()
+        verify {
+            viewModel.trySendAction(LandingAction.LegalNoticesClick)
+        }
+    }
+
+    @Test
+    fun `NavigateToLegalNotices event should call onNavigateToLegalNotices`() {
+        mutableEventFlow.tryEmit(LandingEvent.NavigateToLegalNotices)
+        assertTrue(onNavigateToLegalNoticesCalled)
     }
 
     @Test
@@ -536,4 +570,5 @@ private val DEFAULT_STATE = LandingState(
     accountSummaries = persistentListOf(),
     isFedRampEnabled = true,
     disableCreateAccount = false,
+    version = "2026.12.0 (1)",
 )

@@ -57,6 +57,7 @@ fun AboutScreen(
     onNavigateBack: () -> Unit,
     onNavigateToFlightRecorder: () -> Unit,
     onNavigateToRecordedLogs: () -> Unit,
+    onNavigateToLegalNotices: () -> Unit,
     viewModel: AboutViewModel = hiltViewModel(),
     intentManager: IntentManager = LocalIntentManager.current,
 ) {
@@ -67,6 +68,7 @@ fun AboutScreen(
             AboutEvent.NavigateBack -> onNavigateBack.invoke()
             AboutEvent.NavigateToFlightRecorder -> onNavigateToFlightRecorder()
             AboutEvent.NavigateToRecordedLogs -> onNavigateToRecordedLogs()
+            AboutEvent.NavigateToLegalNotices -> onNavigateToLegalNotices()
 
             AboutEvent.NavigateToFlightRecorderHelp -> {
                 intentManager.launchUri("https://jamitd.co.uk/help/flight-recorder".toUri())
@@ -121,6 +123,7 @@ fun AboutScreen(
             onViewRecordedLogsClick = {
                 viewModel.trySendAction(AboutAction.ViewRecordedLogsClick)
             },
+            onLegalNoticesClick = { viewModel.trySendAction(AboutAction.LegalNoticesClick) },
             onVersionClick = { viewModel.trySendAction(AboutAction.VersionClick) },
             onWebVaultClick = { viewModel.trySendAction(AboutAction.WebVaultClick) },
         )
@@ -138,6 +141,7 @@ private fun AboutScreenContent(
     onFlightRecorderCheckedChange: (Boolean) -> Unit,
     onFlightRecorderTooltipClick: () -> Unit,
     onViewRecordedLogsClick: () -> Unit,
+    onLegalNoticesClick: () -> Unit,
     onVersionClick: () -> Unit,
     onWebVaultClick: () -> Unit,
     modifier: Modifier = Modifier,
@@ -214,6 +218,15 @@ private fun AboutScreenContent(
                 .standardHorizontalMargin()
                 .fillMaxWidth()
                 .testTag(tag = "LearnAboutOrganizationsRow"),
+        )
+        BitwardenPushRow(
+            text = stringResource(id = BitwardenString.legal_notices),
+            onClick = onLegalNoticesClick,
+            cardStyle = CardStyle.Middle(),
+            modifier = Modifier
+                .standardHorizontalMargin()
+                .fillMaxWidth()
+                .testTag(tag = "LegalNoticesRow"),
         )
         CopyRow(
             text = state.version,
@@ -345,6 +358,7 @@ private fun AboutScreenContent_preview() {
             onFlightRecorderCheckedChange = { },
             onFlightRecorderTooltipClick = {},
             onViewRecordedLogsClick = {},
+            onLegalNoticesClick = {},
             onVersionClick = {},
             onWebVaultClick = {},
         )

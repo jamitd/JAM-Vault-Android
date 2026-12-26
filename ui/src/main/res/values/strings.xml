@@ -1462,4 +1462,12 @@ Do you want to switch to this account?</string>
     <string name="remove_desktop_app">Remove desktop app</string>
     <string name="remove_desktop_app_format">Remove desktop app %1$s</string>
     <string name="this_pairing_cant_be_read">This pairing can’t be read. Remove it, then pair the app again on the JAM Vault desktop app.</string>
+    <string name="legal_notices">Legal notices</string>
+    <string name="jam_vault_is_a_modified_version">JAM Vault is a modified version of Bitwarden’s open source software, first changed by JAM IT &amp; Design Ltd on 26 December 2026. JAM IT &amp; Design Ltd is not affiliated with or endorsed by Bitwarden Inc.</string>
+    <string name="this_software_comes_with_no_warranty">This software comes with no warranty, to the extent permitted by law, except where a warranty has been agreed with you in writing.</string>
+    <string name="you_can_copy_change_and_share">You can copy, change and share this software under the terms of the GNU General Public License, version 3.</string>
+    <string name="you_can_get_the_source_code">You can get the source code free of charge. The server is covered by the GNU Affero General Public License, version 3.</string>
+    <string name="read_the_gnu_general_public_license">Read the GNU General Public License</string>
+    <string name="source_code_for_this_app">Source code for this app</string>
+    <string name="source_code_for_the_server">Source code for the server</string>
 </resources>

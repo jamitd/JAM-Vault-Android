@@ -13,12 +13,14 @@ fun EntryProviderScope<SettingsGraph>.aboutDestination(
     onNavigateBack: () -> Unit,
     onNavigateToFlightRecorder: () -> Unit,
     onNavigateToRecordedLogs: () -> Unit,
+    onNavigateToLegalNotices: () -> Unit,
 ) {
     pushEntry<SettingsGraph.AboutRoute> {
         AboutScreen(
             onNavigateBack = onNavigateBack,
             onNavigateToFlightRecorder = onNavigateToFlightRecorder,
             onNavigateToRecordedLogs = onNavigateToRecordedLogs,
+            onNavigateToLegalNotices = onNavigateToLegalNotices,
         )
     }
 }
@@ -30,12 +32,14 @@ fun EntryProviderScope<PreAuthSettingsGraph>.preAuthAboutDestination(
     onNavigateBack: () -> Unit,
     onNavigateToFlightRecorder: () -> Unit,
     onNavigateToRecordedLogs: () -> Unit,
+    onNavigateToLegalNotices: () -> Unit,
 ) {
     pushEntry<PreAuthSettingsGraph.AboutRoute> {
         AboutScreen(
             onNavigateBack = onNavigateBack,
             onNavigateToFlightRecorder = onNavigateToFlightRecorder,
             onNavigateToRecordedLogs = onNavigateToRecordedLogs,
+            onNavigateToLegalNotices = onNavigateToLegalNotices,
         )
     }
 }

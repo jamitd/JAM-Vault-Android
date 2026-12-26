@@ -37,6 +37,7 @@ class AboutScreenTest : BitwardenComposeTest() {
     private var haveCalledNavigateBack = false
     private var haveCalledNavigateToFlightRecorder = false
     private var haveCalledNavigateToRecordedLogs = false
+    private var haveCalledNavigateToLegalNotices = false
 
     private val mutableStateFlow = MutableStateFlow(DEFAULT_STATE)
     private val mutableEventFlow = bufferedMutableSharedFlow<AboutEvent>()
@@ -60,6 +61,7 @@ class AboutScreenTest : BitwardenComposeTest() {
                 onNavigateBack = { haveCalledNavigateBack = true },
                 onNavigateToFlightRecorder = { haveCalledNavigateToFlightRecorder = true },
                 onNavigateToRecordedLogs = { haveCalledNavigateToRecordedLogs = true },
+                onNavigateToLegalNotices = { haveCalledNavigateToLegalNotices = true },
             )
         }
     }
@@ -168,6 +170,20 @@ class AboutScreenTest : BitwardenComposeTest() {
         verify {
             viewModel.trySendAction(AboutAction.LearnAboutOrganizationsClick)
         }
+    }
+
+    @Test
+    fun `on legal notices click should emit LegalNoticesClick`() {
+        composeTestRule.onNodeWithText("Legal notices").performScrollTo().performClick()
+        verify(exactly = 1) {
+            viewModel.trySendAction(AboutAction.LegalNoticesClick)
+        }
+    }
+
+    @Test
+    fun `on NavigateToLegalNotices should call onNavigateToLegalNotices`() {
+        mutableEventFlow.tryEmit(AboutEvent.NavigateToLegalNotices)
+        assertTrue(haveCalledNavigateToLegalNotices)
     }
 
     @Test

@@ -35,6 +35,10 @@ import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.navigateT
 import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.preAuthFlightRecorderDestination
 import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.recordedLogs.navigateToPreAuthRecordedLogs
 import com.x8bit.bitwarden.ui.platform.feature.settings.flightrecorder.recordedLogs.preAuthRecordedLogsDestination
+import com.x8bit.bitwarden.ui.platform.feature.settings.legalnotices.legalNoticesDestination
+import com.x8bit.bitwarden.ui.platform.feature.settings.legalnotices.navigateToLegalNotices
+import com.x8bit.bitwarden.ui.platform.feature.settings.legalnotices.navigateToPreAuthLegalNotices
+import com.x8bit.bitwarden.ui.platform.feature.settings.legalnotices.preAuthLegalNoticesDestination
 import com.x8bit.bitwarden.ui.platform.feature.settings.other.navigateToOther
 import com.x8bit.bitwarden.ui.platform.feature.settings.other.navigateToPreAuthOther
 import com.x8bit.bitwarden.ui.platform.feature.settings.other.otherDestination
@@ -82,7 +86,9 @@ fun EntryProviderScope<SettingsGraph>.settingsDestinations(
         onNavigateBack = { navigationController.navigateBack() },
         onNavigateToFlightRecorder = onNavigateToFlightRecorder,
         onNavigateToRecordedLogs = onNavigateToRecordedLogs,
+        onNavigateToLegalNotices = { navigationController.navigateToLegalNotices() },
     )
+    legalNoticesDestination(onNavigateBack = { navigationController.navigateBack() })
     accountSecurityDestination(
         onNavigateBack = { navigationController.navigateBack() },
         onNavigateToDeleteAccount = onNavigateToDeleteAccount,
@@ -166,6 +172,12 @@ fun EntryProviderScope<AuthGraph>.preAuthSettingsDestination(
                     onNavigateToRecordedLogs = {
                         navigationController.navigateToPreAuthRecordedLogs()
                     },
+                    onNavigateToLegalNotices = {
+                        navigationController.navigateToPreAuthLegalNotices()
+                    },
+                )
+                preAuthLegalNoticesDestination(
+                    onNavigateBack = { navigationController.navigateBack() },
                 )
                 preAuthFlightRecorderDestination(
                     onNavigateBack = { navigationController.navigateBack() },
