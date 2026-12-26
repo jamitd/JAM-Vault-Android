@@ -1109,7 +1109,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">ဒေတာ အရန်ကူးယူခြင်း</string>
     <string name="data_backup_message">JAM Vault Authenticator ဒေတာကို အရန်ကူးယူထားပြီး သင့်ပုံမှန်သတ်မှတ်ထားသော စက်ပစ္စည်း အရန်ကူးယူမှုများဖြင့် ပြန်လည်ရယူနိုင်သည်။</string>
     <string name="import_2fas_password_protected_not_supported">2FAS စကားဝှက်ဖြင့် ကာကွယ်ထားသော ဖိုင်များမှ တင်သွင်းခြင်းကို မပံ့ပိုးပါ။ စကားဝှက်ဖြင့် ကာကွယ်မထားသော တင်ပို့ထားသည့် ဖိုင်ဖြင့် ထပ်စမ်းကြည့်ပါ။</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV ဖိုင်များကို တင်သွင်းခြင်းကို မပံ့ပိုးပါ။ တင်ပို့ထားသည့် JSON ဖိုင်ဖြင့် ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV ဖိုင်များကို တင်သွင်းခြင်းကို မပံ့ပိုးပါ။ တင်ပို့ထားသည့် JSON ဖိုင်ဖြင့် ထပ်စမ်းကြည့်ပါ။</string>
     <string name="download_bitwarden_card_title">JAM Vault အက်ပ်ကို ဒေါင်းလုဒ်လုပ်ပါ</string>
     <string name="download_bitwarden_card_message">သင့်ဝင်ရောက်မှုများအားလုံးကို သိမ်းဆည်းပြီး အောက်တန်မီတာအက်ပ်ဖြင့် အတည်ပြုကုဒ်များကို တိုက်ရိုက်ထပ်တူပြုပါ။</string>
     <string name="download_now">ယခုဒေါင်းလုဒ်လုပ်ပါ</string>

@@ -1123,7 +1123,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">גיבוי נתונים</string>
     <string name="data_backup_message">נתוני מאמת JAM Vault מגובים וניתנים לשחזור עם גיבויי המכשיר המתוכננים באופן קבוע שלך.</string>
     <string name="import_2fas_password_protected_not_supported">ייבוא מקבצי אימות דו־שלבי המוגנים בסיסמה אינו נתמך. נסה שוב עם קובץ מיוצא שאינו מוגן סיסמה.</string>
-    <string name="import_bitwarden_unsupported_format">ייבוא מקבצי CSV של JAM Vault אינו נתמך. נסה שוב עם קובץ JSON מיוצא.</string>
+    <string name="import_bitwarden_unsupported_format">ייבוא מקבצי CSV של Bitwarden / JAM Vault אינו נתמך. נסה שוב עם קובץ JSON מיוצא.</string>
     <string name="download_bitwarden_card_title">הורד את היישום JAM Vault</string>
     <string name="download_bitwarden_card_message">אחסן את כל הכניסות שלך וסנכרן קודי אימות ישירות עם יישום המאמת.</string>
     <string name="download_now">הורד עכשיו</string>

@@ -1116,7 +1116,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Andmete varundamine</string>
     <string name="data_backup_message">JAM Vault Authenticator\'i andmed on varundatud ja neid saab taastada sinu regulaarsetest seadme varukoopiatest.</string>
     <string name="import_2fas_password_protected_not_supported">2FAS-i parooliga kaitstud failide importimine ei ole toetatud. Proovi uuesti eksporditud failiga, mis ei ole parooliga kaitstud.</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV failide importimine ei ole toetatud. Proovi uuesti eksporditud JSON failiga.</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV failide importimine ei ole toetatud. Proovi uuesti eksporditud JSON failiga.</string>
     <string name="download_bitwarden_card_title">Lae alla JAM Vault\'i rakendus</string>
     <string name="download_bitwarden_card_message">Hoiusta kõiki oma kasutajakonto andmeid ja sünkroniseeri oma kinnituskoode otse Authenticatori rakenduse kaudu.</string>
     <string name="download_now">Laadi kohe alla</string>

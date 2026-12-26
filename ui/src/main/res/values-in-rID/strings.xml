@@ -1107,7 +1107,7 @@ pilih Tambahkan TOTP untuk menyimpan kunci dengan aman</string>
     <string name="data_backup_title">Cadangan data</string>
     <string name="data_backup_message">Data JAM Vault Authenticator dicadangkan dan dapat dipulihkan melalui cadangan perangkat terjadwal Anda.</string>
     <string name="import_2fas_password_protected_not_supported">Impor dari file 2FAS yang dilindungi sandi tidak didukung. Coba lagi dengan file ekspor yang tidak dilindungi sandi.</string>
-    <string name="import_bitwarden_unsupported_format">Mengimpor file CSV JAM Vault tidak didukung. Coba lagi dengan file JSON yang diekspor.</string>
+    <string name="import_bitwarden_unsupported_format">Mengimpor file CSV Bitwarden / JAM Vault tidak didukung. Coba lagi dengan file JSON yang diekspor.</string>
     <string name="download_bitwarden_card_title">Unduh aplikasi JAM Vault</string>
     <string name="download_bitwarden_card_message">Simpan semua login Anda dan sinkronkan kode verifikasi langsung dengan aplikasi Authenticator.</string>
     <string name="download_now">Unduh sekarang</string>

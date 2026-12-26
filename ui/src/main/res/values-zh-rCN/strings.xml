@@ -1110,7 +1110,7 @@
     <string name="data_backup_title">数据备份</string>
     <string name="data_backup_message">JAM Vault Authenticator 数据已备份，并且可以使用您的定期设备备份恢复。</string>
     <string name="import_2fas_password_protected_not_supported">不支持从 2FAS 密码保护文件导入，请尝试导出不受密码保护的文件。</string>
-    <string name="import_bitwarden_unsupported_format">不支持导入 JAM Vault CSV 文件，请使用导出的 JSON 文件重试。</string>
+    <string name="import_bitwarden_unsupported_format">不支持导入 Bitwarden / JAM Vault CSV 文件，请使用导出的 JSON 文件重试。</string>
     <string name="download_bitwarden_card_title">下载 JAM Vault App</string>
     <string name="download_bitwarden_card_message">保存您所有的登录信息并直接与验证器 App 同步验证码。</string>
     <string name="download_now">立即下载</string>

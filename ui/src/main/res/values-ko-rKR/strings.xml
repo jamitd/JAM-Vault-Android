@@ -1109,7 +1109,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">데이터 백업</string>
     <string name="data_backup_message">JAM Vault Authenticator 데이터는 백업되며 정기적인 기기 백업으로 복원할 수 있습니다.</string>
     <string name="import_2fas_password_protected_not_supported">2FAS 암호로 보호된 파일에서 가져오기는 지원되지 않습니다. 암호로 보호되지 않은 내보낸 파일로 다시 시도하세요.</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV 파일 가져오기는 지원되지 않습니다. 내보낸 JSON 파일로 다시 시도하세요.</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV 파일 가져오기는 지원되지 않습니다. 내보낸 JSON 파일로 다시 시도하세요.</string>
     <string name="download_bitwarden_card_title">JAM Vault 앱 다운로드</string>
     <string name="download_bitwarden_card_message">모든 로그인을 저장하고 인증 코드를 Authenticator 앱과 직접 동기화하세요.</string>
     <string name="download_now">지금 다운로드</string>

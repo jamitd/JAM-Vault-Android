@@ -1116,7 +1116,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Маалыматтардын көчүрмөсү</string>
     <string name="data_backup_message">JAM Vault Authenticator маалыматтарынын көчүрмөсү алынып, аны түзмөгүңүздүн үзгүлтүксүз пландаштырылган көчүрмөлөрү менен калыбына келтирсеңиз болот.</string>
     <string name="import_2fas_password_protected_not_supported">2FAS сырсөз менен корголгон файлдардан импорттоо колдоого алынбайт. Сырсөз менен корголбогон экспорттолгон файл менен кайра аракет кылыңыз.</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV файлдарын импорттоо колдоого алынбайт. Экспорттолгон JSON файлы менен кайра аракет кылыңыз.</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV файлдарын импорттоо колдоого алынбайт. Экспорттолгон JSON файлы менен кайра аракет кылыңыз.</string>
     <string name="download_bitwarden_card_title">JAM Vault колдонмосун жүктөп алыңыз</string>
     <string name="download_bitwarden_card_message">Бардык кирүү маалыматтарыңызды сактап, текшерүү коддорун Authenticator колдонмосу менен түздөн-түз синхрондоштуруңуз.</string>
     <string name="download_now">Азыр жүктөп алуу</string>

@@ -1116,7 +1116,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">ডেটা ব্যাকআপ</string>
     <string name="data_backup_message">JAM Vault অথেন্টিকেটর ডেটা ব্যাকআপ করা হয় এবং আপনার নিয়মিত সময়সূচী করা ডিভাইস ব্যাকআপগুলির সাথে পুনরুদ্ধার করা যেতে পারে।</string>
     <string name="import_2fas_password_protected_not_supported">2FAS পাসওয়ার্ড-সুরক্ষিত ফাইল থেকে আমদানি সমর্থিত নয়। একটি পাসওয়ার্ড-সুরক্ষিত নয় এমন একটি রপ্তানি ফাইলের সাথে আবার চেষ্টা করুন।</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV ফাইল আমদানি সমর্থিত নয়। একটি রপ্তানি করা JSON ফাইলের সাথে আবার চেষ্টা করুন।</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV ফাইল আমদানি সমর্থিত নয়। একটি রপ্তানি করা JSON ফাইলের সাথে আবার চেষ্টা করুন।</string>
     <string name="download_bitwarden_card_title">JAM Vault অ্যাপ ডাউনলোড করুন</string>
     <string name="download_bitwarden_card_message">আপনার সমস্ত লগইন সংরক্ষণ করুন এবং অথেন্টিকেটর অ্যাপের সাথে সরাসরি যাচাইকরণ কোড সিঙ্ক করুন।</string>
     <string name="download_now">এখন ডাউনলোড করুন</string>

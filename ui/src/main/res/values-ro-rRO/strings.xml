@@ -1123,7 +1123,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Backup date</string>
     <string name="data_backup_message">Datele JAM Vault Authenticator sunt salvate prin backup și pot fi restaurate cu backup-urile regulate ale dispozitivului.</string>
     <string name="import_2fas_password_protected_not_supported">Importul din fișiere protejate cu parolă 2FAS nu este acceptat. Încearcă din nou cu un fișier exportat care nu este protejat cu parolă.</string>
-    <string name="import_bitwarden_unsupported_format">Importul fișierelor CSV JAM Vault nu este acceptat. Încearcă din nou cu un fișier JSON exportat.</string>
+    <string name="import_bitwarden_unsupported_format">Importul fișierelor CSV Bitwarden / JAM Vault nu este acceptat. Încearcă din nou cu un fișier JSON exportat.</string>
     <string name="download_bitwarden_card_title">Descarcă aplicația JAM Vault</string>
     <string name="download_bitwarden_card_message">Stochează toate autentificările și sincronizează codurile de verificare direct cu aplicația Authenticator.</string>
     <string name="download_now">Descarcă acum</string>

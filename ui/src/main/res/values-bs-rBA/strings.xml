@@ -1122,7 +1122,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Sigurnosna kopija podataka</string>
     <string name="data_backup_message">JAM Vault Authenticator podaci su sigurnosno kopirani i mogu se vratiti s vašim redovnim sigurnosnim kopijama uređaja.</string>
     <string name="import_2fas_password_protected_not_supported">Uvoz iz 2FAS datoteka zaštićenih lozinkom nije podržan. Pokušajte ponovo s izvezenom datotekom koja nije zaštićena lozinkom.</string>
-    <string name="import_bitwarden_unsupported_format">Uvoz JAM Vault CSV datoteka nije podržan. Pokušajte ponovo s izvezenom JSON datotekom.</string>
+    <string name="import_bitwarden_unsupported_format">Uvoz Bitwarden / JAM Vault CSV datoteka nije podržan. Pokušajte ponovo s izvezenom JSON datotekom.</string>
     <string name="download_bitwarden_card_title">Preuzmite JAM Vault aplikaciju</string>
     <string name="download_bitwarden_card_message">Pohranite sve svoje prijave i sinhronizirajte verifikacijske kodove izravno s Authenticator aplikacijom.</string>
     <string name="download_now">Preuzmi sada</string>

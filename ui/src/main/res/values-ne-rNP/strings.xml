@@ -1116,7 +1116,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">डाटा ब्याकअप</string>
     <string name="data_backup_message">JAM Vault प्रमाणीकरण डाटा ब्याकअप गरिएको छ र तपाईंको नियमित रूपमा निर्धारित यन्त्र ब्याकअपहरूसँग पुनर्स्थापित गर्न सकिन्छ।</string>
     <string name="import_2fas_password_protected_not_supported">2FAS पासवर्ड-सुरक्षित फाइलहरूबाट आयात गर्नु समर्थित छैन। पासवर्ड-सुरक्षित नभएको निर्यात गरिएको फाइलसँग फेरि प्रयास गर्नुहोस्।</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV फाइलहरू आयात गर्नु समर्थित छैन। निर्यात गरिएको JSON फाइलसँग फेरि प्रयास गर्नुहोस्।</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV फाइलहरू आयात गर्नु समर्थित छैन। निर्यात गरिएको JSON फाइलसँग फेरि प्रयास गर्नुहोस्।</string>
     <string name="download_bitwarden_card_title">JAM Vault एप डाउनलोड गर्नुहोस्</string>
     <string name="download_bitwarden_card_message">आफ्ना सबै लगइनहरू भण्डारण गर्नुहोस् र प्रमाणीकरण एपसँग सिधै प्रमाणीकरण कोडहरू सिङ्क गर्नुहोस्।</string>
     <string name="download_now">अहिले डाउनलोड गर्नुहोस्</string>
