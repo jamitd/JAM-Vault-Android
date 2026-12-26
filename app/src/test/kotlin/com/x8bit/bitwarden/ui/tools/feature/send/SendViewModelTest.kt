@@ -323,7 +323,7 @@ class SendViewModelTest : BaseViewModelTest() {
     fun `UpgradeToPremiumClick without in-app upgrade should emit NavigateToUrl to web vault`() =
         runTest {
             every { premiumStateManager.isInAppUpgradeAvailable() } returns false
-            val url = "https://vault.bitwarden.com/#/settings/subscription/premium" +
+            val url = "https://vault.jamitd.co.uk/#/settings/subscription/premium" +
                 "?callToAction=upgradeToPremium"
             every { premiumStateManager.webVaultUpgradeToPremiumUrl } returns url
             val state = DEFAULT_STATE.copy(
@@ -970,7 +970,7 @@ class SendViewModelTest : BaseViewModelTest() {
             viewModel.trySendAction(SendAction.UpgradedToPremiumCardClick)
             assertEquals(
                 SendEvent.NavigateToUrl(
-                    url = "https://bitwarden.com/help/password-manager-plans/",
+                    url = "https://jamitd.co.uk/help/password-manager-plans/",
                 ),
                 awaitItem(),
             )

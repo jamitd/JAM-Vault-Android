@@ -78,7 +78,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
     fun `on NavigateToSyncInformation should launch sync uri`() {
         mutableEventFlow.tryEmit(ItemListingEvent.NavigateToSyncInformation)
         verify(exactly = 1) {
-            intentManager.launchUri(uri = "https://bitwarden.com/help/totp-sync".toUri())
+            intentManager.launchUri(uri = "https://jamitd.co.uk/help/totp-sync".toUri())
         }
     }
 
@@ -127,7 +127,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         )
 
         composeTestRule
-            .onNodeWithText("Unable to sync codes from the Bitwarden app. Make sure both apps are up-to-date. You can still access your existing codes in the Bitwarden app.")
+            .onNodeWithText("Unable to sync codes from the JAM Vault app. Make sure both apps are up-to-date. You can still access your existing codes in the JAM Vault app.")
             .assertIsDisplayed()
 
         mutableStateFlow.value = DEFAULT_STATE.copy(
@@ -140,7 +140,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         )
 
         composeTestRule
-            .onNodeWithText("Unable to sync codes from the Bitwarden app. Make sure both apps are up-to-date. You can still access your existing codes in the Bitwarden app.")
+            .onNodeWithText("Unable to sync codes from the JAM Vault app. Make sure both apps are up-to-date. You can still access your existing codes in the JAM Vault app.")
             .assertDoesNotExist()
     }
 
@@ -367,7 +367,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
             .performClick()
 
         composeTestRule
-            .onNodeWithText(text = "Copy to Bitwarden vault")
+            .onNodeWithText(text = "Copy to JAM Vault")
             .performClick()
 
         verify {
@@ -396,7 +396,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
             .performTouchInput { longClick() }
 
         composeTestRule
-            .onNodeWithText(text = "Copy to Bitwarden vault")
+            .onNodeWithText(text = "Copy to JAM Vault")
             .assertDoesNotExist()
     }
 
@@ -414,17 +414,17 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         }
         // Make sure the snackbar isn't showing:
         composeTestRule
-            .onNodeWithText("Account synced from Bitwarden app")
+            .onNodeWithText("Account synced from JAM Vault app")
             .assertIsNotDisplayed()
 
         // Send ShowSnackbar event
         mutableEventFlow.tryEmit(
-            ItemListingEvent.ShowSnackbar(message = "Account synced from Bitwarden app".asText()),
+            ItemListingEvent.ShowSnackbar(message = "Account synced from JAM Vault app".asText()),
         )
 
         // Make sure the snackbar is showing:
         composeTestRule
-            .onNodeWithText("Account synced from Bitwarden app")
+            .onNodeWithText("Account synced from JAM Vault app")
             .assertIsDisplayed()
     }
 
@@ -464,7 +464,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         mutableStateFlow.value = DEFAULT_STATE.copy(viewState = viewState)
 
         composeTestRule
-            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | BITWARDEN.COM (1)")
+            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | JAMITD.CO.UK (1)")
             .performClick()
 
         verify {
@@ -486,7 +486,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         mutableStateFlow.value = DEFAULT_STATE.copy(viewState = viewState)
 
         composeTestRule
-            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | BITWARDEN.COM (1)")
+            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | JAMITD.CO.UK (1)")
             .assertIsDisplayed()
 
         composeTestRule
@@ -502,7 +502,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         )
 
         composeTestRule
-            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | BITWARDEN.COM (1)")
+            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | JAMITD.CO.UK (1)")
             .assertIsDisplayed()
 
         composeTestRule
@@ -554,11 +554,11 @@ private val LOCAL_CODE = VerificationCodeDisplayItem(
 
 private val SHARED_ACCOUNTS_SECTION = SharedCodesDisplayState.SharedCodesAccountSection(
     id = "id",
-    label = "test@test.com | bitwarden.com (1)".asText(),
+    label = "test@test.com | jamitd.co.uk (1)".asText(),
     codes = persistentListOf(
         VerificationCodeDisplayItem(
             id = "1",
-            title = "bitwarden.com",
+            title = "jamitd.co.uk",
             subtitle = "joe+shared_code_1@test.com",
             timeLeftSeconds = 10,
             periodSeconds = 30,

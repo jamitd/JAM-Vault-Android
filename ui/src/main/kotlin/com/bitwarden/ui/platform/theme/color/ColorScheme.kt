@@ -12,10 +12,10 @@ val darkBitwardenColorScheme: BitwardenColorScheme = BitwardenColorScheme(
     text = BitwardenColorScheme.TextColors(
         primary = PrimitiveColors.gray200,
         secondary = PrimitiveColors.gray500,
-        interaction = PrimitiveColors.blue400,
+        interaction = PrimitiveColors.strawberry200,
         reversed = PrimitiveColors.gray1200,
         codePink = PrimitiveColors.pink200,
-        codeBlue = PrimitiveColors.blue400,
+        codeBlue = PrimitiveColors.green200,
     ),
     background = BitwardenColorScheme.BackgroundColors(
         primary = PrimitiveColors.gray1200,
@@ -27,46 +27,46 @@ val darkBitwardenColorScheme: BitwardenColorScheme = BitwardenColorScheme(
     ),
     stroke = BitwardenColorScheme.StrokeColors(
         divider = PrimitiveColors.gray900,
-        border = PrimitiveColors.blue400,
+        border = PrimitiveColors.strawberry200,
         segmentedNav = PrimitiveColors.gray900,
     ),
     icon = BitwardenColorScheme.IconColors(
         primary = PrimitiveColors.gray500,
-        secondary = PrimitiveColors.blue400,
+        secondary = PrimitiveColors.strawberry200,
         reversed = PrimitiveColors.gray1100,
         badgeBackground = PrimitiveColors.pink200,
         badgeForeground = PrimitiveColors.gray1100,
     ),
     filledButton = BitwardenColorScheme.FilledButtonColors(
-        background = PrimitiveColors.blue400,
+        background = PrimitiveColors.strawberry200,
         backgroundDisabled = PrimitiveColors.gray1000,
         backgroundReversed = PrimitiveColors.gray1100,
         foreground = PrimitiveColors.gray1100,
         foregroundDisabled = PrimitiveColors.gray900,
-        foregroundReversed = PrimitiveColors.blue400,
+        foregroundReversed = PrimitiveColors.strawberry200,
     ),
     outlineButton = BitwardenColorScheme.OutlineButtonColors(
-        border = PrimitiveColors.blue400,
+        border = PrimitiveColors.strawberry200,
         borderDisabled = PrimitiveColors.gray900,
         borderReversed = PrimitiveColors.gray1100,
-        foreground = PrimitiveColors.blue400,
+        foreground = PrimitiveColors.strawberry200,
         foregroundDisabled = PrimitiveColors.gray900,
         foregroundReversed = PrimitiveColors.gray1100,
     ),
     toggleButton = BitwardenColorScheme.ToggleButtonColors(
-        backgroundOn = PrimitiveColors.blue400,
+        backgroundOn = PrimitiveColors.strawberry400,
         backgroundOff = PrimitiveColors.gray900,
         switch = PrimitiveColors.gray100,
     ),
     sliderButton = BitwardenColorScheme.SliderButtonColors(
-        knobBackground = PrimitiveColors.blue400,
+        knobBackground = PrimitiveColors.strawberry200,
         knobLabel = PrimitiveColors.gray1100,
-        filled = PrimitiveColors.blue400,
+        filled = PrimitiveColors.strawberry200,
         unfilled = PrimitiveColors.gray900,
     ),
     status = BitwardenColorScheme.StatusColors(
         strong = PrimitiveColors.green200,
-        good = PrimitiveColors.blue400,
+        good = PrimitiveColors.strawberry200,
         weak1 = PrimitiveColors.red200,
         weak2 = PrimitiveColors.yellow200,
         error = PrimitiveColors.red200,
@@ -88,17 +88,17 @@ val darkBitwardenColorScheme: BitwardenColorScheme = BitwardenColorScheme(
             text = PrimitiveColors.orange200,
         ),
         primary = BitwardenColorScheme.StatusBadgeVariantColors(
-            border = PrimitiveColors.blue600,
-            background = PrimitiveColors.blue700,
-            text = PrimitiveColors.blue150,
+            border = PrimitiveColors.plum300,
+            background = PrimitiveColors.plum700,
+            text = PrimitiveColors.plum150,
         ),
     ),
     illustration = BitwardenColorScheme.IllustrationColors(
         stroke = PrimitiveColors.gray1100,
-        fillPrimary = PrimitiveColors.blue200,
-        fillSecondary = PrimitiveColors.blue300,
-        fillTertiary = PrimitiveColors.blue100,
-        fillAccent = PrimitiveColors.teal400,
+        fillPrimary = PrimitiveColors.plum200,
+        fillSecondary = PrimitiveColors.plum300,
+        fillTertiary = PrimitiveColors.plum100,
+        fillAccent = PrimitiveColors.strawberry500,
         logo = PrimitiveColors.gray100,
     ),
 )
@@ -112,61 +112,61 @@ val lightBitwardenColorScheme: BitwardenColorScheme = BitwardenColorScheme(
     text = BitwardenColorScheme.TextColors(
         primary = PrimitiveColors.gray1300,
         secondary = PrimitiveColors.gray700,
-        interaction = PrimitiveColors.blue500,
+        interaction = PrimitiveColors.plum500,
         reversed = PrimitiveColors.gray100,
         codePink = PrimitiveColors.pink100,
-        codeBlue = PrimitiveColors.blue500,
+        codeBlue = PrimitiveColors.green300,
     ),
     background = BitwardenColorScheme.BackgroundColors(
         primary = PrimitiveColors.gray200,
         secondary = PrimitiveColors.gray100,
-        tertiary = PrimitiveColors.blue100,
-        alert = PrimitiveColors.blue700,
+        tertiary = PrimitiveColors.plum100,
+        alert = PrimitiveColors.plum700,
         scrim = PrimitiveColors.gray1400.copy(alpha = 0.4f),
         pressed = PrimitiveColors.gray1000,
     ),
     stroke = BitwardenColorScheme.StrokeColors(
         divider = PrimitiveColors.gray400,
-        border = PrimitiveColors.blue500,
-        segmentedNav = PrimitiveColors.blue100,
+        border = PrimitiveColors.plum500,
+        segmentedNav = PrimitiveColors.plum100,
     ),
     icon = BitwardenColorScheme.IconColors(
         primary = PrimitiveColors.gray700,
-        secondary = PrimitiveColors.blue500,
+        secondary = PrimitiveColors.plum500,
         reversed = PrimitiveColors.gray100,
         badgeBackground = PrimitiveColors.pink100,
         badgeForeground = PrimitiveColors.gray100,
     ),
     filledButton = BitwardenColorScheme.FilledButtonColors(
-        background = PrimitiveColors.blue500,
+        background = PrimitiveColors.plum500,
         backgroundDisabled = PrimitiveColors.gray400,
         backgroundReversed = PrimitiveColors.gray100,
         foreground = PrimitiveColors.gray100,
         foregroundDisabled = PrimitiveColors.gray500,
-        foregroundReversed = PrimitiveColors.blue500,
+        foregroundReversed = PrimitiveColors.plum500,
     ),
     outlineButton = BitwardenColorScheme.OutlineButtonColors(
-        border = PrimitiveColors.blue500,
+        border = PrimitiveColors.plum500,
         borderDisabled = PrimitiveColors.gray500,
         borderReversed = PrimitiveColors.gray100,
-        foreground = PrimitiveColors.blue500,
+        foreground = PrimitiveColors.plum500,
         foregroundDisabled = PrimitiveColors.gray500,
         foregroundReversed = PrimitiveColors.gray100,
     ),
     toggleButton = BitwardenColorScheme.ToggleButtonColors(
-        backgroundOn = PrimitiveColors.blue500,
+        backgroundOn = PrimitiveColors.plum500,
         backgroundOff = PrimitiveColors.gray600,
         switch = PrimitiveColors.gray100,
     ),
     sliderButton = BitwardenColorScheme.SliderButtonColors(
-        knobBackground = PrimitiveColors.blue500,
+        knobBackground = PrimitiveColors.plum500,
         knobLabel = PrimitiveColors.gray100,
-        filled = PrimitiveColors.blue500,
+        filled = PrimitiveColors.plum500,
         unfilled = PrimitiveColors.gray300,
     ),
     status = BitwardenColorScheme.StatusColors(
         strong = PrimitiveColors.green300,
-        good = PrimitiveColors.blue500,
+        good = PrimitiveColors.plum500,
         weak1 = PrimitiveColors.red300,
         weak2 = PrimitiveColors.yellow300,
         error = PrimitiveColors.red300,
@@ -189,18 +189,18 @@ val lightBitwardenColorScheme: BitwardenColorScheme = BitwardenColorScheme(
         ),
 
         primary = BitwardenColorScheme.StatusBadgeVariantColors(
-            border = PrimitiveColors.blue150,
-            background = PrimitiveColors.blue050,
-            text = PrimitiveColors.blue600,
+            border = PrimitiveColors.plum150,
+            background = PrimitiveColors.plum050,
+            text = PrimitiveColors.plum600,
         ),
     ),
     illustration = BitwardenColorScheme.IllustrationColors(
-        stroke = PrimitiveColors.blue600,
-        fillPrimary = PrimitiveColors.blue050,
-        fillSecondary = PrimitiveColors.blue200,
+        stroke = PrimitiveColors.plum600,
+        fillPrimary = PrimitiveColors.plum050,
+        fillSecondary = PrimitiveColors.plum200,
         fillTertiary = PrimitiveColors.gray100,
-        fillAccent = PrimitiveColors.teal400,
-        logo = PrimitiveColors.blue500,
+        fillAccent = PrimitiveColors.strawberry500,
+        logo = PrimitiveColors.logoBlack,
     ),
 )
 
@@ -298,7 +298,7 @@ internal fun dynamicBitwardenColorScheme(
             },
             fillTertiary = materialColorScheme.surface,
             fillAccent = materialColorScheme.tertiaryContainer,
-            logo = materialColorScheme.primary,
+            logo = defaultTheme.illustration.logo,
         ),
     )
 }
@@ -315,41 +315,46 @@ internal fun BitwardenColorScheme.toMaterialColorScheme(
 )
 
 /**
- * The raw colors that support the [BitwardenColorScheme].
+ * The raw colors that support the [BitwardenColorScheme], based on the JAM IT & Design brand
+ * palette: Plum #57194B, Strawberry #D41146, Leaf Green #338742 and Anthracite #272727.
  */
 private data object PrimitiveColors {
+    // The line color of the black-line version of the JAM IT & Design logo.
+    val logoBlack: Color = Color(color = 0xFF12100B)
+
     val gray100: Color = Color(color = 0xFFFFFFFF)
-    val gray200: Color = Color(color = 0xFFF3F6F9)
-    val gray300: Color = Color(color = 0xFFE6E9EF)
-    val gray400: Color = Color(color = 0xFFD3D9E3)
-    val gray500: Color = Color(color = 0xFF96A3BB)
-    val gray600: Color = Color(color = 0xFF7F8FAD)
-    val gray700: Color = Color(color = 0xFF5A6D91)
-    val gray800: Color = Color(color = 0xFF79808E)
-    val gray900: Color = Color(color = 0xFF657185)
-    val gray1000: Color = Color(color = 0xFF303946)
-    val gray1100: Color = Color(color = 0xFF202733)
-    val gray1200: Color = Color(color = 0xFF121A27)
-    val gray1300: Color = Color(color = 0xFF1B2029)
+    val gray200: Color = Color(color = 0xFFF6F4F5)
+    val gray300: Color = Color(color = 0xFFEAE7E9)
+    val gray400: Color = Color(color = 0xFFD9D5D8)
+    val gray500: Color = Color(color = 0xFFA19BA0)
+    val gray600: Color = Color(color = 0xFF8A848A)
+    val gray700: Color = Color(color = 0xFF686868)
+    val gray800: Color = Color(color = 0xFF7D797C)
+    val gray900: Color = Color(color = 0xFF686868)
+    val gray1000: Color = Color(color = 0xFF3A3A3A)
+    val gray1100: Color = Color(color = 0xFF272727)
+    val gray1200: Color = Color(color = 0xFF1B1B1B)
+    val gray1300: Color = Color(color = 0xFF272727)
     val gray1400: Color = Color(color = 0xFF000000)
 
-    val blue050: Color = Color(color = 0xFFEEF6FF)
-    val blue100: Color = Color(color = 0xFFDBE5F6)
-    val blue150: Color = Color(color = 0xFFBEDBFF)
-    val blue200: Color = Color(color = 0xFFAAC3EF)
-    val blue300: Color = Color(color = 0xFF79A1E9)
-    val blue400: Color = Color(color = 0xFF65ABFF)
-    val blue500: Color = Color(color = 0xFF175DDC)
-    val blue600: Color = Color(color = 0xFF1A41AC)
-    val blue700: Color = Color(color = 0xFF020F66)
+    val plum050: Color = Color(color = 0xFFF6F2F6)
+    val plum100: Color = Color(color = 0xFFE9E0E8)
+    val plum150: Color = Color(color = 0xFFCCBAC9)
+    val plum200: Color = Color(color = 0xFFCCBAC9)
+    val plum300: Color = Color(color = 0xFF895E80)
+    val plum500: Color = Color(color = 0xFF57194B)
+    val plum600: Color = Color(color = 0xFF57194B)
+    val plum700: Color = Color(color = 0xFF3A1032)
 
-    val teal400: Color = Color(color = 0xFF2CDDE9)
+    val strawberry200: Color = Color(color = 0xFFF2B8C8)
+    val strawberry400: Color = Color(color = 0xFFE1597E)
+    val strawberry500: Color = Color(color = 0xFFD41146)
 
     val green050: Color = Color(color = 0xFFF0FDF4)
     val green100: Color = Color(color = 0xFFBFECC3)
     val green150: Color = Color(color = 0xFFB9F8CF)
-    val green200: Color = Color(color = 0xFF6BF178)
-    val green300: Color = Color(color = 0xFF0C8018)
+    val green200: Color = Color(color = 0xFF70AB7B)
+    val green300: Color = Color(color = 0xFF2E7A3C)
     val green400: Color = Color(color = 0xFF08540F)
     val green800: Color = Color(color = 0xFF016630)
     val green950: Color = Color(color = 0xFF032E15)
@@ -373,6 +378,6 @@ private data object PrimitiveColors {
     val orange800: Color = Color(color = 0xFF8A2203)
     val orange950: Color = Color(color = 0xFF441600)
 
-    val pink100: Color = Color(color = 0xFFC01176)
-    val pink200: Color = Color(color = 0xFFFF8FD0)
+    val pink100: Color = Color(color = 0xFFD41146)
+    val pink200: Color = Color(color = 0xFFF2B8C8)
 }

@@ -56,7 +56,7 @@ fun AppearanceScreen(
         when (event) {
             AppearanceEvent.NavigateBack -> onNavigateBack.invoke()
             AppearanceEvent.NavigateToWebsiteIconsHelp -> {
-                intentManager.launchUri("https://bitwarden.com/help/website-icons/".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/website-icons/".toUri())
             }
         }
     }

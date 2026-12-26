@@ -58,7 +58,7 @@ class AutofillUtilsTest {
                 ),
                 second = AutofillAppInfo(
                     context = context,
-                    packageName = "com.x8bit.bitwarden",
+                    packageName = "uk.co.jamitd.jamvault",
                     sdkInt = 34,
                 ),
                 third = "Autofill suggestion, Card, Cipher One, Subtitle",
@@ -77,7 +77,7 @@ class AutofillUtilsTest {
                 ),
                 second = AutofillAppInfo(
                     context = context,
-                    packageName = "com.x8bit.bitwarden",
+                    packageName = "uk.co.jamitd.jamvault",
                     sdkInt = 34,
                 ),
                 third = "Autofill suggestion, Card, Capital One, JohnCardName",
@@ -94,7 +94,7 @@ class AutofillUtilsTest {
                 ),
                 second = AutofillAppInfo(
                     context = context,
-                    packageName = "com.x8bit.bitwarden",
+                    packageName = "uk.co.jamitd.jamvault",
                     sdkInt = 34,
                 ),
                 third = "Autofill suggestion, Login, Cipher One, Subtitle",
@@ -111,7 +111,7 @@ class AutofillUtilsTest {
                 ),
                 second = AutofillAppInfo(
                     context = context,
-                    packageName = "com.x8bit.bitwarden",
+                    packageName = "uk.co.jamitd.jamvault",
                     sdkInt = 34,
                 ),
                 third = "Autofill suggestion, Login, Amazon, AmazonSubtitle",
@@ -143,7 +143,7 @@ class AutofillUtilsTest {
                 ),
                 second = AutofillAppInfo(
                     context = context,
-                    packageName = "com.x8bit.bitwarden",
+                    packageName = "uk.co.jamitd.jamvault",
                     sdkInt = 34,
                 ),
                 third = "Autofill suggestion, Identity, Cipher One, Subtitle",

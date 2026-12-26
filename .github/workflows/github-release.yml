@@ -153,18 +153,18 @@ jobs:
 
           if [[ "$_APP_NAME_SUFFIX" == "bwpm" ]]; then
             artifacts_to_keep+=(
-              "com.x8bit.bitwarden-fdroid.apk"
-              "com.x8bit.bitwarden-fdroid.apk-sha256.txt"
+              "uk.co.jamitd.jamvault-fdroid.apk"
+              "uk.co.jamitd.jamvault-fdroid.apk-sha256.txt"
             )
             if [[ "$_FDROID_ONLY" != "true" ]]; then
               artifacts_to_keep+=(
-                "com.x8bit.bitwarden.apk"
-                "com.x8bit.bitwarden.apk-sha256.txt"
+                "uk.co.jamitd.jamvault.apk"
+                "uk.co.jamitd.jamvault.apk-sha256.txt"
               )
             fi
           elif [[ "$_APP_NAME_SUFFIX" == "bwa" ]]; then
             artifacts_to_keep+=(
-              "com.bitwarden.authenticator.apk"
+              "uk.co.jamitd.jamvault.authenticator.apk"
               "authenticator-android-apk-sha256.txt"
             )
           else

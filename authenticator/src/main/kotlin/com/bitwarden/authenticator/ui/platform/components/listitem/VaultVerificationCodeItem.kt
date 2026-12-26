@@ -257,7 +257,7 @@ private fun VerificationCodeItem_preview() {
         VaultVerificationCodeItem(
             authCode = "123456",
             primaryLabel = "Issuer, AKA Name",
-            secondaryLabel = "username@bitwarden.com",
+            secondaryLabel = "username@jamitd.co.uk",
             periodSeconds = 30,
             timeLeftSeconds = 15,
             alertThresholdSeconds = 7,

@@ -45,17 +45,17 @@ class StringExtensionsTest {
 
     @Test
     fun `isAndroidApp should return true when string starts with android app protocol`() {
-        assertTrue("androidapp://com.x8bit.bitwarden".isAndroidApp())
+        assertTrue("androidapp://uk.co.jamitd.jamvault".isAndroidApp())
     }
 
     @Test
     fun `isAndroidApp should return false when doesn't start with android app protocol`() {
-        assertFalse("com.x8bit.bitwarden".isAndroidApp())
+        assertFalse("uk.co.jamitd.jamvault".isAndroidApp())
     }
 
     @Test
     fun `hasHttpProtocol should return false when doesn't start with an appropriate protocol`() {
-        assertFalse("androidapp://com.x8bit.bitwarden".hasHttpProtocol())
+        assertFalse("androidapp://uk.co.jamitd.jamvault".hasHttpProtocol())
     }
 
     @Test
@@ -70,7 +70,7 @@ class StringExtensionsTest {
 
     @Test
     fun `getWebHostFromAndroidUriOrNull should return null when not android app`() {
-        assertNull("com.x8bit.bitwarden".getWebHostFromAndroidUriOrNull())
+        assertNull("uk.co.jamitd.jamvault".getWebHostFromAndroidUriOrNull())
     }
 
     @Test

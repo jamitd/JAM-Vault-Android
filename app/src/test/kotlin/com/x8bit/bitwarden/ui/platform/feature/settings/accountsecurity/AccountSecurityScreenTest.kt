@@ -358,7 +358,7 @@ class AccountSecurityScreenTest : BitwardenComposeTest() {
         composeTestRule
             .onAllNodesWithText(
                 text = "Your PIN must be at least 4 characters. Your PIN settings will be reset " +
-                    "if you manually log out of the Bitwarden app.",
+                    "if you manually log out of the JAM Vault app.",
             )
             .filterToOne(hasAnyAncestor(isDialog()))
             .assertIsDisplayed()
@@ -1600,7 +1600,7 @@ class AccountSecurityScreenTest : BitwardenComposeTest() {
     fun `on NavigateToFingerprintPhrase should call launchUri on intentManager`() {
         mutableEventFlow.tryEmit(AccountSecurityEvent.NavigateToFingerprintPhrase)
         verify {
-            intentManager.launchUri("http://bitwarden.com/help/fingerprint-phrase".toUri())
+            intentManager.launchUri("http://jamitd.co.uk/help/fingerprint-phrase".toUri())
         }
     }
 

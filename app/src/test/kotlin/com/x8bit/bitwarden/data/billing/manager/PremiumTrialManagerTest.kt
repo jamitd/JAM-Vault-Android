@@ -484,7 +484,7 @@ private fun createAccountJson(
 ): AccountJson = AccountJson(
     profile = AccountJson.Profile(
         userId = userId,
-        email = "active@bitwarden.com",
+        email = "active@jamitd.co.uk",
         isEmailVerified = true,
         isTwoFactorEnabled = false,
         name = "Active User",

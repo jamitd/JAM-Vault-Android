@@ -508,7 +508,7 @@ class CipherMatchingManagerTest {
         } returns uri
         every {
             DEFAULT_LOGIN_VIEW_URI_FOUR.getDomainOrNull(resourceCacheManager = resourceCacheManager)
-        } returns "bitwarden.com"
+        } returns "jamitd.co.uk"
         every {
             DEFAULT_LOGIN_VIEW_URI_FIVE.getDomainOrNull(resourceCacheManager = resourceCacheManager)
         } returns null
@@ -533,7 +533,7 @@ private val EQUIVALENT_DOMAINS = listOf(
     "google.co.uk",
 )
 private val GLOBAL_EQUIVALENT_DOMAINS_DATA = listOf(
-    "bitwarden.com",
+    "jamitd.co.uk",
     "bitwarden.co.uk",
     ANDROID_APP_WEB_URL,
 )

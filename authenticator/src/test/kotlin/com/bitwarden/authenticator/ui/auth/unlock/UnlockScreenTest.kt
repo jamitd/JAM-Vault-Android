@@ -59,7 +59,7 @@ class UnlockScreenTest : AuthenticatorComposeTest() {
     @Test
     fun `logo should be displayed`() {
         composeTestRule
-            .onNodeWithContentDescription("Bitwarden Authenticator")
+            .onNodeWithContentDescription("JAM Vault Authenticator")
             .assertIsDisplayed()
     }
 

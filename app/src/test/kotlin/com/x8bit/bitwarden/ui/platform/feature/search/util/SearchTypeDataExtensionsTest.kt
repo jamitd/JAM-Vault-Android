@@ -510,7 +510,7 @@ class SearchTypeDataExtensionsTest {
 
         val result = sends.toViewState(
             searchTerm = "mock",
-            baseIconUrl = "https://vault.bitwarden.com/icons",
+            baseIconUrl = "https://vault.jamitd.co.uk/icons",
             isIconLoadingDisabled = false,
             isAutofill = false,
             hasMasterPassword = true,
@@ -553,7 +553,7 @@ class SearchTypeDataExtensionsTest {
 
         val result = sends.toViewState(
             searchTerm = "mock",
-            baseIconUrl = "https://vault.bitwarden.com/icons",
+            baseIconUrl = "https://vault.jamitd.co.uk/icons",
             isIconLoadingDisabled = false,
             isAutofill = true,
             hasMasterPassword = true,
@@ -638,7 +638,7 @@ class SearchTypeDataExtensionsTest {
             createMockCipherListView(number = 2),
         ).toViewState(
             searchTerm = "mock",
-            baseIconUrl = "https://vault.bitwarden.com/icons",
+            baseIconUrl = "https://vault.jamitd.co.uk/icons",
             isIconLoadingDisabled = false,
             hasMasterPassword = true,
             isAutofill = false,
@@ -742,7 +742,7 @@ class SearchTypeDataExtensionsTest {
 
             val result = sends.toViewState(
                 searchTerm = "mock",
-                baseWebSendUrl = "https://vault.bitwarden.com/#/send/",
+                baseWebSendUrl = "https://vault.jamitd.co.uk/#/send/",
                 policyDisablesRemovePassword = false,
                 clock = clock,
             )

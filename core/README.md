@@ -1,6 +1,6 @@
 # Core module
 
-A collection of platform specific objects and extensions used by other Bitwarden applications and
+A collection of platform specific objects and extensions used by other JAM Vault applications and
 libraries.
 
 ## Contents

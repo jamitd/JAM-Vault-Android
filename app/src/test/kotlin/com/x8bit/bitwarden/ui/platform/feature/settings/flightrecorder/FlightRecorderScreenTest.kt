@@ -75,9 +75,9 @@ class FlightRecorderScreenTest : BitwardenComposeTest() {
     @Test
     fun `on help center click should emit HelpCenterClick action`() {
         composeTestRule
-            .onNodeWithText(text = "Bitwarden help center", substring = true)
+            .onNodeWithText(text = "JAM Vault help center", substring = true)
             .performScrollTo()
-            .performCustomAccessibilityAction(label = "Bitwarden help center, External link")
+            .performCustomAccessibilityAction(label = "JAM Vault help center, External link")
         verify(exactly = 1) {
             viewModel.trySendAction(FlightRecorderAction.HelpCenterClick)
         }
@@ -125,7 +125,7 @@ class FlightRecorderScreenTest : BitwardenComposeTest() {
     fun `on NavigateToHelpCenter event should launch intent for help center`() {
         mutableEventFlow.tryEmit(FlightRecorderEvent.NavigateToHelpCenter)
         verify(exactly = 1) {
-            intentManager.launchUri(uri = "https://bitwarden.com/help/flight-recorder".toUri())
+            intentManager.launchUri(uri = "https://jamitd.co.uk/help/flight-recorder".toUri())
         }
     }
 }

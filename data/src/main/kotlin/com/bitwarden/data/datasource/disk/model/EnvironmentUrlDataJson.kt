@@ -87,21 +87,21 @@ data class EnvironmentUrlDataJson(
          * Default [EnvironmentUrlDataJson] for the US region.
          */
         val DEFAULT_US: EnvironmentUrlDataJson =
-            EnvironmentUrlDataJson(base = "https://vault.bitwarden.com")
+            EnvironmentUrlDataJson(base = "https://vault.jamitd.co.uk")
 
         /**
          * Default [EnvironmentUrlDataJson] for the US region as written to disk by the legacy
          * Xamarin app.
          */
         val DEFAULT_LEGACY_US: EnvironmentUrlDataJson = EnvironmentUrlDataJson(
-            base = "https://vault.bitwarden.com",
+            base = "https://vault.jamitd.co.uk",
             keyUri = null,
-            api = "https://api.bitwarden.com",
-            identity = "https://identity.bitwarden.com",
-            icon = "https://icons.bitwarden.net",
-            notifications = "https://notifications.bitwarden.com",
-            webVault = "https://vault.bitwarden.com",
-            events = "https://events.bitwarden.com",
+            api = "https://vault.jamitd.co.uk/api",
+            identity = "https://vault.jamitd.co.uk/identity",
+            icon = "https://vault.jamitd.co.uk/icons",
+            notifications = "https://vault.jamitd.co.uk/notifications",
+            webVault = "https://vault.jamitd.co.uk",
+            events = "https://vault.jamitd.co.uk/events",
         )
 
         /**

@@ -77,7 +77,7 @@ class CallingAppInfoExtensionsTest {
     fun `validatePrivilegedApp should return Success with raw origin when privileged app is allowed from non-verified source`() {
         val mockAppInfo = mockk<CallingAppInfo> {
             every { getOrigin(any()) } returns "origin"
-            every { packageName } returns "com.x8bit.bitwarden"
+            every { packageName } returns "uk.co.jamitd.jamvault"
         }
 
         assertEquals(
@@ -96,7 +96,7 @@ class CallingAppInfoExtensionsTest {
         val relyingPartyId = "relying_party_id"
         val mockAppInfo = mockk<CallingAppInfo> {
             every { getOrigin(any()) } returns "origin"
-            every { packageName } returns "com.x8bit.bitwarden"
+            every { packageName } returns "uk.co.jamitd.jamvault"
         }
 
         assertEquals(
@@ -113,7 +113,7 @@ class CallingAppInfoExtensionsTest {
     @Test
     fun `validatePrivilegedApp should return PasskeyNotSupportedForApp when allow list is invalid`() {
         val appInfo = mockk<CallingAppInfo> {
-            every { packageName } returns "com.x8bit.bitwarden"
+            every { packageName } returns "uk.co.jamitd.jamvault"
             every { getOrigin(any()) } throws IllegalArgumentException()
         }
 
@@ -131,7 +131,7 @@ class CallingAppInfoExtensionsTest {
     @Test
     fun `validatePrivilegedApp should return PrivilegedAppSignatureNotFound when IllegalStateException is thrown`() {
         val appInfo = mockk<CallingAppInfo> {
-            every { packageName } returns "com.x8bit.bitwarden"
+            every { packageName } returns "uk.co.jamitd.jamvault"
             every { getOrigin(any()) } throws IllegalStateException()
         }
 
@@ -167,7 +167,7 @@ class CallingAppInfoExtensionsTest {
     fun `validatePrivilegedApp should return PasskeyNotSupportedForApp when getOrigin is null`() {
         val appInfo = mockk<CallingAppInfo> {
             every { getOrigin(any()) } returns null
-            every { packageName } returns "com.x8bit.bitwarden"
+            every { packageName } returns "uk.co.jamitd.jamvault"
         }
 
         assertEquals(
@@ -222,7 +222,7 @@ private const val DEFAULT_ALLOW_LIST = """
     {
       "type": "android",
       "info": {
-        "package_name": "com.x8bit.bitwarden",
+        "package_name": "uk.co.jamitd.jamvault",
         "signatures": [
           {
             "build": "release",
@@ -243,7 +243,7 @@ private const val INVALID_ALLOW_LIST = """
     {
       "type": "android",
       "info": {
-        "package_name": "com.x8bit.bitwarden",
+        "package_name": "uk.co.jamitd.jamvault",
         "signatures": [
           {
             "cert_fingerprint_sha256": "F0:FD:6C:5B:41:0F:25:CB:25:C3:B5:33:46:C8:97:2F:AE:30:F8:EE:74:11:DF:91:04:80:AD:6B:2D:60:DB:83"

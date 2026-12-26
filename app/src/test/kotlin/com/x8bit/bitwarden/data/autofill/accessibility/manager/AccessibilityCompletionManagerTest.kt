@@ -172,7 +172,7 @@ class AccessibilityCompletionManagerTest {
         val cipherView: CipherView = mockk()
         val mockIntent: Intent = mockk()
         every { activity.intent } returns mockIntent
-        val stringUri = "androidapp://com.x8bit.bitwarden"
+        val stringUri = "androidapp://uk.co.jamitd.jamvault"
         val uri: Uri = mockk()
         every { stringUri.toUriOrNull() } returns uri
         val selectionData = AutofillSelectionData(

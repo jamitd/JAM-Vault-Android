@@ -25,17 +25,17 @@
 
 ## Overview
 
-The Bitwarden Android project employs a multi-module architecture to enhance separation of concerns, maintainability, and build efficiency. This architecture distinguishes between application modules, which are user-facing, and library modules, which provide shared functionalities.
+The JAM Vault Android project employs a multi-module architecture to enhance separation of concerns, maintainability, and build efficiency. This architecture distinguishes between application modules, which are user-facing, and library modules, which provide shared functionalities.
 
 ### Application modules
 These modules represent the entry points and primary user interfaces for the applications. They are structured with standard Android source sets to organize code for different build types and testing:
 
-* **`Bitwarden.app`**: This module constitutes the Bitwarden Password Manager application. It integrates various library modules to deliver password management and secure data storage features. It is responsible for the application's top-level setup, primary navigation graph, and dependency injection rooting for password manager functionalities. The `app` module utilizes product flavors to generate different versions of the application:
+* **`Bitwarden.app`**: This module constitutes the JAM Vault Password Manager application. It integrates various library modules to deliver password management and secure data storage features. It is responsible for the application's top-level setup, primary navigation graph, and dependency injection rooting for password manager functionalities. The `app` module utilizes product flavors to generate different versions of the application:
     * `src/standard/`: Contains code and resources specific to the 'standard' product flavor. Builds produced from this flavor are intended for distribution via the Google Play Store and include functionality dependent on Google Play Services.
     * `src/fdroid/`: Contains code and resources specific to the 'fdroid' product flavor. Builds produced from this flavor are intended for distribution via F-Droid. This flavor is stripped of all Google Play Services libraries and, as such, does not contain features like push notifications for real-time syncing.
     * `src/debug/`: Contains code and resources specific to the 'debug' build type (e.g., for enabling debug-specific features, configurations, or alternative API endpoints), which can be combined with any product flavor.
     * `src/release/`: Contains code and resources specific to the 'release' build type (e.g., for ProGuard/R8 configurations, release-specific API keys, or analytics configurations), which can be combined with any product flavor.
-* **`Bitwarden.authenticator`**: This module implements the Bitwarden Authenticator application. Its purpose is to store and generate two-factor authentication (2FA) codes, such as Time-based One-Time Passwords (TOTP), directly on the user's device. It provides the user interface and logic for managing authenticator accounts and displaying codes, functioning as a standalone authenticator application.
+* **`Bitwarden.authenticator`**: This module implements the JAM Vault Authenticator application. Its purpose is to store and generate two-factor authentication (2FA) codes, such as Time-based One-Time Passwords (TOTP), directly on the user's device. It provides the user interface and logic for managing authenticator accounts and displaying codes, functioning as a standalone authenticator application.
     * `src/debug/`: Contains code and resources specific to the 'debug' build type of the Authenticator.
     * `src/release/`: Contains code and resources specific to the 'release' build type of the Authenticator.
 
@@ -306,7 +306,7 @@ Refer to the [style and best practices documentation](STYLE_AND_BEST_PRACTICES.m
 
 Jetpack Compose is built around the idea that the state required to render any given composable function can be "hoisted" to higher levels that may need access to that state. This means that the responsibility for keeping track of the current state of a component may not typically reside with the component itself. It is important, therefore, to understand where the best place is to manage any given piece of UI state.
 
-This is discussed in detail in [Google's state-hoisting documentation](https://developer.android.com/develop/ui/compose/state-hoisting) and can be summarized roughly as follows: **state should be hoisted as high as is necessary to perform any relevant logic and no higher.** This is a pattern that is followed in the Bitwarden app and tends to lead to the following:
+This is discussed in detail in [Google's state-hoisting documentation](https://developer.android.com/develop/ui/compose/state-hoisting) and can be summarized roughly as follows: **state should be hoisted as high as is necessary to perform any relevant logic and no higher.** This is a pattern that is followed in the JAM Vault app and tends to lead to the following:
 
 - Any state that will eventually need to be used by the VM should be hoisted to the VM. For example, any text input, toggle values, etc. that may be updated by user interactions should be completely controlled by the VM. These state changes are communicated via the "actions" that the Compose layer sends, which trigger corresponding updates the VM's total "state".
 - Any UI state that will not be used by logic inside the VM should remain in the UI layer. For example, visibility toggle states for password inputs should typically remain out of the VM.
@@ -432,7 +432,7 @@ Event-based navigation is ultimately the result of some "action" sent to a VM, w
 
 #### Navigation Implementation
 
-The Bitwarden app keeps navigation type-safe and encapsulated by grouping the details for each screen into a single `...Navigation.kt` file. This consists of:
+The JAM Vault app keeps navigation type-safe and encapsulated by grouping the details for each screen into a single `...Navigation.kt` file. This consists of:
 
 - A `@Serializable` `...Route`, nested within the `...Graph` sealed class of every graph that displays the destination, that holds all of the arguments for the destination. Routes may hold any `@Serializable` type, so arguments do not need to be flattened into primitives.
 - A `...Destination` extension function on [EntryProviderScope](https://developer.android.com/reference/kotlin/androidx/navigation3/runtime/EntryProviderScope) of the graph (for example, `EntryProviderScope<AuthGraph>`) that adds the screen's `entry` to the entry provider, creates the VM for the route, and declares the entry's transitions. Related destinations that make up a flow are grouped in a `...Destinations` extension function, and a route hosting a nested graph is added by a `...Graph` extension function.

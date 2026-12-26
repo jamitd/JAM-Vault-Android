@@ -69,19 +69,19 @@ fun AboutScreen(
             AboutEvent.NavigateToRecordedLogs -> onNavigateToRecordedLogs()
 
             AboutEvent.NavigateToFlightRecorderHelp -> {
-                intentManager.launchUri("https://bitwarden.com/help/flight-recorder".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/flight-recorder".toUri())
             }
 
             AboutEvent.NavigateToHelpCenter -> {
-                intentManager.launchUri("https://bitwarden.com/help".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help".toUri())
             }
 
             AboutEvent.NavigateToPrivacyPolicy -> {
-                intentManager.launchUri("https://bitwarden.com/privacy".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/privacy".toUri())
             }
 
             AboutEvent.NavigateToLearnAboutOrganizations -> {
-                intentManager.launchUri("https://bitwarden.com/help/about-organizations".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/about-organizations".toUri())
             }
         }
     }
@@ -204,7 +204,7 @@ private fun AboutScreenContent(
         BitwardenExternalLinkRow(
             text = stringResource(id = BitwardenString.learn_org),
             onConfirmClick = onLearnAboutOrgsClick,
-            dialogTitle = stringResource(id = BitwardenString.continue_to_x, "bitwarden.com"),
+            dialogTitle = stringResource(id = BitwardenString.continue_to_x, "jamitd.co.uk"),
             dialogMessage = stringResource(
                 id = BitwardenString.learn_about_organizations_description_long,
             ),

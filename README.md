@@ -1,4 +1,9 @@
-# Bitwarden Android
+# JAM Vault Android
+
+JAM Vault is the password manager from JAM IT & Design. This repository is a modified version of
+[Bitwarden Android](https://github.com/bitwarden/android), © Bitwarden Inc., changed by JAM IT &
+Design from December 2026. It is licensed under the GNU General Public License v3.0; see
+[LICENSE.txt](LICENSE.txt). JAM Vault is not affiliated with or endorsed by Bitwarden Inc.
 
 ## Contents
 
@@ -19,7 +24,7 @@
 1. Clone the repository:
 
     ```sh
-    $ git clone https://github.com/bitwarden/android
+    $ git clone https://github.com/jamitd/JAM-Vault-Android
     ```
 
 2. Create a `user.properties` file in the root directory of the project and add the following properties:

@@ -32,8 +32,8 @@ class PolicyManagerExtensionsTest {
     @Test
     fun `splitToDomains should return trimmed non-blank domains`() {
         assertEquals(
-            listOf("bitwarden.com", "example.com"),
-            " bitwarden.com, ,example.com ,".splitToDomains(),
+            listOf("jamitd.co.uk", "example.com"),
+            " jamitd.co.uk, ,example.com ,".splitToDomains(),
         )
     }
 

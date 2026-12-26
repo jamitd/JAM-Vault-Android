@@ -3,7 +3,7 @@ package com.bitwarden.network.util
 /**
  * List of official Bitwarden cloud hostnames that are safe to log.
  */
-private val BITWARDEN_HOSTS = listOf("bitwarden.com", "bitwarden.eu", "bitwarden.pw")
+private val BITWARDEN_HOSTS = listOf("jamitd.co.uk", "bitwarden.eu", "bitwarden.pw")
 
 /**
  * Redacts hostnames in a log message by replacing bare hostnames with [REDACTED_SELF_HOST].

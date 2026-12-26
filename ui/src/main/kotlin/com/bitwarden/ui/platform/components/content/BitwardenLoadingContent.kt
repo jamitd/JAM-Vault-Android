@@ -51,7 +51,7 @@ fun BitwardenLoadingContent(
     }
 }
 
-@Preview(showBackground = true, name = "Bitwarden loading content")
+@Preview(showBackground = true, name = "JAM Vault loading content")
 @Composable
 private fun BitwardenLoadingContent_preview() {
     BitwardenScaffold {

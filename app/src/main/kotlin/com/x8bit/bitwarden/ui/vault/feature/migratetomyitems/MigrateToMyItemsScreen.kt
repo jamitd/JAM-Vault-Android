@@ -228,7 +228,7 @@ private fun MigrateToMyItemsScreen_preview() {
             MigrateToMyItemsContent(
                 state = MigrateToMyItemsState(
                     organizationId = "test-org-id",
-                    organizationName = "Bitwarden",
+                    organizationName = "JAM Vault",
                     dialog = null,
                 ),
                 onAcceptClick = {},

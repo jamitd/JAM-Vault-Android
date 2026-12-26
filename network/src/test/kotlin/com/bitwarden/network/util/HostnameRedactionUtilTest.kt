@@ -17,7 +17,7 @@ class HostnameRedactionUtilTest {
     @Test
     fun `redactHostnamesInMessage preserves non-configured URLs`() {
         val message = "--> GET https://vault.example.com/api/sync HTTP/1.1"
-        val configuredHosts = setOf("api.bitwarden.com") // Different host
+        val configuredHosts = setOf("api.jamitd.co.uk") // Different host
 
         val result = message.redactHostnamesInMessage(configuredHosts)
 
@@ -26,8 +26,8 @@ class HostnameRedactionUtilTest {
 
     @Test
     fun `redactHostnamesInMessage preserves Bitwarden URLs even if configured`() {
-        val message = "--> GET https://vault.bitwarden.com/api/sync HTTP/1.1"
-        val configuredHosts = setOf("vault.bitwarden.com")
+        val message = "--> GET https://vault.jamitd.co.uk/api/sync HTTP/1.1"
+        val configuredHosts = setOf("vault.jamitd.co.uk")
 
         val result = message.redactHostnamesInMessage(configuredHosts)
 

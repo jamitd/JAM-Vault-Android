@@ -1577,7 +1577,7 @@ class PlanViewModelTest : BaseViewModelTest() {
 
             assertEquals(
                 PlanEvent.LaunchUri(
-                    url = "https://vault.bitwarden.com/#/settings/subscription/premium",
+                    url = "https://vault.jamitd.co.uk/#/settings/subscription/premium",
                 ),
                 eventFlow.awaitItem(),
             )
@@ -1902,7 +1902,7 @@ class PlanViewModelTest : BaseViewModelTest() {
 private val DEFAULT_ACCOUNT = UserState.Account(
     userId = "user-id-1",
     name = "Test User",
-    email = "test@bitwarden.com",
+    email = "test@jamitd.co.uk",
     avatarColorHex = "#000000",
     environment = mockk(),
     isPremium = false,

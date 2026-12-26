@@ -19,7 +19,7 @@ internal class SettingsLogManagerImpl(
 ) : SettingsLogManager {
     override val data: String
         get() = StringBuilder()
-            .appendLine("=== Bitwarden Settings ===")
+            .appendLine("=== JAM Vault Settings ===")
             .appendLine("Account Security:")
             .appendLine("  $biometricsString")
             .appendLine("  $pinString")

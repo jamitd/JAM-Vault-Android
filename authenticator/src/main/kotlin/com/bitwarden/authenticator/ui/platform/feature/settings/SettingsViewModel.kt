@@ -494,7 +494,8 @@ class SettingsViewModel @Inject constructor(
             appTimeout: AppTimeout,
         ): SettingsState {
             val currentYear = Year.now(clock)
-            val copyrightInfo = "© Bitwarden Inc. 2015-$currentYear".asText()
+            val copyrightInfo = ("© JAM IT & Design $currentYear\n" +
+                "Based on Bitwarden, © Bitwarden Inc. 2015-$currentYear").asText()
             // Show sync with Bitwarden row if the OS is supported:
             val shouldShowSyncWithBitwarden =
                 accountSyncState != AccountSyncState.OsVersionNotSupported

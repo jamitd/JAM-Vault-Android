@@ -83,9 +83,8 @@ fun UnlockScreen(
             Image(
                 modifier = Modifier
                     .padding(horizontal = 16.dp)
-                    .width(220.dp)
-                    .height(74.dp)
-                    .fillMaxWidth(),
+                    .width(212.dp)
+                    .height(136.dp),
                 painter = rememberVectorPainter(id = BitwardenDrawable.logo_authenticator),
                 contentDescription = stringResource(BitwardenString.bitwarden_authenticator),
             )

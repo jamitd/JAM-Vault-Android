@@ -383,18 +383,18 @@ class BitwardenRemoteViewsTest {
     }
 }
 
-private const val APP_NAME = "Bitwarden"
-private const val COLOR_DARK_BACKGROUND: Int = -15590873
-private const val COLOR_DARK_ICON_TINT: Int = -6904901
-private const val COLOR_DARK_TEXT_PRIMARY: Int = -788743
-private const val COLOR_DARK_TEXT_SECONDARY: Int = -6904901
-private const val COLOR_LIGHT_BACKGROUND: Int = -788743
-private const val COLOR_LIGHT_ICON_TINT: Int = -10850927
-private const val COLOR_LIGHT_TEXT_PRIMARY: Int = -14999511
-private const val COLOR_LIGHT_TEXT_SECONDARY: Int = -10850927
+private const val APP_NAME = "JAM Vault"
+private const val COLOR_DARK_BACKGROUND: Int = -15000805
+private const val COLOR_DARK_ICON_TINT: Int = -6186080
+private const val COLOR_DARK_TEXT_PRIMARY: Int = -592651
+private const val COLOR_DARK_TEXT_SECONDARY: Int = -6186080
+private const val COLOR_LIGHT_BACKGROUND: Int = -592651
+private const val COLOR_LIGHT_ICON_TINT: Int = -9934744
+private const val COLOR_LIGHT_TEXT_PRIMARY: Int = -14211289
+private const val COLOR_LIGHT_TEXT_SECONDARY: Int = -9934744
 private const val GO_TO_MY_VAULT = "Go to my vault"
 private const val ICON_RES: Int = 41421421
 private const val NAME: String = "NAME"
-private const val PACKAGE_NAME: String = "com.x8bit.bitwarden"
+private const val PACKAGE_NAME: String = "uk.co.jamitd.jamvault"
 private const val SUBTITLE: String = "SUBTITLE"
 private const val VAULT_IS_LOCKED = "Vault is locked"

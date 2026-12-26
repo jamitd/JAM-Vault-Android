@@ -174,13 +174,13 @@ fun VaultAddEditScreen(
 
             is VaultAddEditEvent.NavigateToTooltipUri -> {
                 intentManager.launchUri(
-                    "https://bitwarden.com/help/managing-items/#protect-individual-items".toUri(),
+                    "https://jamitd.co.uk/help/managing-items/#protect-individual-items".toUri(),
                 )
             }
 
             is VaultAddEditEvent.NavigateToAuthenticatorKeyTooltipUri -> {
                 intentManager.launchUri(
-                    "https://bitwarden.com/help/integrated-authenticator".toUri(),
+                    "https://jamitd.co.uk/help/integrated-authenticator".toUri(),
                 )
             }
 
@@ -211,7 +211,7 @@ fun VaultAddEditScreen(
             is VaultAddEditEvent.ShowSnackbar -> snackbarHostState.showSnackbar(event.data)
 
             VaultAddEditEvent.NavigateToLearnMore -> {
-                intentManager.launchUri("https://bitwarden.com/help/uri-match-detection/".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/uri-match-detection/".toUri())
             }
 
             VaultAddEditEvent.NavigateToDesktopAppLearnMore -> {

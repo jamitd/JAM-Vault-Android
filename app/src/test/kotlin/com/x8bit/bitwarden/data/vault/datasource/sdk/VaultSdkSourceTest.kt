@@ -2053,10 +2053,10 @@ private const val DEFAULT_SIGNATURE = "0987654321ABCDEF"
 
 private val DEFAULT_ORIGIN = Origin.Android(
     UnverifiedAssetLink(
-        packageName = "com.x8bit.bitwarden",
+        packageName = "uk.co.jamitd.jamvault",
         sha256CertFingerprint = "30:39:38:37:36:35:34:33:32:31:41:42:43:44:45:46",
-        host = "bitwarden.com",
-        assetLinkUrl = "www.bitwarden.com",
+        host = "jamitd.co.uk",
+        assetLinkUrl = "www.jamitd.co.uk",
     ),
 )
 private val DEFAULT_FIDO_2_REGISTER_CREDENTIAL_REQUEST = RegisterFido2CredentialRequest(

@@ -662,7 +662,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     fun `cipher decryption error dialog should be shown or hidden according to the state`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
         composeTestRule.assertNoDialogExists()
         composeTestRule
             .onNodeWithText(errorTitle)
@@ -696,7 +696,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     fun `share and copy button click on the CipherDecryptionError screen should send ShareCipherDecryptionErrorClick`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
         val shareAndCopyText = "Copy error report"
         mutableStateFlow.update {
             it.copy(
@@ -724,7 +724,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     fun `close button click on the CipherDecryptionError screen should send DialogDismiss`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
         val closeText = "Close"
         mutableStateFlow.update {
             it.copy(
@@ -752,7 +752,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     fun `vault load cipher decryption error dialog should be shown or hidden according to the state`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt 1 vault item. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt 1 vault item. Copy and share this error report with customer success to avoid additional data loss."
         composeTestRule.assertNoDialogExists()
         composeTestRule
             .onNodeWithText(errorTitle)
@@ -785,7 +785,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     fun `vault load cipher decryption error dialog should show plural when error is more than one`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt 3 vault items. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt 3 vault items. Copy and share this error report with customer success to avoid additional data loss."
         composeTestRule.assertNoDialogExists()
         composeTestRule
             .onNodeWithText(errorTitle)
@@ -1307,7 +1307,7 @@ class VaultScreenTest : BitwardenComposeTest() {
         val vaultItem = VaultState.ViewState.VaultItem.Login(
             id = "12345",
             name = "Favorite Item".asText(),
-            username = "Bitwarden".asText(),
+            username = "JAM Vault".asText(),
             overflowOptions = persistentListOf(),
             shouldShowMasterPasswordReprompt = false,
             hasDecryptionError = false,
@@ -1411,7 +1411,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a favorite item with password prompt should prompt for password before dismissing upon Cancel`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val vaultItem = VaultState.ViewState.VaultItem.Login(
             id = "12345",
             name = itemText.asText(),
@@ -1469,7 +1469,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a favorite item with password prompt should prompt for password before sending VaultItemClick upon Submit`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val password = "password1234"
         val vaultItem = VaultState.ViewState.VaultItem.Login(
             id = "12345",
@@ -1529,7 +1529,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `on vault item archive overflow option click should display archive confirmation dialog and emits ArchiveClick on confirmation`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val cipherId = "12345"
         val archiveAction = ListingItemOverflowAction.VaultAction.ArchiveClick(cipherId = cipherId)
         val vaultItem = VaultState.ViewState.VaultItem.Login(
@@ -1580,7 +1580,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a favorite item overflow with password prompt should prompt for password before dismissing upon Cancel`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val cipherId = "12345"
         val vaultItem = VaultState.ViewState.VaultItem.Login(
             id = cipherId,
@@ -1651,7 +1651,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a favorite item overflow with password prompt should prompt for password before sending VaultItemClick upon Submit`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val password = "password1234"
         val cipherId = "12345"
         val overflowAction = ListingItemOverflowAction.VaultAction.ViewClick(
@@ -1813,7 +1813,7 @@ class VaultScreenTest : BitwardenComposeTest() {
         composeTestRule.onNodeWithText(text = "Set up autofill").assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                text = "Bitwarden can suggest your passwords and other credentials when you " +
+                text = "JAM Vault can suggest your passwords and other credentials when you " +
                     "sign in to apps and websites.",
             )
             .assertIsDisplayed()
@@ -1879,7 +1879,7 @@ class VaultScreenTest : BitwardenComposeTest() {
         composeTestRule.onNodeWithText(text = "Turn on autofill in Brave").assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                text = "Brave needs one more setting before Bitwarden can fill your passwords.",
+                text = "Brave needs one more setting before JAM Vault can fill your passwords.",
             )
             .assertIsDisplayed()
         composeTestRule.onNodeWithText(text = "Turn on in Brave").assertIsDisplayed()
@@ -2188,7 +2188,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a no folder overflow item with password prompt should prompt for password before dismissing upon Cancel`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val cipherId = "12345"
         val overflowAction = ListingItemOverflowAction.VaultAction.ViewClick(
             cipherId = cipherId,
@@ -2261,7 +2261,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a no folder overflow item with password prompt should prompt for password before sending VaultItemClick upon Submit`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val password = "password1234"
         val cipherId = "12345"
         val overflowAction = ListingItemOverflowAction.VaultAction.ViewClick(
@@ -2336,7 +2336,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a no folder item with password prompt should prompt for password before dismissing upon Cancel`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val vaultItem = VaultState.ViewState.VaultItem.Login(
             id = "12345",
             name = itemText.asText(),
@@ -2394,7 +2394,7 @@ class VaultScreenTest : BitwardenComposeTest() {
     @Test
     fun `clicking a no folder item with password prompt should prompt for password before sending VaultItemClick upon Submit`() {
         val itemText = "Test Item"
-        val userName = "Bitwarden"
+        val userName = "JAM Vault"
         val password = "password1234"
         val vaultItem = VaultState.ViewState.VaultItem.Login(
             id = "12345",
@@ -2817,7 +2817,7 @@ class VaultScreenTest : BitwardenComposeTest() {
 
     @Test
     fun `trial welcome bottom sheet should show based on state`() {
-        val headline = "Welcome to your free Bitwarden vault"
+        val headline = "Welcome to your free JAM Vault"
         composeTestRule.onNodeWithText(headline).assertDoesNotExist()
 
         mutableStateFlow.update {
@@ -2864,7 +2864,7 @@ class VaultScreenTest : BitwardenComposeTest() {
             )
         }
 
-        composeTestRule.onNodeWithText("Welcome to your free Bitwarden vault").assertDoesNotExist()
+        composeTestRule.onNodeWithText("Welcome to your free JAM Vault").assertDoesNotExist()
     }
 
     @Test
@@ -3315,9 +3315,9 @@ class VaultScreenTest : BitwardenComposeTest() {
 private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
     userId = "activeUserId",
     name = "Active User",
-    email = "active@bitwarden.com",
+    email = "active@jamitd.co.uk",
     avatarColorHex = "#aa00aa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = true,
     isLoggedIn = true,
     isVaultUnlocked = true,
@@ -3326,9 +3326,9 @@ private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
 private val LOCKED_ACCOUNT_SUMMARY = AccountSummary(
     userId = "lockedUserId",
     name = "Locked User",
-    email = "locked@bitwarden.com",
+    email = "locked@jamitd.co.uk",
     avatarColorHex = "#00aaaa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = false,
     isLoggedIn = true,
     isVaultUnlocked = false,

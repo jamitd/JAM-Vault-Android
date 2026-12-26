@@ -798,7 +798,7 @@ class PolicyManagerTest {
                     data = """
                         {
                             "whoCanAccess":2,
-                            "allowedDomains":"bitwarden.com",
+                            "allowedDomains":"jamitd.co.uk",
                             "deletionHours":24
                         }
                     """.trimIndent(),
@@ -808,7 +808,7 @@ class PolicyManagerTest {
 
         assertEquals(
             EffectiveSendPolicy(
-                allowedDomains = "bitwarden.com",
+                allowedDomains = "jamitd.co.uk",
                 allowedSendTypes = null,
                 deletionHours = 24,
                 disableHideEmail = false,

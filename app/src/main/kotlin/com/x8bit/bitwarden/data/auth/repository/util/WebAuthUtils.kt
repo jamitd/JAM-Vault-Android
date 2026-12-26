@@ -14,13 +14,13 @@ import java.net.URLEncoder
 import java.util.Base64
 
 private val BITWARDEN_HOSTS: List<String> = listOf(
-    "bitwarden.com",
+    "jamitd.co.uk",
     "bitwarden.eu",
     "bitwarden.pw",
     "bitwarden-gov.com",
 )
 private const val APP_LINK_SCHEME: String = "https"
-private const val DEEPLINK_SCHEME: String = "bitwarden"
+private const val DEEPLINK_SCHEME: String = "jamvault"
 private const val CALLBACK: String = "webauthn-callback"
 
 /**
@@ -101,13 +101,19 @@ fun generateUriForWebAuth(
         .getEncoder()
         .encodeToString(json.toString().toByteArray(Charsets.UTF_8))
     val parentParam = URLEncoder.encode(authTabData.callbackUrl, "UTF-8")
+    // The server only recognizes "bitwarden" and "https" here, and redirects "bitwarden" to the
+    // app's own `jamvault://` scheme.
+    val deeplinkScheme = when (authTabData) {
+        is AuthTabData.CustomScheme -> "bitwarden"
+        is AuthTabData.HttpsScheme -> authTabData.callbackScheme
+    }
     val url = baseUrl +
         WEB_AUTHN_MOBILE_CONNECTOR_PATH +
         "?data=$base64Data" +
         "&parent=$parentParam" +
         "&client=mobile" +
         "&v=2" +
-        "&deeplinkScheme=${authTabData.callbackScheme}"
+        "&deeplinkScheme=$deeplinkScheme"
     return url.toUri()
 }
 

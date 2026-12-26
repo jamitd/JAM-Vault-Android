@@ -107,7 +107,7 @@ class AboutScreenTest : BitwardenComposeTest() {
     @Test
     fun `on bitwarden help center click should display confirmation dialog and confirm click should emit HelpCenterClick`() {
         composeTestRule.onNode(isDialog()).assertDoesNotExist()
-        composeTestRule.onNodeWithText("Bitwarden help center").performClick()
+        composeTestRule.onNodeWithText("JAM Vault help center").performClick()
         composeTestRule.onNode(isDialog()).assertExists()
         composeTestRule
             .onAllNodesWithText("Continue")
@@ -139,7 +139,7 @@ class AboutScreenTest : BitwardenComposeTest() {
     @Test
     fun `on bitwarden web vault click should display confirmation dialog and confirm click should emit WebVaultClick`() {
         composeTestRule.onNode(isDialog()).assertDoesNotExist()
-        composeTestRule.onNodeWithText("Bitwarden web vault").performClick()
+        composeTestRule.onNodeWithText("JAM Vault web vault").performClick()
         composeTestRule.onNode(isDialog()).assertExists()
         composeTestRule
             .onAllNodesWithText("Continue")
@@ -192,7 +192,7 @@ class AboutScreenTest : BitwardenComposeTest() {
     fun `on NavigateToFlightRecorderHelp should call launchUri on IntentManager`() {
         mutableEventFlow.tryEmit(AboutEvent.NavigateToFlightRecorderHelp)
         verify(exactly = 1) {
-            intentManager.launchUri("https://bitwarden.com/help/flight-recorder".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/help/flight-recorder".toUri())
         }
     }
 
@@ -200,7 +200,7 @@ class AboutScreenTest : BitwardenComposeTest() {
     fun `on NavigateToHelpCenter should call launchUri on IntentManager`() {
         mutableEventFlow.tryEmit(AboutEvent.NavigateToHelpCenter)
         verify {
-            intentManager.launchUri("https://bitwarden.com/help".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/help".toUri())
         }
     }
 
@@ -208,7 +208,7 @@ class AboutScreenTest : BitwardenComposeTest() {
     fun `on NavigateToPrivacyPolicy should call launchUri on IntentManager`() {
         mutableEventFlow.tryEmit(AboutEvent.NavigateToPrivacyPolicy)
         verify {
-            intentManager.launchUri("https://bitwarden.com/privacy".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/privacy".toUri())
         }
     }
 
@@ -216,7 +216,7 @@ class AboutScreenTest : BitwardenComposeTest() {
     fun `on NavigateToLearnAboutOrganizations should call launchUri on IntentManager`() {
         mutableEventFlow.tryEmit(AboutEvent.NavigateToLearnAboutOrganizations)
         verify {
-            intentManager.launchUri("https://bitwarden.com/help/about-organizations".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/help/about-organizations".toUri())
         }
     }
 
@@ -286,10 +286,10 @@ class AboutScreenTest : BitwardenComposeTest() {
         val currentYear = Year.now(fixedClock).value
 
         mutableStateFlow.update {
-            it.copy(copyrightInfo = "© Bitwarden Inc. 2015-$currentYear".asText())
+            it.copy(copyrightInfo = "© JAM IT & Design $currentYear".asText())
         }
 
-        composeTestRule.onNodeWithText("© Bitwarden Inc. 2015-$currentYear")
+        composeTestRule.onNodeWithText("© JAM IT & Design $currentYear")
             .performScrollTo()
             .assertIsDisplayed()
     }

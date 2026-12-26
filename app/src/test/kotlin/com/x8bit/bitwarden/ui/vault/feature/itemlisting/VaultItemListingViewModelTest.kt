@@ -1087,7 +1087,7 @@ class VaultItemListingViewModelTest : BaseViewModelTest() {
                 viewModel.trySendAction(VaultItemListingsAction.UpgradeToPremiumClick)
                 assertEquals(
                     VaultItemListingEvent.NavigateToUrl(
-                        url = "https://vault.bitwarden.com/#/" +
+                        url = "https://vault.jamitd.co.uk/#/" +
                             "settings/subscription/premium" +
                             "?callToAction=upgradeToPremium",
                     ),
@@ -2895,7 +2895,7 @@ class VaultItemListingViewModelTest : BaseViewModelTest() {
                                 secondSubtitle = "mockRpId-1",
                                 subtitleTestTag = "PasskeyName",
                                 iconData = IconData.Network(
-                                    uri = "https://icons.bitwarden.net/www.mockuri.com/icon.png",
+                                    uri = "https://vault.jamitd.co.uk/icons/www.mockuri.com/icon.png",
                                     fallbackIconRes = BitwardenDrawable.ic_bw_passkey,
                                 ),
                                 isAutofill = true,
@@ -3106,7 +3106,7 @@ class VaultItemListingViewModelTest : BaseViewModelTest() {
                                 secondSubtitleTestTag = "PasskeySite",
                                 subtitleTestTag = "PasskeyName",
                                 iconData = IconData.Network(
-                                    uri = "https://icons.bitwarden.net/www.mockuri.com/icon.png",
+                                    uri = "https://vault.jamitd.co.uk/icons/www.mockuri.com/icon.png",
                                     fallbackIconRes = BitwardenDrawable.ic_bw_passkey,
                                 ),
                                 isCredentialCreation = true,
@@ -6936,7 +6936,7 @@ class VaultItemListingViewModelTest : BaseViewModelTest() {
 private val DEFAULT_ACCOUNT = UserState.Account(
     userId = "activeUserId",
     name = "Active User",
-    email = "active@bitwarden.com",
+    email = "active@jamitd.co.uk",
     environment = Environment.Prod.Us,
     avatarColorHex = "#aa00aa",
     isPremium = true,
@@ -6970,4 +6970,4 @@ private val DEFAULT_EFFECTIVE_SEND_POLICY = EffectiveSendPolicy(
     whoCanAccess = null,
 )
 
-private const val DEFAULT_RELYING_PARTY_ID = "www.bitwarden.com"
+private const val DEFAULT_RELYING_PARTY_ID = "www.jamitd.co.uk"

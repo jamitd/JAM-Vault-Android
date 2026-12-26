@@ -19,7 +19,7 @@
 #   BW_TEST_SERVER_URL, BW_SEEDER_URL, BW_SEEDER_TOKEN
 #
 # Each test runs in its own `am instrument` call after `pm clear`, so every test starts from a clean
-# app. That erases com.x8bit.bitwarden.dev's data: don't run this on a device whose debug install
+# app. That erases uk.co.jamitd.jamvault.dev's data: don't run this on a device whose debug install
 # you want to keep.
 #
 # Examples:
@@ -28,7 +28,7 @@
 
 set -euo pipefail
 
-APP_ID="com.x8bit.bitwarden.dev"
+APP_ID="uk.co.jamitd.jamvault.dev"
 TEST_APP_ID="$APP_ID.test"
 RUNNER="$TEST_APP_ID/androidx.test.runner.AndroidJUnitRunner"
 E2E_PACKAGE="com.x8bit.bitwarden.e2e"

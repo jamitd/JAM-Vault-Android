@@ -123,7 +123,7 @@ fun BitwardenEmptyContent(
     }
 }
 
-@Preview(showBackground = true, name = "Bitwarden empty content")
+@Preview(showBackground = true, name = "JAM Vault empty content")
 @Composable
 private fun BitwardenEmptyContent_preview() {
     BitwardenScaffold {

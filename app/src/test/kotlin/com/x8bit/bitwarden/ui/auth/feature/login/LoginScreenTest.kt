@@ -337,13 +337,13 @@ class LoginScreenTest : BitwardenComposeTest() {
     }
 }
 
-private const val EMAIL = "active@bitwarden.com"
+private const val EMAIL = "active@jamitd.co.uk"
 private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
     userId = "activeUserId",
     name = "Active User",
     email = EMAIL,
     avatarColorHex = "#aa00aa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = true,
     isLoggedIn = true,
     isVaultUnlocked = true,

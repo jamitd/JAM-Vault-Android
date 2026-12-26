@@ -110,7 +110,7 @@ class AutoFillScreenTest : BitwardenComposeTest() {
         mutableEventFlow.tryEmit(AutoFillEvent.NavigateToAutofillHelp)
         verify(exactly = 1) {
             intentManager.launchUri(
-                uri = "https://bitwarden.com/help/auto-fill-android-troubleshooting/".toUri(),
+                uri = "https://jamitd.co.uk/help/auto-fill-android-troubleshooting/".toUri(),
             )
         }
     }
@@ -648,7 +648,7 @@ class AutoFillScreenTest : BitwardenComposeTest() {
             .assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                text = "Bitwarden can suggest your passwords and other credentials when you " +
+                text = "JAM Vault can suggest your passwords and other credentials when you " +
                     "sign in to apps and websites.",
             )
             .performScrollTo()
@@ -719,7 +719,7 @@ class AutoFillScreenTest : BitwardenComposeTest() {
             .assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                text = "Chrome needs one more setting before Bitwarden can fill your passwords.",
+                text = "Chrome needs one more setting before JAM Vault can fill your passwords.",
             )
             .performScrollTo()
             .assertIsDisplayed()
@@ -991,7 +991,7 @@ class AutoFillScreenTest : BitwardenComposeTest() {
     fun `on NavigateToLearnMore should call launchUri`() {
         mutableEventFlow.tryEmit(AutoFillEvent.NavigateToLearnMore)
         verify(exactly = 1) {
-            intentManager.launchUri("https://bitwarden.com/help/uri-match-detection/".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/help/uri-match-detection/".toUri())
         }
     }
 
@@ -1037,7 +1037,7 @@ class AutoFillScreenTest : BitwardenComposeTest() {
     fun `on NavigateToFillAssistHelp should call launchUri`() {
         mutableEventFlow.tryEmit(AutoFillEvent.NavigateToFillAssistHelp)
         verify(exactly = 1) {
-            intentManager.launchUri("https://bitwarden.com/help/fill-assist/".toUri())
+            intentManager.launchUri("https://jamitd.co.uk/help/fill-assist/".toUri())
         }
     }
 }

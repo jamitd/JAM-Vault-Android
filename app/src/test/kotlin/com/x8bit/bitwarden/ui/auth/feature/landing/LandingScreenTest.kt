@@ -299,11 +299,11 @@ class LandingScreenTest : BitwardenComposeTest() {
             .onNodeWithText("Email address")
             .assertTextEquals("Email address", "")
 
-        mutableStateFlow.update { it.copy(emailInput = "test@bitwarden.com") }
+        mutableStateFlow.update { it.copy(emailInput = "test@jamitd.co.uk") }
 
         composeTestRule
             .onNodeWithText("Email address")
-            .assertTextEquals("Email address", "test@bitwarden.com")
+            .assertTextEquals("Email address", "test@jamitd.co.uk")
     }
 
     @Test
@@ -371,8 +371,6 @@ class LandingScreenTest : BitwardenComposeTest() {
 
     @Test
     fun `selecting environment should send EnvironmentOptionSelect action`() {
-        val selectedEnvironment = Environment.Prod.Eu
-
         // Clicking to open dialog
         composeTestRule
             .onNodeWithText(Environment.Prod.Us.label)
@@ -380,12 +378,14 @@ class LandingScreenTest : BitwardenComposeTest() {
 
         // Clicking item on dialog
         composeTestRule
-            .onNodeWithText(selectedEnvironment.label)
+            .onNodeWithText("Self-hosted")
             .assert(hasAnyAncestor(isDialog()))
             .performClick()
 
         verify {
-            viewModel.trySendAction(LandingAction.EnvironmentTypeSelect(selectedEnvironment.type))
+            viewModel.trySendAction(
+                LandingAction.EnvironmentTypeSelect(Environment.Type.SELF_HOSTED),
+            )
         }
 
         // Make sure dialog is hidden:
@@ -517,9 +517,9 @@ class LandingScreenTest : BitwardenComposeTest() {
 private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
     userId = "activeUserId",
     name = "Active User",
-    email = "active@bitwarden.com",
+    email = "active@jamitd.co.uk",
     avatarColorHex = "#aa00aa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = true,
     isLoggedIn = true,
     isVaultUnlocked = true,

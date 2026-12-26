@@ -1806,9 +1806,9 @@ private val MOCK_USER_DECRYPTION_OPTIONS: UserDecryptionOptionsJson = UserDecryp
 
 private val MOCK_PROFILE = AccountJson.Profile(
     userId = USER_ID,
-    email = "test@bitwarden.com",
+    email = "test@jamitd.co.uk",
     isEmailVerified = true,
-    name = "Bitwarden Tester",
+    name = "JAM Vault Tester",
     hasPremiumPersonally = false,
     hasPremiumFromOrganization = null,
     stamp = null,

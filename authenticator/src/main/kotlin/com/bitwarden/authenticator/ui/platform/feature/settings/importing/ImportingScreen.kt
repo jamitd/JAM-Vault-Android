@@ -81,7 +81,7 @@ fun ImportingScreen(
                 message = dialog.message.invoke(),
                 confirmButtonText = stringResource(id = BitwardenString.get_help),
                 onConfirmClick = {
-                    intentManager.launchUri("https://bitwarden.com/help".toUri())
+                    intentManager.launchUri("https://jamitd.co.uk/help".toUri())
                 },
                 dismissButtonText = stringResource(id = BitwardenString.cancel),
                 onDismissClick = {

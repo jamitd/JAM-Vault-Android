@@ -115,12 +115,12 @@ fun ItemListingScreen(
 
             ItemListingEvent.NavigateToBitwardenListing -> {
                 intentManager.launchUri(
-                    "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden".toUri(),
+                    "https://play.google.com/store/apps/details?id=uk.co.jamitd.jamvault".toUri(),
                 )
             }
 
             ItemListingEvent.NavigateToSyncInformation -> {
-                intentManager.launchUri("https://bitwarden.com/help/totp-sync".toUri())
+                intentManager.launchUri("https://jamitd.co.uk/help/totp-sync".toUri())
             }
 
             ItemListingEvent.NavigateToBitwardenSettings -> {

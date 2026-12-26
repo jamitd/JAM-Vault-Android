@@ -371,7 +371,7 @@ class StartRegistrationViewModelTest : BaseViewModelTest() {
                             title = BitwardenString.account_creation_restricted.asText(),
                             message = BitwardenString
                                 .only_allows_invited_users_to_create_accounts
-                                .asText("https://bitwarden.com"),
+                                .asText("https://jamitd.co.uk"),
                         ),
                     ),
                     awaitItem(),
@@ -434,10 +434,10 @@ private fun createServerConfig(
         server = null,
         environment = ConfigResponseJson.EnvironmentJson(
             cloudRegion = "US",
-            vaultUrl = "https://bitwarden.com",
-            apiUrl = "https://api.bitwarden.com",
-            identityUrl = "https://identity.bitwarden.com",
-            notificationsUrl = "https://notifications.bitwarden.com",
+            vaultUrl = "https://jamitd.co.uk",
+            apiUrl = "https://vault.jamitd.co.uk/api",
+            identityUrl = "https://vault.jamitd.co.uk/identity",
+            notificationsUrl = "https://vault.jamitd.co.uk/notifications",
             ssoUrl = null,
             fillAssistRulesUrl = null,
         ),

@@ -20,7 +20,7 @@ configure<ApplicationExtension> {
     }
 
     defaultConfig {
-        applicationId = "com.bitwarden.testharness"
+        applicationId = "uk.co.jamitd.jamvault.testharness"
         // API 29 - CredentialManager with Play Services support
         minSdk {
             version = release(libs.versions.minSdk.get().toInt())

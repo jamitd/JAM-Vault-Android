@@ -233,8 +233,8 @@ private fun TrustedDeviceScaffold_preview() {
             state = TrustedDeviceState(
                 dialogState = null,
                 isRemembered = false,
-                emailAddress = "email@bitwarden.com",
-                environmentLabel = "vault.bitwarden.pw",
+                emailAddress = "email@jamitd.co.uk",
+                environmentLabel = "vault.jamitd.co.uk",
                 showContinueButton = false,
                 showOtherDeviceButton = true,
                 showRequestAdminButton = true,

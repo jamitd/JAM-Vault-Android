@@ -116,13 +116,13 @@ class OrganizationManagerTests {
 }
 
 private const val USER_ID_1 = "2a135b23-e1fb-42c9-bec3-573857bc8181"
-private const val EMAIL = "test@bitwarden.com"
+private const val EMAIL = "test@jamitd.co.uk"
 
 private val PROFILE_1 = AccountJson.Profile(
     userId = USER_ID_1,
     email = EMAIL,
     isEmailVerified = true,
-    name = "Bitwarden Tester",
+    name = "JAM Vault Tester",
     hasPremiumPersonally = false,
     hasPremiumFromOrganization = null,
     stamp = null,

@@ -198,32 +198,32 @@ jobs:
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'aab') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.aab
-          path: app/build/outputs/bundle/standardRelease/com.x8bit.bitwarden.aab
+          name: uk.co.jamitd.jamvault.aab
+          path: app/build/outputs/bundle/standardRelease/uk.co.jamitd.jamvault.aab
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - beta.aab
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'aab') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.beta.aab
-          path: app/build/outputs/bundle/standardBeta/com.x8bit.bitwarden.beta.aab
+          name: uk.co.jamitd.jamvault.beta.aab
+          path: app/build/outputs/bundle/standardBeta/uk.co.jamitd.jamvault.beta.aab
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - prod.apk
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'apk') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.apk
-          path: app/build/outputs/apk/standard/release/com.x8bit.bitwarden.apk
+          name: uk.co.jamitd.jamvault.apk
+          path: app/build/outputs/apk/standard/release/uk.co.jamitd.jamvault.apk
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - beta.apk
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'apk') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.beta.apk
-          path: app/build/outputs/apk/standard/beta/com.x8bit.bitwarden.beta.apk
+          name: uk.co.jamitd.jamvault.beta.apk
+          path: app/build/outputs/apk/standard/beta/uk.co.jamitd.jamvault.beta.apk
           if-no-files-found: error
 
       # When building variants other than 'prod'
@@ -231,78 +231,78 @@ jobs:
         if: ${{ (matrix.variant != 'prod') && (matrix.artifact == 'apk') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.${{ matrix.variant }}.apk
-          path: app/build/outputs/apk/standard/debug/com.x8bit.bitwarden.dev.apk
+          name: uk.co.jamitd.jamvault.${{ matrix.variant }}.apk
+          path: app/build/outputs/apk/standard/debug/uk.co.jamitd.jamvault.dev.apk
           if-no-files-found: error
 
       - name: Create checksum for release .apk artifact
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'apk') }}
         run: |
-          sha256sum "app/build/outputs/apk/standard/release/com.x8bit.bitwarden.apk" \
-            > ./com.x8bit.bitwarden.apk-sha256.txt
+          sha256sum "app/build/outputs/apk/standard/release/uk.co.jamitd.jamvault.apk" \
+            > ./uk.co.jamitd.jamvault.apk-sha256.txt
 
       - name: Create checksum for beta .apk artifact
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'apk') }}
         run: |
-          sha256sum "app/build/outputs/apk/standard/beta/com.x8bit.bitwarden.beta.apk" \
-            > ./com.x8bit.bitwarden.beta.apk-sha256.txt
+          sha256sum "app/build/outputs/apk/standard/beta/uk.co.jamitd.jamvault.beta.apk" \
+            > ./uk.co.jamitd.jamvault.beta.apk-sha256.txt
 
       - name: Create checksum for release .aab artifact
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'aab') }}
         run: |
-          sha256sum "app/build/outputs/bundle/standardRelease/com.x8bit.bitwarden.aab" \
-            > ./com.x8bit.bitwarden.aab-sha256.txt
+          sha256sum "app/build/outputs/bundle/standardRelease/uk.co.jamitd.jamvault.aab" \
+            > ./uk.co.jamitd.jamvault.aab-sha256.txt
 
       - name: Create checksum for beta .aab artifact
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'aab') }}
         run: |
-          sha256sum "app/build/outputs/bundle/standardBeta/com.x8bit.bitwarden.beta.aab" \
-            > ./com.x8bit.bitwarden.beta.aab-sha256.txt
+          sha256sum "app/build/outputs/bundle/standardBeta/uk.co.jamitd.jamvault.beta.aab" \
+            > ./uk.co.jamitd.jamvault.beta.aab-sha256.txt
 
       - name: Create checksum for Debug .apk artifact
         if: ${{ (matrix.variant != 'prod') && (matrix.artifact == 'apk') }}
         run: |
-          sha256sum "app/build/outputs/apk/standard/debug/com.x8bit.bitwarden.dev.apk" \
-           > ./com.x8bit.bitwarden.${{ matrix.variant }}.apk-sha256.txt
+          sha256sum "app/build/outputs/apk/standard/debug/uk.co.jamitd.jamvault.dev.apk" \
+           > ./uk.co.jamitd.jamvault.${{ matrix.variant }}.apk-sha256.txt
 
       - name: Upload to GitHub Artifacts - prod.apk-sha256.txt
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'apk') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.apk-sha256.txt
-          path: ./com.x8bit.bitwarden.apk-sha256.txt
+          name: uk.co.jamitd.jamvault.apk-sha256.txt
+          path: ./uk.co.jamitd.jamvault.apk-sha256.txt
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - beta.apk-sha256.txt
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'apk') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.beta.apk-sha256.txt
-          path: ./com.x8bit.bitwarden.beta.apk-sha256.txt
+          name: uk.co.jamitd.jamvault.beta.apk-sha256.txt
+          path: ./uk.co.jamitd.jamvault.beta.apk-sha256.txt
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - prod.aab-sha256.txt
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'aab') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.aab-sha256.txt
-          path: ./com.x8bit.bitwarden.aab-sha256.txt
+          name: uk.co.jamitd.jamvault.aab-sha256.txt
+          path: ./uk.co.jamitd.jamvault.aab-sha256.txt
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - beta.aab-sha256.txt
         if: ${{ (matrix.variant == 'prod') && (matrix.artifact == 'aab') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.beta.aab-sha256.txt
-          path: ./com.x8bit.bitwarden.beta.aab-sha256.txt
+          name: uk.co.jamitd.jamvault.beta.aab-sha256.txt
+          path: ./uk.co.jamitd.jamvault.beta.aab-sha256.txt
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - debug.apk-sha256.txt
         if: ${{ (matrix.variant != 'prod') && (matrix.artifact == 'apk') }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.${{ matrix.variant }}.apk-sha256.txt
-          path: ./com.x8bit.bitwarden.${{ matrix.variant }}.apk-sha256.txt
+          name: uk.co.jamitd.jamvault.${{ matrix.variant }}.apk-sha256.txt
+          path: ./uk.co.jamitd.jamvault.${{ matrix.variant }}.apk-sha256.txt
           if-no-files-found: error
 
       - name: Install Firebase app distribution plugin
@@ -351,7 +351,7 @@ jobs:
           VERSION_NAME: ${{ needs.version.outputs.version_name }}
         run: |
           bundle exec fastlane promoteToProduction \
-          packageName:"com.x8bit.bitwarden" \
+          packageName:"uk.co.jamitd.jamvault" \
           serviceCredentialsFile:"$PLAY_STORE_CREDS_FILE" \
           track:"internal" \
           trackPromoteTo:"Source Fastlane" \
@@ -454,39 +454,39 @@ jobs:
       - name: Upload to GitHub Artifacts - fdroid.apk
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden-fdroid.apk
-          path: app/build/outputs/apk/fdroid/release/com.x8bit.bitwarden-fdroid.apk
+          name: uk.co.jamitd.jamvault-fdroid.apk
+          path: app/build/outputs/apk/fdroid/release/uk.co.jamitd.jamvault-fdroid.apk
           if-no-files-found: error
 
       - name: Create checksum for F-Droid artifact
         run: |
-          sha256sum "app/build/outputs/apk/fdroid/release/com.x8bit.bitwarden-fdroid.apk" \
-          > ./com.x8bit.bitwarden-fdroid.apk-sha256.txt
+          sha256sum "app/build/outputs/apk/fdroid/release/uk.co.jamitd.jamvault-fdroid.apk" \
+          > ./uk.co.jamitd.jamvault-fdroid.apk-sha256.txt
 
       - name: Upload to GitHub Artifacts - fdroid.apk-sha256.txt
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden-fdroid.apk-sha256.txt
-          path: ./com.x8bit.bitwarden-fdroid.apk-sha256.txt
+          name: uk.co.jamitd.jamvault-fdroid.apk-sha256.txt
+          path: ./uk.co.jamitd.jamvault-fdroid.apk-sha256.txt
           if-no-files-found: error
 
       - name: Upload to GitHub Artifacts - beta.fdroid.apk
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.beta-fdroid.apk
-          path: app/build/outputs/apk/fdroid/beta/com.x8bit.bitwarden.beta-fdroid.apk
+          name: uk.co.jamitd.jamvault.beta-fdroid.apk
+          path: app/build/outputs/apk/fdroid/beta/uk.co.jamitd.jamvault.beta-fdroid.apk
           if-no-files-found: error
 
       - name: Create checksum for F-Droid Beta artifact
         run: |
-          sha256sum "app/build/outputs/apk/fdroid/beta/com.x8bit.bitwarden.beta-fdroid.apk" \
-          > ./com.x8bit.bitwarden.beta-fdroid.apk-sha256.txt
+          sha256sum "app/build/outputs/apk/fdroid/beta/uk.co.jamitd.jamvault.beta-fdroid.apk" \
+          > ./uk.co.jamitd.jamvault.beta-fdroid.apk-sha256.txt
 
       - name: Upload to GitHub Artifacts - beta.fdroid.apk-sha256.txt
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: com.x8bit.bitwarden.beta-fdroid.apk-sha256.txt
-          path: ./com.x8bit.bitwarden.beta-fdroid.apk-sha256.txt
+          name: uk.co.jamitd.jamvault.beta-fdroid.apk-sha256.txt
+          path: ./uk.co.jamitd.jamvault.beta-fdroid.apk-sha256.txt
           if-no-files-found: error
 
       - name: Install Firebase app distribution plugin

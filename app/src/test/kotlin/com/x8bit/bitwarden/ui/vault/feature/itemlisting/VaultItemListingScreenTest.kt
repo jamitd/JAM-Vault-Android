@@ -2516,7 +2516,7 @@ class VaultItemListingScreenTest : BitwardenComposeTest() {
     fun `cipher decryption error dialog should be shown or hidden according to the state`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
         composeTestRule.assertNoDialogExists()
         composeTestRule
             .onNodeWithText(errorTitle)
@@ -2550,7 +2550,7 @@ class VaultItemListingScreenTest : BitwardenComposeTest() {
     fun `share and copy button click on the CipherDecryptionError screen should send ShareCipherDecryptionErrorClick`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
         val shareAndCopyText = "Copy error report"
         mutableStateFlow.update {
             it.copy(
@@ -2578,7 +2578,7 @@ class VaultItemListingScreenTest : BitwardenComposeTest() {
     fun `close button click on the CipherDecryptionError screen should send DialogDismiss`() {
         val errorTitle = "Decryption error"
         val errorMessage =
-            "Bitwarden could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
+            "JAM Vault could not decrypt this vault item. Copy and share this error report with customer success to avoid additional data loss."
         val closeText = "Close"
         mutableStateFlow.update {
             it.copy(
@@ -2674,9 +2674,9 @@ class VaultItemListingScreenTest : BitwardenComposeTest() {
 private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
     userId = "activeUserId",
     name = "Active User",
-    email = "active@bitwarden.com",
+    email = "active@jamitd.co.uk",
     avatarColorHex = "#aa00aa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = true,
     isLoggedIn = true,
     isVaultUnlocked = true,
@@ -2685,9 +2685,9 @@ private val ACTIVE_ACCOUNT_SUMMARY = AccountSummary(
 private val LOCKED_ACCOUNT_SUMMARY = AccountSummary(
     userId = "lockedUserId",
     name = "Locked User",
-    email = "locked@bitwarden.com",
+    email = "locked@jamitd.co.uk",
     avatarColorHex = "#00aaaa",
-    environmentLabel = "bitwarden.com",
+    environmentLabel = "jamitd.co.uk",
     isActive = false,
     isLoggedIn = true,
     isVaultUnlocked = false,

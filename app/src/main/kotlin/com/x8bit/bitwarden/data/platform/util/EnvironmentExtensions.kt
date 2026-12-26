@@ -23,9 +23,9 @@ private fun Environment.authTabData(
     kind: String,
 ): AuthTabData = when (this) {
     is Environment.Prod.Us -> {
-        AuthTabData.HttpsScheme(
-            host = "bitwarden.com",
-            path = "$kind-callback",
+        // JAM Vault runs on one self-hosted style server, so callbacks use the app's own scheme.
+        AuthTabData.CustomScheme(
+            callbackUrl = "jamvault://$kind-callback",
         )
     }
 
@@ -51,17 +51,24 @@ private fun Environment.authTabData(
             )
         } else {
             AuthTabData.CustomScheme(
-                callbackUrl = "bitwarden://$kind-callback",
+                callbackUrl = "jamvault://$kind-callback",
             )
         }
     }
 }
 
 /**
- * Returns the scheme used for app-links within the app.
+ * Returns the deeplink scheme name sent to the server.
+ *
+ * The server only recognizes "bitwarden" and "https". It answers "bitwarden" by redirecting to the
+ * app's own `jamvault://` scheme, so this value must stay as it is.
  */
 val Environment.appLinksScheme: String
     get() = when (this) {
-        is Environment.Prod -> "https"
+        is Environment.Prod.Us -> "bitwarden"
+        is Environment.Prod.Eu,
+        is Environment.Prod.FedRamp,
+            -> "https"
+
         is Environment.SelfHosted -> if (this.isInternal) "https" else "bitwarden"
     }

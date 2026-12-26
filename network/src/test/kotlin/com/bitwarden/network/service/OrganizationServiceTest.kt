@@ -97,7 +97,7 @@ class OrganizationServiceTest : BaseServiceTest() {
                     .setBody(ORGANIZATION_VERIFIED_DOMAIN_SSO_DETAILS_JSON),
             )
             val result =
-                organizationService.getVerifiedOrganizationDomainSsoDetails("example@bitwarden.com")
+                organizationService.getVerifiedOrganizationDomainSsoDetails("example@jamitd.co.uk")
             assertEquals(ORGANIZATION_VERIFIED_DOMAIN_SSO_DETAILS_RESPONSE.asSuccess(), result)
         }
 
@@ -107,7 +107,7 @@ class OrganizationServiceTest : BaseServiceTest() {
         runTest {
             server.enqueue(MockResponse().setResponseCode(400))
             val result =
-                organizationService.getVerifiedOrganizationDomainSsoDetails("example@bitwarden.com")
+                organizationService.getVerifiedOrganizationDomainSsoDetails("example@jamitd.co.uk")
             assertTrue(result.isFailure)
         }
 
@@ -157,8 +157,8 @@ private const val ORGANIZATION_VERIFIED_DOMAIN_SSO_DETAILS_JSON = """
   "data": [
     {
       "organizationIdentifier": "Test Identifier",
-      "organizationName": "Bitwarden",
-      "domainName": "bitwarden.com"
+      "organizationName": "JAM Vault",
+      "domainName": "jamitd.co.uk"
     }
   ]
 }
@@ -169,8 +169,8 @@ private val ORGANIZATION_VERIFIED_DOMAIN_SSO_DETAILS_RESPONSE =
         verifiedOrganizationDomainSsoDetails = listOf(
             VerifiedOrganizationDomainSsoDetailsResponse.VerifiedOrganizationDomainSsoDetail(
                 organizationIdentifier = "Test Identifier",
-                organizationName = "Bitwarden",
-                domainName = "bitwarden.com",
+                organizationName = "JAM Vault",
+                domainName = "jamitd.co.uk",
             ),
         ),
     )

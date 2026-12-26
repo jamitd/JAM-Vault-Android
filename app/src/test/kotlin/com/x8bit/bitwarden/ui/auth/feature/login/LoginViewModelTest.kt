@@ -323,7 +323,7 @@ class LoginViewModelTest : BaseViewModelTest() {
             fakeEnvironmentRepository.environment = Environment.SelfHosted(
                 environmentUrlData = EnvironmentUrlDataJson(
                     base = "",
-                    webVault = "vault.bitwarden.com",
+                    webVault = "vault.jamitd.co.uk",
                 ),
             )
             val viewModel = createViewModel()
@@ -346,7 +346,7 @@ class LoginViewModelTest : BaseViewModelTest() {
                         dialogState = LoginState.DialogState.Error(
                             title = BitwardenString.an_error_has_occurred.asText(),
                             message = BitwardenString.this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden
-                                .asText("vault.bitwarden.com"),
+                                .asText("vault.jamitd.co.uk"),
                         ),
                     ),
                     awaitItem(),
@@ -369,7 +369,7 @@ class LoginViewModelTest : BaseViewModelTest() {
             } returns LoginResult.EncryptionKeyMigrationRequired
             fakeEnvironmentRepository.environment = Environment.SelfHosted(
                 environmentUrlData = EnvironmentUrlDataJson(
-                    base = "base.bitwarden.com",
+                    base = "base.jamitd.co.uk",
                     webVault = "",
                 ),
             )
@@ -391,7 +391,7 @@ class LoginViewModelTest : BaseViewModelTest() {
                         dialogState = LoginState.DialogState.Error(
                             title = BitwardenString.an_error_has_occurred.asText(),
                             message = BitwardenString.this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden
-                                .asText("base.bitwarden.com"),
+                                .asText("base.jamitd.co.uk"),
                         ),
                     ),
                     awaitItem(),
@@ -436,7 +436,7 @@ class LoginViewModelTest : BaseViewModelTest() {
                         dialogState = LoginState.DialogState.Error(
                             title = BitwardenString.an_error_has_occurred.asText(),
                             message = BitwardenString.this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden
-                                .asText("vault.bitwarden.com"),
+                                .asText("vault.jamitd.co.uk"),
                         ),
                     ),
                     awaitItem(),

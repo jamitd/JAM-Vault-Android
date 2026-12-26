@@ -46,7 +46,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     private val authRepository: AuthRepository = mockk {
         every { ssoCallbackResultFlow } returns mutableSsoCallbackResultFlow
         every { rememberedOrgIdentifier } returns null
-        every { rememberedOrgIdentifier = "Bitwarden" } just runs
+        every { rememberedOrgIdentifier = "JAM Vault" } just runs
         coEvery {
             getVerifiedOrganizationDomainSsoDetails(any())
         } returns VerifiedOrganizationDomainSsoDetailsResult.Success(emptyList())
@@ -147,7 +147,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Test
     fun `LogInClick with valid organization and successful prevalidation should show a loading dialog, hide a loading dialog, and then emit NavigateToSsoLogin`() =
         runTest {
-            val organizationId = "Bitwarden"
+            val organizationId = "JAM Vault"
             val state = DEFAULT_STATE.copy(orgIdentifierInput = organizationId)
 
             every {
@@ -184,9 +184,8 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                 assertEquals(
                     EnterpriseSignOnEvent.NavigateToSsoLogin(
                         uri = ssoUri,
-                        authTabData = AuthTabData.HttpsScheme(
-                            host = "bitwarden.com",
-                            path = "sso-callback",
+                        authTabData = AuthTabData.CustomScheme(
+                            callbackUrl = "jamvault://sso-callback",
                         ),
                     ),
                     eventFlow.awaitItem(),
@@ -329,7 +328,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Test
     fun `ssoCallbackResultFlow Success with same state with login Error should show loading dialog then show an error when server is an official Bitwarden server`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             val error = Throwable("Fail!")
             coEvery {
                 authRepository.login(any(), any(), any(), any(), any())
@@ -387,7 +386,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "https://bitwarden.com/sso-callback",
+                    ssoRedirectUri = "jamvault://sso-callback",
                     organizationIdentifier = orgIdentifier,
                 )
             }
@@ -397,7 +396,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Suppress("MaxLineLength")
     fun `ssoCallbackResultFlow Success with same state with login NewDeviceVerification with message should update dialogState`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             coEvery {
                 authRepository.login(any(), any(), any(), any(), any())
             } returns LoginResult.NewDeviceVerification(errorMessage = "new device verification required")
@@ -453,7 +452,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "https://bitwarden.com/sso-callback",
+                    ssoRedirectUri = "jamvault://sso-callback",
                     organizationIdentifier = orgIdentifier,
                 )
             }
@@ -463,7 +462,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Suppress("MaxLineLength")
     fun `ssoCallbackResultFlow Success with same state with login EncryptionKeyMigrationRequired should update dialogState with web vault url`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             coEvery {
                 authRepository.login(any(), any(), any(), any(), any())
             } returns LoginResult.EncryptionKeyMigrationRequired
@@ -471,12 +470,12 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
             environmentRepository.environment = Environment.SelfHosted(
                 environmentUrlData = EnvironmentUrlDataJson(
                     base = "",
-                    webVault = "vault.bitwarden.com",
+                    webVault = "vault.jamitd.co.uk",
                 ),
             )
 
             val viewModel = createViewModel(
-                ssoData = DEFAULT_SSO_DATA.copy(redirectUri = "bitwarden://sso-callback"),
+                ssoData = DEFAULT_SSO_DATA.copy(redirectUri = "jamvault://sso-callback"),
             )
             val ssoCallbackResult = SsoCallbackResult.Success(state = "abc", code = "lmn")
 
@@ -514,7 +513,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                         dialogState = EnterpriseSignOnState.DialogState.Error(
                             title = BitwardenString.an_error_has_occurred.asText(),
                             message = BitwardenString.this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden
-                                .asText("vault.bitwarden.com"),
+                                .asText("vault.jamitd.co.uk"),
                         ),
                         orgIdentifierInput = orgIdentifier,
                     ),
@@ -527,7 +526,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "bitwarden://sso-callback",
+                    ssoRedirectUri = "jamvault://sso-callback",
                     organizationIdentifier = orgIdentifier,
                 )
             }
@@ -537,20 +536,20 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Suppress("MaxLineLength")
     fun `ssoCallbackResultFlow Success with same state with login EncryptionKeyMigrationRequired should update dialogState with base url`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             coEvery {
                 authRepository.login(any(), any(), any(), any(), any())
             } returns LoginResult.EncryptionKeyMigrationRequired
 
             environmentRepository.environment = Environment.SelfHosted(
                 environmentUrlData = EnvironmentUrlDataJson(
-                    base = "base.bitwarden.com",
+                    base = "base.jamitd.co.uk",
                     webVault = "",
                 ),
             )
 
             val viewModel = createViewModel(
-                ssoData = DEFAULT_SSO_DATA.copy(redirectUri = "bitwarden://sso-callback"),
+                ssoData = DEFAULT_SSO_DATA.copy(redirectUri = "jamvault://sso-callback"),
             )
             val ssoCallbackResult = SsoCallbackResult.Success(state = "abc", code = "lmn")
 
@@ -588,7 +587,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                         dialogState = EnterpriseSignOnState.DialogState.Error(
                             title = BitwardenString.an_error_has_occurred.asText(),
                             message = BitwardenString.this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden
-                                .asText("base.bitwarden.com"),
+                                .asText("base.jamitd.co.uk"),
                         ),
                         orgIdentifierInput = orgIdentifier,
                     ),
@@ -601,7 +600,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "bitwarden://sso-callback",
+                    ssoRedirectUri = "jamvault://sso-callback",
                     organizationIdentifier = orgIdentifier,
                 )
             }
@@ -611,7 +610,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Suppress("MaxLineLength")
     fun `ssoCallbackResultFlow Success with same state with login EncryptionKeyMigrationRequired should update dialogState with default url`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             coEvery {
                 authRepository.login(any(), any(), any(), any(), any())
             } returns LoginResult.EncryptionKeyMigrationRequired
@@ -624,7 +623,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
             )
 
             val viewModel = createViewModel(
-                ssoData = DEFAULT_SSO_DATA.copy(redirectUri = "bitwarden://sso-callback"),
+                ssoData = DEFAULT_SSO_DATA.copy(redirectUri = "jamvault://sso-callback"),
             )
             val ssoCallbackResult = SsoCallbackResult.Success(state = "abc", code = "lmn")
 
@@ -662,7 +661,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                         dialogState = EnterpriseSignOnState.DialogState.Error(
                             title = BitwardenString.an_error_has_occurred.asText(),
                             message = BitwardenString.this_account_will_soon_be_deleted_log_in_at_x_to_continue_using_bitwarden
-                                .asText("vault.bitwarden.com"),
+                                .asText("vault.jamitd.co.uk"),
                         ),
                         orgIdentifierInput = orgIdentifier,
                     ),
@@ -675,7 +674,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "bitwarden://sso-callback",
+                    ssoRedirectUri = "jamvault://sso-callback",
                     organizationIdentifier = orgIdentifier,
                 )
             }
@@ -685,7 +684,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Test
     fun `ssoCallbackResultFlow Success with same state with login CertificateError should show loading dialog then show certificate error dialog`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             coEvery {
                 authRepository.login(any(), any(), any(), any(), any())
             } returns LoginResult.CertificateError
@@ -741,7 +740,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "https://bitwarden.com/sso-callback",
+                    ssoRedirectUri = "jamvault://sso-callback",
                     organizationIdentifier = orgIdentifier,
                 )
             }
@@ -757,9 +756,9 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
 
             every {
                 authRepository.rememberedOrgIdentifier
-            } returns "Bitwarden"
+            } returns "JAM Vault"
 
-            val initialState = DEFAULT_STATE.copy(orgIdentifierInput = "Bitwarden")
+            val initialState = DEFAULT_STATE.copy(orgIdentifierInput = "JAM Vault")
             val viewModel = createViewModel(
                 initialState = initialState,
                 ssoData = DEFAULT_SSO_DATA,
@@ -794,12 +793,12 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "https://bitwarden.com/sso-callback",
-                    organizationIdentifier = "Bitwarden",
+                    ssoRedirectUri = "jamvault://sso-callback",
+                    organizationIdentifier = "JAM Vault",
                 )
             }
             coVerify(exactly = 1) {
-                authRepository.rememberedOrgIdentifier = "Bitwarden"
+                authRepository.rememberedOrgIdentifier = "JAM Vault"
             }
         }
 
@@ -812,8 +811,8 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
             } returns LoginResult.TwoFactorRequired
             every {
                 authRepository.rememberedOrgIdentifier
-            } returns "Bitwarden"
-            val initialState = DEFAULT_STATE.copy(orgIdentifierInput = "Bitwarden")
+            } returns "JAM Vault"
+            val initialState = DEFAULT_STATE.copy(orgIdentifierInput = "JAM Vault")
             val viewModel = createViewModel(
                 initialState = initialState,
                 ssoData = DEFAULT_SSO_DATA,
@@ -840,7 +839,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                 )
 
                 assertEquals(
-                    EnterpriseSignOnEvent.NavigateToTwoFactorLogin("test@gmail.com", "Bitwarden"),
+                    EnterpriseSignOnEvent.NavigateToTwoFactorLogin("test@gmail.com", "JAM Vault"),
                     eventFlow.awaitItem(),
                 )
             }
@@ -850,8 +849,8 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "https://bitwarden.com/sso-callback",
-                    organizationIdentifier = "Bitwarden",
+                    ssoRedirectUri = "jamvault://sso-callback",
+                    organizationIdentifier = "JAM Vault",
                 )
             }
         }
@@ -859,10 +858,10 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Test
     fun `ssoCallbackResultFlow returns ConfirmKeyConnectorDomain should update dialogState`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             coEvery {
                 authRepository.login(any(), any(), any(), any(), any())
-            } returns LoginResult.ConfirmKeyConnectorDomain("bitwarden.com")
+            } returns LoginResult.ConfirmKeyConnectorDomain("jamitd.co.uk")
 
             val viewModel = createViewModel(
                 ssoData = DEFAULT_SSO_DATA,
@@ -901,7 +900,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                 assertEquals(
                     DEFAULT_STATE.copy(
                         dialogState = EnterpriseSignOnState.DialogState.KeyConnectorDomain(
-                            keyConnectorDomain = "bitwarden.com",
+                            keyConnectorDomain = "jamitd.co.uk",
                         ),
                         orgIdentifierInput = orgIdentifier,
                     ),
@@ -914,7 +913,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                     email = "test@gmail.com",
                     ssoCode = "lmn",
                     ssoCodeVerifier = "def",
-                    ssoRedirectUri = "https://bitwarden.com/sso-callback",
+                    ssoRedirectUri = "jamvault://sso-callback",
                     organizationIdentifier = orgIdentifier,
                 )
             }
@@ -930,11 +929,11 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
 
             coEvery {
                 authRepository.rememberedOrgIdentifier
-            } returns "Bitwarden"
+            } returns "JAM Vault"
 
             val viewModel = createViewModel(dismissInitialDialog = false)
             assertEquals(
-                DEFAULT_STATE.copy(orgIdentifierInput = "Bitwarden"),
+                DEFAULT_STATE.copy(orgIdentifierInput = "JAM Vault"),
                 viewModel.stateFlow.value,
             )
 
@@ -954,11 +953,11 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
 
             coEvery {
                 authRepository.rememberedOrgIdentifier
-            } returns "Bitwarden"
+            } returns "JAM Vault"
 
             val viewModel = createViewModel(dismissInitialDialog = false)
             assertEquals(
-                DEFAULT_STATE.copy(orgIdentifierInput = "Bitwarden"),
+                DEFAULT_STATE.copy(orgIdentifierInput = "JAM Vault"),
                 viewModel.stateFlow.value,
             )
 
@@ -989,7 +988,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
 
             coEvery {
                 authRepository.rememberedOrgIdentifier
-            } returns "Bitwarden"
+            } returns "JAM Vault"
 
             val viewModel = createViewModel(dismissInitialDialog = false)
             assertEquals(
@@ -1018,9 +1017,9 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
                 verifiedOrganizationDomainSsoDetails = listOf(
                     VerifiedOrganizationDomainSsoDetailsResponse
                         .VerifiedOrganizationDomainSsoDetail(
-                            organizationIdentifier = "Bitwarden with SSO",
-                            organizationName = "Bitwarden",
-                            domainName = "bitwarden.com",
+                            organizationIdentifier = "JAM Vault with SSO",
+                            organizationName = "JAM Vault",
+                            domainName = "jamitd.co.uk",
                         ),
                 ),
             )
@@ -1037,7 +1036,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
             val viewModel = createViewModel(dismissInitialDialog = false)
             assertEquals(
                 DEFAULT_STATE.copy(
-                    orgIdentifierInput = "Bitwarden with SSO",
+                    orgIdentifierInput = "JAM Vault with SSO",
                     dialogState = EnterpriseSignOnState.DialogState.Loading(
                         message = BitwardenString.logging_in.asText(),
                     ),
@@ -1057,9 +1056,9 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
             val orgDetails = VerifiedOrganizationDomainSsoDetailsResult.Success(
                 verifiedOrganizationDomainSsoDetails = listOf(
                     VerifiedOrganizationDomainSsoDetailsResponse.VerifiedOrganizationDomainSsoDetail(
-                        organizationIdentifier = "Bitwarden with SSO",
-                        organizationName = "Bitwarden",
-                        domainName = "bitwarden.com",
+                        organizationIdentifier = "JAM Vault with SSO",
+                        organizationName = "JAM Vault",
+                        domainName = "jamitd.co.uk",
                     ),
                 ),
             )
@@ -1076,7 +1075,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
             val viewModel = createViewModel(dismissInitialDialog = false)
             assertEquals(
                 DEFAULT_STATE.copy(
-                    orgIdentifierInput = "Bitwarden with SSO",
+                    orgIdentifierInput = "JAM Vault with SSO",
                     dialogState = EnterpriseSignOnState.DialogState.Loading(
                         message = BitwardenString.logging_in.asText(),
                     ),
@@ -1125,12 +1124,12 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
 
             coEvery {
                 authRepository.rememberedOrgIdentifier
-            } returns "Bitwarden"
+            } returns "JAM Vault"
 
             val viewModel = createViewModel(dismissInitialDialog = false)
             assertEquals(
                 DEFAULT_STATE.copy(
-                    orgIdentifierInput = "Bitwarden",
+                    orgIdentifierInput = "JAM Vault",
                     dialogState = null,
                 ),
                 viewModel.stateFlow.value,
@@ -1145,7 +1144,7 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
     @Test
     fun `ConfirmKeyConnectorDomainClick with login Success should show loading dialog and hide it`() =
         runTest {
-            val orgIdentifier = "Bitwarden"
+            val orgIdentifier = "JAM Vault"
             coEvery {
                 authRepository.continueKeyConnectorLogin(
                     orgIdentifier = orgIdentifier,
@@ -1212,14 +1211,14 @@ class EnterpriseSignOnViewModelTest : BaseViewModelTest() {
 
                 viewModel.trySendAction(
                     EnterpriseSignOnAction.Internal.OnLoginResult(
-                        LoginResult.ConfirmKeyConnectorDomain("bitwarden.com"),
+                        LoginResult.ConfirmKeyConnectorDomain("jamitd.co.uk"),
                     ),
                 )
 
                 assertEquals(
                     DEFAULT_STATE.copy(
                         dialogState = EnterpriseSignOnState.DialogState.KeyConnectorDomain(
-                            keyConnectorDomain = "bitwarden.com",
+                            keyConnectorDomain = "jamitd.co.uk",
                         ),
                     ),
                     awaitItem(),
@@ -1278,7 +1277,7 @@ private val DEFAULT_STATE = EnterpriseSignOnState(
     emailAddress = DEFAULT_EMAIL,
 )
 private val DEFAULT_SSO_DATA = SsoResponseData(
-    redirectUri = "https://bitwarden.com/sso-callback",
+    redirectUri = "jamvault://sso-callback",
     state = "abc",
     codeVerifier = "def",
 )

@@ -993,7 +993,7 @@ class PlanScreenTest : BitwardenComposeTest() {
             .assertExists()
         composeTestRule
             .onAllNodesWithText(
-                "Manage your subscription plan in the Bitwarden web app.",
+                "Manage your subscription plan in the JAM Vault web app.",
             )
             .filterToOne(hasAnyAncestor(isDialog()))
             .assertExists()
@@ -1324,7 +1324,7 @@ class PlanScreenTest : BitwardenComposeTest() {
 
     @Test
     fun `LaunchUri event should call intentManager launchUri`() {
-        val url = "https://vault.bitwarden.com/#/settings/subscription/premium"
+        val url = "https://vault.jamitd.co.uk/#/settings/subscription/premium"
         mutableEventFlow.tryEmit(PlanEvent.LaunchUri(url = url))
         verify { intentManager.launchUri(url.toUri()) }
     }

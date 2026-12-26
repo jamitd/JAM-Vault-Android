@@ -48,7 +48,7 @@ configure<ApplicationExtension> {
     }
 
     defaultConfig {
-        applicationId = "com.bitwarden.authenticator"
+        applicationId = "uk.co.jamitd.jamvault.authenticator"
         minSdk {
             version = release(libs.versions.minSdk.get().toInt())
         }
@@ -89,7 +89,7 @@ configure<ApplicationExtension> {
     buildTypes {
         debug {
             applicationIdSuffix = ".dev"
-            manifestPlaceholders["targetBitwardenAppId"] = "com.x8bit.bitwarden.dev"
+            manifestPlaceholders["targetBitwardenAppId"] = "uk.co.jamitd.jamvault.dev"
             @Suppress("MaxLineLength")
             buildConfigField(
                 type = "com.bitwarden.authenticatorbridge.manager.model.AuthenticatorBridgeConnectionType",
@@ -103,7 +103,7 @@ configure<ApplicationExtension> {
         }
 
         release {
-            manifestPlaceholders["targetBitwardenAppId"] = "com.x8bit.bitwarden"
+            manifestPlaceholders["targetBitwardenAppId"] = "uk.co.jamitd.jamvault"
             @Suppress("MaxLineLength")
             buildConfigField(
                 type = "com.bitwarden.authenticatorbridge.manager.model.AuthenticatorBridgeConnectionType",

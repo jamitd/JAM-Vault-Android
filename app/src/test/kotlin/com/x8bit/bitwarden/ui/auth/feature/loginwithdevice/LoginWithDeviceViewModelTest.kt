@@ -703,7 +703,7 @@ private val AUTH_REQUEST = AuthRequest(
     creationDate = Instant.parse("2024-09-13T00:00:00Z"),
     responseDate = null,
     requestApproved = true,
-    originUrl = "www.bitwarden.com",
+    originUrl = "www.jamitd.co.uk",
     fingerprint = FINGERPRINT,
 )
 

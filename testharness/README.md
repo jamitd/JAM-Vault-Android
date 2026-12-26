@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This standalone application serves as a test client for validating the Bitwarden Android credential provider implementation. It uses the Android CredentialManager APIs to request credential operations and verify that the `:app` module responds correctly as a credential provider.
+This standalone application serves as a test client for validating the JAM Vault Android credential provider implementation. It uses the Android CredentialManager APIs to request credential operations and verify that the `:app` module responds correctly as a credential provider.
 
 Future iterations will introduce validation for the Android Autofill Framework.
 
@@ -15,17 +15,17 @@ Future iterations will introduce validation for the Android Autofill Framework.
 ## Requirements
 
 - Android device or emulator running API 28+
-- Bitwarden app (`:app`) installed and configured as a credential provider
+- JAM Vault app (`:app`) installed and configured as a credential provider
 - Google Play Services (for API 28-33 compatibility)
 
 ## Usage
 
 ### Setup
 
-1. Build and install the main Bitwarden app (`:app`)
-2. Configure Bitwarden as a credential provider in system settings:
+1. Build and install the main JAM Vault app (`:app`)
+2. Configure JAM Vault as a credential provider in system settings:
    - Settings → Passwords & accounts → Credential Manager
-   - Enable Bitwarden as a provider
+   - Enable JAM Vault as a provider
 3. Build and install the test harness:
    ```bash
    ./gradlew :testharness:installDebug
@@ -41,8 +41,8 @@ Future iterations will introduce validation for the Android Autofill Framework.
    - **Passkey Create**: Username, Relying Party ID, Origin
    - **Passkey Get**: Relying Party ID, Origin
 4. Tap "Execute" button
-5. System credential picker should appear with Bitwarden as an option
-6. Select Bitwarden and follow the flow
+5. System credential picker should appear with JAM Vault as an option
+6. Select JAM Vault and follow the flow
 7. Result will be displayed in the app
 
 ## Known Limitations
@@ -52,7 +52,7 @@ Future iterations will introduce validation for the Android Autofill Framework.
 
 ## Architecture
 
-This module follows the same architectural patterns as the main Bitwarden app:
+This module follows the same architectural patterns as the main JAM Vault app:
 - **MVVM + UDF**: `BaseViewModel` with State/Action/Event pattern
 - **Hilt DI**: Dependency injection throughout
 - **Compose UI**: Modern declarative UI with Material 3
@@ -69,11 +69,11 @@ Run unit tests:
 
 Check Logcat for detailed error messages:
 ```bash
-adb logcat | grep -E "CredentialManager|Bitwarden|TestHarness"
+adb logcat | grep -E "CredentialManager|JAM Vault|TestHarness"
 ```
 
 ## References
 
 - [Android Credential Manager Documentation](https://developer.android.com/identity/credential-manager)
-- [Bitwarden Android Architecture](../docs/ARCHITECTURE.md)
+- [JAM Vault Android Architecture](../docs/ARCHITECTURE.md)
 - [Passkey Registration Research](../PASSKEY_REGISTRATION_RESEARCH_REPORT.md)

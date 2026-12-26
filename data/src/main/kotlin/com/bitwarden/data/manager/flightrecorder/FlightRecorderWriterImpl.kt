@@ -80,7 +80,7 @@ internal class FlightRecorderWriterImpl(
                 val ciInfo = buildInfoManager.ciBuildInfo?.takeIf { it.isNotBlank() }
                 val serverData = configDiskSource.serverConfig?.serverData
                 val serverInfo = StringBuilder()
-                    .append(serverData?.server?.name ?: "Bitwarden Cloud")
+                    .append(serverData?.server?.name ?: "JAM Vault Cloud")
                     .apply {
                         serverData?.version?.let { append(" $it") }
                         serverData?.environment?.cloudRegion?.let { append(" @ $it") }
@@ -91,7 +91,7 @@ internal class FlightRecorderWriterImpl(
                     .toFormattedPattern(pattern = LOG_TIME_PATTERN, clock = clock)
                 // Upon creating the new file, we pre-populate it with basic data
                 BufferedWriter(FileWriter(logFile, true)).use { bw ->
-                    bw.appendLine("Bitwarden Android - ${buildInfoManager.applicationName}")
+                    bw.appendLine("JAM Vault Android - ${buildInfoManager.applicationName}")
                     bw.appendLine("Log Start Time: $startTime")
                     bw.appendLine("Log Duration: ${data.durationMs.milliseconds}")
                     bw.appendLine("App Version: ${buildInfoManager.versionData}")

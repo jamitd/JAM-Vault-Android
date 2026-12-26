@@ -220,7 +220,7 @@ class AuthenticatorRepositoryTest {
                     userId = "1",
                     name = null,
                     email = "test@test.com",
-                    environmentLabel = "bitwarden.com",
+                    environmentLabel = "jamitd.co.uk",
                     cipherData = emptyList(),
                 ),
             )
@@ -241,7 +241,7 @@ class AuthenticatorRepositoryTest {
                     userId = "1",
                     name = null,
                     email = "test@test.com",
-                    environmentLabel = "bitwarden.com",
+                    environmentLabel = "jamitd.co.uk",
                     cipherData = emptyList(),
                 ),
             )

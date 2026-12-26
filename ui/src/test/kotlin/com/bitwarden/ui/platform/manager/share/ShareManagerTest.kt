@@ -183,7 +183,7 @@ class ShareManagerTest {
     }
 }
 
-private const val APP_ID: String = "com.x8bit.bitwarden"
+private const val APP_ID: String = "uk.co.jamitd.jamvault"
 private const val AUTHORITY: String = "$APP_ID.fileprovider"
 
 private fun createMockUri(url: String): Uri {

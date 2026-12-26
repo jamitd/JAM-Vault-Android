@@ -190,7 +190,7 @@ class ImportLoginsScreenTest : BitwardenComposeTest() {
     fun `OpenHelpLink event is used to open URI with intent manager`() {
         mutableImportLoginsEventFlow.tryEmit(ImportLoginsEvent.OpenHelpLink)
         verify {
-            intentManager.startCustomTabsActivity("https://bitwarden.com/help/import-data/".toUri())
+            intentManager.startCustomTabsActivity("https://jamitd.co.uk/help/import-data/".toUri())
         }
     }
 
@@ -489,5 +489,5 @@ private val DEFAULT_STATE = ImportLoginsState(
     dialogState = null,
     viewState = ImportLoginsState.ViewState.InitialContent,
     showBottomSheet = false,
-    currentWebVaultUrl = "vault.bitwarden.com",
+    currentWebVaultUrl = "vault.jamitd.co.uk",
 )

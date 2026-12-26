@@ -105,7 +105,7 @@ fun AccountSecurityScreen(
             AccountSecurityEvent.NavigateToDeleteAccount -> onNavigateToDeleteAccount()
 
             AccountSecurityEvent.NavigateToFingerprintPhrase -> {
-                intentManager.launchUri("http://bitwarden.com/help/fingerprint-phrase".toUri())
+                intentManager.launchUri("http://jamitd.co.uk/help/fingerprint-phrase".toUri())
             }
 
             AccountSecurityEvent.NavigateToPendingRequests -> onNavigateToPendingRequests()

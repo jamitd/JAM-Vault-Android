@@ -11,9 +11,9 @@ class EnvironmentExtensionsTest {
     @Test
     fun `duoAuthTabData should return the correct AuthTabData for all environments`() {
         assertEquals(
-            AuthTabData.HttpsScheme(
-                host = "bitwarden.com",
-                path = "duo-callback",
+            AuthTabData.CustomScheme(
+                callbackUrl = "jamvault://duo-callback",
+                callbackScheme = "jamvault",
             ),
             Environment.Prod.Us.duoAuthTabData,
         )
@@ -40,8 +40,8 @@ class EnvironmentExtensionsTest {
         )
         assertEquals(
             AuthTabData.CustomScheme(
-                callbackUrl = "bitwarden://duo-callback",
-                callbackScheme = "bitwarden",
+                callbackUrl = "jamvault://duo-callback",
+                callbackScheme = "jamvault",
             ),
             Environment.SelfHosted(DEFAULT_CUSTOM_ENVIRONMENT_URL_DATA).duoAuthTabData,
         )
@@ -50,9 +50,9 @@ class EnvironmentExtensionsTest {
     @Test
     fun `webAuthnAuthTabData should return the correct AuthTabData for all environments`() {
         assertEquals(
-            AuthTabData.HttpsScheme(
-                host = "bitwarden.com",
-                path = "webauthn-callback",
+            AuthTabData.CustomScheme(
+                callbackUrl = "jamvault://webauthn-callback",
+                callbackScheme = "jamvault",
             ),
             Environment.Prod.Us.webAuthnAuthTabData,
         )
@@ -79,8 +79,8 @@ class EnvironmentExtensionsTest {
         )
         assertEquals(
             AuthTabData.CustomScheme(
-                callbackUrl = "bitwarden://webauthn-callback",
-                callbackScheme = "bitwarden",
+                callbackUrl = "jamvault://webauthn-callback",
+                callbackScheme = "jamvault",
             ),
             Environment.SelfHosted(DEFAULT_CUSTOM_ENVIRONMENT_URL_DATA).webAuthnAuthTabData,
         )
@@ -89,9 +89,9 @@ class EnvironmentExtensionsTest {
     @Test
     fun `ssoAuthTabData should return the correct AuthTabData for all environments`() {
         assertEquals(
-            AuthTabData.HttpsScheme(
-                host = "bitwarden.com",
-                path = "sso-callback",
+            AuthTabData.CustomScheme(
+                callbackUrl = "jamvault://sso-callback",
+                callbackScheme = "jamvault",
             ),
             Environment.Prod.Us.ssoAuthTabData,
         )
@@ -118,8 +118,8 @@ class EnvironmentExtensionsTest {
         )
         assertEquals(
             AuthTabData.CustomScheme(
-                callbackUrl = "bitwarden://sso-callback",
-                callbackScheme = "bitwarden",
+                callbackUrl = "jamvault://sso-callback",
+                callbackScheme = "jamvault",
             ),
             Environment.SelfHosted(DEFAULT_CUSTOM_ENVIRONMENT_URL_DATA).ssoAuthTabData,
         )
@@ -127,7 +127,7 @@ class EnvironmentExtensionsTest {
 
     @Test
     fun `appLinksScheme should return the correct scheme for US environment`() {
-        val expectedScheme = "https"
+        val expectedScheme = "bitwarden"
 
         assertEquals(
             expectedScheme,

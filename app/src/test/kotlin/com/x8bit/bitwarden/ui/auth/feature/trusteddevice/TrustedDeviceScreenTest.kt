@@ -50,21 +50,21 @@ class TrustedDeviceScreenTest : BitwardenComposeTest() {
 
     @Test
     fun `on NavigateToApproveWithDevice event should invoke onNavigateToAdminApproval`() {
-        val email = "test@bitwarden.com"
+        val email = "test@jamitd.co.uk"
         mutableEventFlow.tryEmit(TrustedDeviceEvent.NavigateToApproveWithAdmin(email))
         assertEquals(onNavigateToAdminApprovalEmail, email)
     }
 
     @Test
     fun `on NavigateToApproveWithDevice event should invoke onNavigateToLoginWithOtherDevice`() {
-        val email = "test@bitwarden.com"
+        val email = "test@jamitd.co.uk"
         mutableEventFlow.tryEmit(TrustedDeviceEvent.NavigateToApproveWithDevice(email))
         assertEquals(onNavigateToLoginWithOtherDeviceEmail, email)
     }
 
     @Test
     fun `on NavigateToLockScreen event should invoke NavigateToLockScreen`() {
-        val email = "test@bitwarden.com"
+        val email = "test@jamitd.co.uk"
         mutableEventFlow.tryEmit(TrustedDeviceEvent.NavigateToLockScreen(email))
         assertEquals(onNavigateToLockEmail, email)
     }
@@ -224,7 +224,7 @@ class TrustedDeviceScreenTest : BitwardenComposeTest() {
             .onNodeWithText("Logging in as bitwarden@email.com on vault.test.pw")
             .assertDoesNotExist()
         composeTestRule
-            .onNodeWithText("Logging in as email@bitwarden.com on vault.bitwarden.pw")
+            .onNodeWithText("Logging in as email@jamitd.co.uk on vault.bitwarden.pw")
             .performScrollTo()
             .assertIsDisplayed()
 
@@ -236,7 +236,7 @@ class TrustedDeviceScreenTest : BitwardenComposeTest() {
         }
 
         composeTestRule
-            .onNodeWithText("Logging in as email@bitwarden.com on vault.bitwarden.pw")
+            .onNodeWithText("Logging in as email@jamitd.co.uk on vault.bitwarden.pw")
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText("Logging in as bitwarden@email.com on vault.test.pw")
@@ -285,7 +285,7 @@ class TrustedDeviceScreenTest : BitwardenComposeTest() {
 
 private val DEFAULT_STATE: TrustedDeviceState = TrustedDeviceState(
     dialogState = null,
-    emailAddress = "email@bitwarden.com",
+    emailAddress = "email@jamitd.co.uk",
     environmentLabel = "vault.bitwarden.pw",
     isRemembered = false,
     showContinueButton = true,
