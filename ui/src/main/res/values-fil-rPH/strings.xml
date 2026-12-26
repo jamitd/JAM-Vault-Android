@@ -1115,7 +1115,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Backup ng data</string>
     <string name="data_backup_message">Ang data ng JAM Vault Authenticator ay na-back up at maaaring ma-restore gamit ang iyong regular na naka-iskedyul na mga backup ng device.</string>
     <string name="import_2fas_password_protected_not_supported">Hindi sinusuportahan ang pag-import mula sa mga file na protektado ng password ng 2FAS. Subukan muli gamit ang isang na-export na file na hindi protektado ng password.</string>
-    <string name="import_bitwarden_unsupported_format">Hindi sinusuportahan ang pag-import ng mga CSV file ng JAM Vault. Subukan muli gamit ang isang na-export na JSON file.</string>
+    <string name="import_bitwarden_unsupported_format">Hindi sinusuportahan ang pag-import ng mga CSV file ng Bitwarden / JAM Vault. Subukan muli gamit ang isang na-export na JSON file.</string>
     <string name="download_bitwarden_card_title">I-download ang JAM Vault app</string>
     <string name="download_bitwarden_card_message">Itago ang lahat ng iyong mga login at i-sync ang mga verification code nang direkta sa Authenticator app.</string>
     <string name="download_now">I-download ngayon</string>

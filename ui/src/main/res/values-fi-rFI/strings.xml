@@ -1115,7 +1115,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">Datan varmuuskopio</string>
     <string name="data_backup_message">JAM Vault Authenticatorin data on varmuuskopioitu voidaan palauttaa laitteesi yleisten varmuuskopioiden kautta.</string>
     <string name="import_2fas_password_protected_not_supported">Tuonti 2FAS:n salasanasuojatuista tiedostoista ei ole tuettua. Yritä uudelleen tiedostolla, jota ei ole salasanasuojattu.</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV-tiedostojen tuontia ei tueta. Yritä uudelleen viedyllä JSON-tiedostolla.</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV-tiedostojen tuontia ei tueta. Yritä uudelleen viedyllä JSON-tiedostolla.</string>
     <string name="download_bitwarden_card_title">Lataa JAM Vault-sovellus</string>
     <string name="download_bitwarden_card_message">Varastoi kaikki kirjautumistietosi ja synkronoi vahvistuskoodit suoraan todentajasovelluksella.</string>
     <string name="download_now">Lataa nyt</string>

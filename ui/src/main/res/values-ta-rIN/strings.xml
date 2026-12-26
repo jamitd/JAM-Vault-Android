@@ -1115,7 +1115,7 @@ Do you want to switch to this account?</string>
     <string name="data_backup_title">தரவுக் காப்புப்பிரதி</string>
     <string name="data_backup_message">JAM Vault Authenticator தரவு காப்புப் பிரதி எடுக்கப்பட்டுள்ளது, மேலும் உங்கள் சாதனத்தின் வழக்கமான காப்புப் பிரதிகளுடன் மீட்டெடுக்கலாம்.</string>
     <string name="import_2fas_password_protected_not_supported">2FAS கடவுச்சொல் பாதுகாக்கப்பட்ட கோப்புகளிலிருந்து இறக்குமதி செய்வது ஆதரிக்கப்படவில்லை. கடவுச்சொல் பாதுகாக்கப்படாத ஏற்றுமதி செய்யப்பட்ட கோப்புடன் மீண்டும் முயற்சிக்கவும்.</string>
-    <string name="import_bitwarden_unsupported_format">JAM Vault CSV கோப்புகளை இறக்குமதி செய்வது ஆதரிக்கப்படவில்லை. ஏற்றுமதி செய்யப்பட்ட JSON கோப்புடன் மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="import_bitwarden_unsupported_format">Bitwarden / JAM Vault CSV கோப்புகளை இறக்குமதி செய்வது ஆதரிக்கப்படவில்லை. ஏற்றுமதி செய்யப்பட்ட JSON கோப்புடன் மீண்டும் முயற்சிக்கவும்.</string>
     <string name="download_bitwarden_card_title">JAM Vault செயலியைப் பதிவிறக்கவும்</string>
     <string name="download_bitwarden_card_message">உங்கள் உள்நுழைவுகள் அனைத்தையும் சேமித்து, சரிபார்ப்புக் குறியீடுகளை Authenticator செயலியுடன் நேரடியாக ஒத்திசைக்கவும்.</string>
     <string name="download_now">இப்போது பதிவிறக்கவும்</string>
