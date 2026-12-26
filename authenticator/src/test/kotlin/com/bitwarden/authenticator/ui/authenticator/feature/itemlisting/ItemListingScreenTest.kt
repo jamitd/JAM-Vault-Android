@@ -464,7 +464,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         mutableStateFlow.value = DEFAULT_STATE.copy(viewState = viewState)
 
         composeTestRule
-            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | BITWARDEN.COM (1)")
+            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | JAMITD.CO.UK (1)")
             .performClick()
 
         verify {
@@ -486,7 +486,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         mutableStateFlow.value = DEFAULT_STATE.copy(viewState = viewState)
 
         composeTestRule
-            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | BITWARDEN.COM (1)")
+            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | JAMITD.CO.UK (1)")
             .assertIsDisplayed()
 
         composeTestRule
@@ -502,7 +502,7 @@ class ItemListingScreenTest : AuthenticatorComposeTest() {
         )
 
         composeTestRule
-            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | BITWARDEN.COM (1)")
+            .onNodeWithTextAfterScroll(text = "TEST@TEST.COM | JAMITD.CO.UK (1)")
             .assertIsDisplayed()
 
         composeTestRule
