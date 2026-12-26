@@ -451,6 +451,10 @@ class SettingsViewModel @Inject constructor(
                 handlePrivacyPolicyClick()
             }
 
+            SettingsAction.AboutClick.LegalNoticesClick -> {
+                handleLegalNoticesClick()
+            }
+
             SettingsAction.AboutClick.VersionClick -> {
                 handleVersionClick()
             }
@@ -468,6 +472,10 @@ class SettingsViewModel @Inject constructor(
 
     private fun handlePrivacyPolicyClick() {
         sendEvent(SettingsEvent.NavigateToPrivacyPolicy)
+    }
+
+    private fun handleLegalNoticesClick() {
+        sendEvent(SettingsEvent.NavigateToLegalNotices)
     }
 
     private fun handleVersionClick() {
@@ -615,6 +623,11 @@ sealed class SettingsEvent {
      * Navigate to the privacy policy web page.
      */
     data object NavigateToPrivacyPolicy : SettingsEvent()
+
+    /**
+     * Navigate to the legal notices.
+     */
+    data object NavigateToLegalNotices : SettingsEvent()
 
     /**
      * Navigate to the sync learn more web page.
@@ -790,6 +803,11 @@ sealed class SettingsAction {
          * Indicates the user clicked privacy policy.
          */
         data object PrivacyPolicyClick : AboutClick()
+
+        /**
+         * Indicates the user clicked legal notices.
+         */
+        data object LegalNoticesClick : AboutClick()
 
         /**
          * Indicates the user clicked version.

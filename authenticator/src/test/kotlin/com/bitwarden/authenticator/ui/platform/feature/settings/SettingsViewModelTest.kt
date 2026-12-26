@@ -105,6 +105,15 @@ class SettingsViewModelTest : BaseViewModelTest() {
     }
 
     @Test
+    fun `LegalNoticesClick should emit NavigateToLegalNotices`() = runTest {
+        val viewModel = createViewModel()
+        viewModel.eventFlow.test {
+            viewModel.trySendAction(SettingsAction.AboutClick.LegalNoticesClick)
+            assertEquals(SettingsEvent.NavigateToLegalNotices, awaitItem())
+        }
+    }
+
+    @Test
     fun `when SnackbarRelay flow updates, snackbar is shown`() = runTest {
         val viewModel = createViewModel()
         val expectedSnackbarData = BitwardenSnackbarData(message = "test message".asText())

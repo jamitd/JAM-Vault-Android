@@ -20,6 +20,8 @@ import com.bitwarden.authenticator.ui.platform.feature.settings.export.exportDes
 import com.bitwarden.authenticator.ui.platform.feature.settings.export.navigateToExport
 import com.bitwarden.authenticator.ui.platform.feature.settings.importing.importingDestination
 import com.bitwarden.authenticator.ui.platform.feature.settings.importing.navigateToImporting
+import com.bitwarden.authenticator.ui.platform.feature.settings.legalnotices.legalNoticesDestination
+import com.bitwarden.authenticator.ui.platform.feature.settings.legalnotices.navigateToLegalNotices
 import com.bitwarden.authenticator.ui.platform.feature.settings.settingsDestination
 import com.bitwarden.authenticator.ui.platform.feature.tutorial.navigateToSettingsTutorial
 import com.bitwarden.ui.platform.navigation.NavigationController
@@ -103,7 +105,9 @@ private fun AuthenticatorNavBarNavigationControllers.settingsEntryProvider(
         onNavigateToTutorial = { authenticatorNavigationController.navigateToSettingsTutorial() },
         onNavigateToExport = { settings.navigateToExport() },
         onNavigateToImport = { settings.navigateToImporting() },
+        onNavigateToLegalNotices = { settings.navigateToLegalNotices() },
     )
+    legalNoticesDestination(onNavigateBack = { settings.navigateBack() })
     exportDestination(onNavigateBack = { settings.navigateBack() })
     importingDestination(onNavigateBack = { settings.navigateBack() })
 }

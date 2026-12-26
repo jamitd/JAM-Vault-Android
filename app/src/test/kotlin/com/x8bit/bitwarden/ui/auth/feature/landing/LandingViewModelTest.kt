@@ -276,6 +276,15 @@ class LandingViewModelTest : BaseViewModelTest() {
     }
 
     @Test
+    fun `LegalNoticesClick should emit NavigateToLegalNotices`() = runTest {
+        val viewModel = createViewModel()
+        viewModel.eventFlow.test {
+            viewModel.trySendAction(LandingAction.LegalNoticesClick)
+            assertEquals(LandingEvent.NavigateToLegalNotices, awaitItem())
+        }
+    }
+
+    @Test
     fun `AppSettingsClick should emit NavigateToLogin`() = runTest {
         val viewModel = createViewModel()
         viewModel.eventFlow.test {
@@ -680,6 +689,7 @@ class LandingViewModelTest : BaseViewModelTest() {
         },
         vaultRepository = vaultRepository,
         environmentRepository = fakeEnvironmentRepository,
+        buildInfoManager = mockk { every { versionData } returns "2026.12.0 (1)" },
         serverConfigRepository = serverConfigRepository,
         snackbarRelayManager = snackbarRelayManager,
         featureFlagManager = featureFlagManager,
@@ -700,6 +710,7 @@ private val DEFAULT_STATE = LandingState(
     accountSummaries = persistentListOf(),
     isFedRampEnabled = true,
     disableCreateAccount = false,
+    version = "2026.12.0 (1)",
 )
 
 private fun createServerConfig(

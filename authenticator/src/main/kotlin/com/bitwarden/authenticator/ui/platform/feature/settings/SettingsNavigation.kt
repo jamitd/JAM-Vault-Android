@@ -10,12 +10,14 @@ fun EntryProviderScope<SettingsGraph>.settingsDestination(
     onNavigateToExport: () -> Unit,
     onNavigateToImport: () -> Unit,
     onNavigateToTutorial: () -> Unit,
+    onNavigateToLegalNotices: () -> Unit,
 ) {
     rootPushEntry<SettingsGraph.SettingsRoute> {
         SettingsScreen(
             onNavigateToTutorial = onNavigateToTutorial,
             onNavigateToExport = onNavigateToExport,
             onNavigateToImport = onNavigateToImport,
+            onNavigateToLegalNotices = onNavigateToLegalNotices,
         )
     }
 }
