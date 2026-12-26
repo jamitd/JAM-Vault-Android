@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">ಮಾಸ್ಟರ್ ಪಾಸ್ವರ್ಡ್ ಪರಿಶೀಲನೆಯು ಬಾಕಿಯಿರುವವರೆಗೆ ಈ ಖಾತೆಗೆ ಬಯೋಮೆಟ್ರಿಕ್ ಅನ್ಲಾಕ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ.</string>
     <string name="enable_sync_on_refresh">ರಿಫ್ರೆಶ್‌ನಲ್ಲಿ ಸಿಂಕ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
     <string name="enable_sync_on_refresh_description">ಪುಲ್ ಡೌನ್ ಗೆಸ್ಚರ್ನೊಂದಿಗೆ ವಾಲ್ಟ್ ಅನ್ನು ಸಿಂಕ್ ಮಾಡಲಾಗುತ್ತಿದೆ.</string>
-    <string name="log_in_sso">ಎಂಟರ್‌ಪ್ರೈಸ್ ಏಕ ಸೈನ್-ಆನ್</string>
     <string name="log_in_sso_summary">ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಸಿಂಗಲ್ ಸೈನ್-ಆನ್ ಪೋರ್ಟಲ್ ಬಳಸಿ ತ್ವರಿತವಾಗಿ ಲಾಗಿನ್ ಮಾಡಿ. ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಗುರುತಿಸುವಿಕೆಯನ್ನು ನಮೂದಿಸಿ.</string>
     <string name="org_identifier">ಸಂಸ್ಥೆ ಗುರುತಿಸುವಿಕೆ</string>
     <string name="login_sso_error">ಪ್ರಸ್ತುತ ಎಸ್‌ಎಸ್‌ಒ ಜೊತೆ ಲಾಗಿನ್ ಆಗಲು ಸಾಧ್ಯವಿಲ್ಲ</string>

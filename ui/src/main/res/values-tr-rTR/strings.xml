@@ -436,7 +436,6 @@ Kod otomatik olarak taranacaktır.</string>
     <string name="account_biometric_invalidated">Bu hesap için biyometrik kilit açma devre dışı. Ana parolanın doğrulanması bekleniyor.</string>
     <string name="enable_sync_on_refresh">Yenileme sırasında eşitlemeye izin ver</string>
     <string name="enable_sync_on_refresh_description">Parmağımla aşağı çektiğimde kasayı eşitle.</string>
-    <string name="log_in_sso">Kurumsal çoklu oturum açma</string>
     <string name="log_in_sso_summary">Kuruluşunuzun çoklu oturum açma portalını kullanarak hızlıca giriş yapabilirsiniz. Başlamak için lütfen kuruluşunuzun tanımlayıcısını girin.</string>
     <string name="org_identifier">Kuruluş tanımlayıcı</string>
     <string name="login_sso_error">Şu anda SSO ile giriş yapılamıyor</string>

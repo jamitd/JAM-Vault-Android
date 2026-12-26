@@ -436,7 +436,6 @@ Awtomatikong itong magsa-scan.</string>
     <string name="account_biometric_invalidated">Na-disable ang biometrikong pag-unlock para sa account na ito, naghihintay para sa beripikasyon ng master password.</string>
     <string name="enable_sync_on_refresh">Payagan ang pag-sync pagka-refresh</string>
     <string name="enable_sync_on_refresh_description">Mag-sync ng vault sa pamamagitan ng paghila sa screen pababa.</string>
-    <string name="log_in_sso">Isahang sign-on para sa enterprise</string>
     <string name="log_in_sso_summary">Mabilis na mag-log in gamit ang single sign-on portal ng iyong organisasyon. Pakilagay ang identifier ng iyong organisasyon upang magsimula.</string>
     <string name="org_identifier">Identifier ng organisasyon</string>
     <string name="login_sso_error">Kasalukuyang hindi maka-log in gamit ang ISO</string>

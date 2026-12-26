@@ -261,6 +261,28 @@ class LoginScreenTest : BitwardenComposeTest() {
     }
 
     @Test
+    fun `sign in with Microsoft button should be displayed according to state`() {
+        val buttonText = "Sign in with Microsoft"
+        composeTestRule.onNodeWithText(buttonText).assertDoesNotExist()
+
+        mutableStateFlow.update {
+            it.copy(shouldShowSignInWithMicrosoft = true)
+        }
+        composeTestRule.onNodeWithText(buttonText).performScrollTo().assertIsDisplayed()
+    }
+
+    @Test
+    fun `sign in with Microsoft button click should send SingleSignOnClick action`() {
+        mutableStateFlow.update {
+            it.copy(shouldShowSignInWithMicrosoft = true)
+        }
+        composeTestRule.onNodeWithText("Sign in with Microsoft").performScrollTo().performClick()
+        verify {
+            viewModel.trySendAction(LoginAction.SingleSignOnClick)
+        }
+    }
+
+    @Test
     fun `close button click should send CloseButtonClick action`() {
         composeTestRule.onNodeWithContentDescription("Close").performClick()
         verify {
@@ -358,4 +380,5 @@ private val DEFAULT_STATE =
         dialogState = null,
         accountSummaries = persistentListOf(),
         shouldShowLoginWithDevice = false,
+        shouldShowSignInWithMicrosoft = false,
     )

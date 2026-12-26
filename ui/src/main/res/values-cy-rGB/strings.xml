@@ -444,7 +444,6 @@ Bydd sganio yn digwydd yn awtomatig.</string>
     <string name="account_biometric_invalidated">Mae datgloi biometrig ar gyfer y cyfrif hwn wedi\'i analluogi nes dilysu\'r cyfrinair meistr.</string>
     <string name="enable_sync_on_refresh">Caniatáu cysoni wrth adnewyddu</string>
     <string name="enable_sync_on_refresh_description">Cysoni\'r gell drwy dynnu i lawr.</string>
-    <string name="log_in_sso">Mewngofnodi sengl menter</string>
     <string name="log_in_sso_summary">Mewngofnodwch yn gyflym gan ddefnyddio porth mewngofnodi sengl eich sefydliad. Rhowch enw adnabod eich sefydliad i ddechrau.</string>
     <string name="org_identifier">Enw adnabod sefydliad</string>
     <string name="login_sso_error">Ar hyn o bryd ni ellir mewngofnodi gydag SSO</string>

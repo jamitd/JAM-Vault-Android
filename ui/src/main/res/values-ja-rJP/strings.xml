@@ -434,7 +434,6 @@
     <string name="account_biometric_invalidated">このアカウントの生体認証ロック解除はマスターパスワードの検証待ちで無効になっています。</string>
     <string name="enable_sync_on_refresh">更新時に同期を有効化</string>
     <string name="enable_sync_on_refresh_description">プルダウンジェスチャーで保管庫を同期します</string>
-    <string name="log_in_sso">組織のシングルサインオン</string>
     <string name="log_in_sso_summary">組織のシングルサインオンポータルを使用して迅速にログインします。開始するには、組織の識別子を入力してください。</string>
     <string name="org_identifier">組織識別子</string>
     <string name="login_sso_error">現在 SSO でログインできません</string>

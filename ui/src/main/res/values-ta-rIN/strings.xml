@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">இக்கணக்கிற்கான உயிரியளவு பூட்டவிழ்த்தல் முடக்கப்பட்டது பிரதான கடவுச்சொல் சரிபார்ப்பு நிலுவையிலுள்ளது.</string>
     <string name="enable_sync_on_refresh">புத்துணர்வூட்டலில் ஒத்திசைவை அனுமதி</string>
     <string name="enable_sync_on_refresh_description">கீழ் இழுக்கும் சைகையுடன் பெட்டகத்தை ஒத்திசைத்தல்.</string>
-    <string name="log_in_sso">முனைவகம் ஒற்றை உள்நுழைவு(SSO)</string>
     <string name="log_in_sso_summary">உங்கள் நிறுவனத்தின் ஒற்றை உள்நுழைவு போர்ட்டலைப் பயன்படுத்தி விரைவாக உள்நுழையவும். தொடங்க உங்கள் நிறுவனத்தின் அடையாளங்காட்டியை உள்ளிடவும்.</string>
     <string name="org_identifier">நிறுவன அடையாளங்காட்டி</string>
     <string name="login_sso_error">SSO கொண்டு தற்போது உள்நுழைய இயலாது</string>

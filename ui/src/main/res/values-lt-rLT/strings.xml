@@ -440,7 +440,6 @@ Nuskaitymas vyks automatiškai.</string>
     <string name="account_biometric_invalidated">Biometrinis atrakinimas išjungtas, kol neįvesite pagrindinio slaptažodžio.</string>
     <string name="enable_sync_on_refresh">Leisti sinchronizuoti atnaujinant</string>
     <string name="enable_sync_on_refresh_description">Sinchronizuojama saugykla su perbraukimu iš viršaus į apačią gestu.</string>
-    <string name="log_in_sso">Vienkartinis įmonės prisijungimas</string>
     <string name="log_in_sso_summary">Greitai prisijunkite naudodami savo organizacijos bendrąją prisijungimo sistemą. Norėdami pradėti, įveskite savo organizacijos identifikatorių.</string>
     <string name="org_identifier">Organizacijos identifikatorius</string>
     <string name="login_sso_error">Šiuo metu nepavyksta prisijungti naudojant SSO</string>

@@ -438,7 +438,6 @@ Skeniranje će biti izvršeno automatski.</string>
     <string name="account_biometric_invalidated">Biometrijsko otključavanje za ovaj račun je onemogućeno dok se ne potvrdi glavna lozinka.</string>
     <string name="enable_sync_on_refresh">Uključi sinkronizaciju pri osvježavanju</string>
     <string name="enable_sync_on_refresh_description">Sinkronizacija trezora povlačenjem prema dolje.</string>
-    <string name="log_in_sso">Jedinstvena prijava na razini tvrtke (SSO)</string>
     <string name="log_in_sso_summary">Brzo se prijavite koristeći portal za jedinstvenu prijavu vaše organizacije. Unesite identifikator vaše organizacije za početak.</string>
     <string name="org_identifier">Identifikator organizacije</string>
     <string name="login_sso_error">Trenutno nije moguća prijava sa SSO.</string>

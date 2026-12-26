@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">ამ ანგარიშის ბიომეტრიული განბლოკვა გამორთულია მთავარი პაროლის დადასტურებამდე.</string>
     <string name="enable_sync_on_refresh">განახლებისას სინქრონიზაციის დაშვება</string>
     <string name="enable_sync_on_refresh_description">სეიფის სინქრონიზაცია ჩამოწევის ჟესტით.</string>
-    <string name="log_in_sso">კორპორატიული ერთიანი შესვლა</string>
     <string name="log_in_sso_summary">სწრაფად შედით თქვენი ორგანიზაციის ერთიანი შესვლის პორტალის გამოყენებით. დასაწყებად, შეიყვანეთ თქვენი ორგანიზაციის იდენტიფიკატორი.</string>
     <string name="org_identifier">ორგანიზაციის იდენტიფიკატორი</string>
     <string name="login_sso_error">ამჟამად SSO-ით შესვლა შეუძლებელია</string>

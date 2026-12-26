@@ -436,7 +436,6 @@ Skanning vil ske automatisk.</string>
     <string name="account_biometric_invalidated">Biometrisk oplåsning for denne konto er deaktiveret grundet afventende bekræftelse med hovedadgangskode.</string>
     <string name="enable_sync_on_refresh">Tillad synk ved opfriskning</string>
     <string name="enable_sync_on_refresh_description">Synk boks med træk nedad-gestus.</string>
-    <string name="log_in_sso">Virksomheds Single Sign-On</string>
     <string name="log_in_sso_summary">Log hurtigt ind via din organisations single sign-on-portal. Indtast din organisations identifikator for at begynde.</string>
     <string name="org_identifier">Organisationsidentifikator</string>
     <string name="login_sso_error">Kan p.t. ikke logge ind via SSO</string>

@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">මෙම ගිණුම සඳහා ජෛවමිතික අගුළු ඇරීම ප්‍රධාන මුරපදය සත්‍යාපනය තෙක් අක්‍රිය කර ඇත.</string>
     <string name="enable_sync_on_refresh">නැවුම් කිරීමේදී සමමුහුර්තකරණයට ඉඩ දෙන්න</string>
     <string name="enable_sync_on_refresh_description">පහළට ඇදීමේ අභිනය සමඟ සුරක්ෂිතාගාරය සමමුහුර්ත කිරීම.</string>
-    <string name="log_in_sso">ව්‍යවසාය තනි පිවිසුම</string>
     <string name="log_in_sso_summary">ඔබගේ සංවිධානයේ තනි පිවිසුම් ද්වාරය භාවිතයෙන් ඉක්මනින් පිවිසෙන්න. ආරම්භ කිරීමට කරුණාකර ඔබගේ සංවිධානයේ හඳුනාගැනීම ඇතුළත් කරන්න.</string>
     <string name="org_identifier">සංවිධාන හඳුනාගැනීම</string>
     <string name="login_sso_error">දැනට SSO සමඟ පිවිසිය නොහැක</string>

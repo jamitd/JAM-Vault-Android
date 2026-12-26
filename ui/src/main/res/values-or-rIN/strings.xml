@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">ଏହି ଖାତା ପାଇଁ ବାୟୋମେଟ୍ରିକ୍ ଖୋଲିବା ମାଷ୍ଟର ପାସୱାର୍ଡ ଯାଞ୍ଚ ପର୍ଯ୍ୟନ୍ତ ନିଷ୍କ୍ରିୟ।</string>
     <string name="enable_sync_on_refresh">ପୁନଃସତେଜରେ ସିଙ୍କ ଅନୁମତି</string>
     <string name="enable_sync_on_refresh_description">ତଳକୁ ଟାଣିବା ଅଙ୍ଗଭଙ୍ଗୀ ଦ୍ୱାରା ତିଜୋରି ସିଙ୍କ।</string>
-    <string name="log_in_sso">ଏଣ୍ଟରପ୍ରାଇଜ୍ ସିଙ୍ଗଲ୍ ସାଇନ୍-ଅନ୍</string>
     <string name="log_in_sso_summary">ଆପଣଙ୍କ ସଂଗଠନର ସିଙ୍ଗଲ୍ ସାଇନ୍-ଅନ୍ ପୋର୍ଟାଲ୍ ବ୍ୟବହାର କରି ଶୀଘ୍ର ପ୍ରବେଶ। ଆରମ୍ଭ କରିବାକୁ ଆପଣଙ୍କ ସଂଗଠନର ପରିଚୟକ ଦିଅନ୍ତୁ।</string>
     <string name="org_identifier">ସଂଗଠନ ପରିଚୟକ</string>
     <string name="login_sso_error">ବର୍ତ୍ତମାନ SSO ସହ ପ୍ରବେଶ କରିବାକୁ ଅସମର୍ଥ</string>

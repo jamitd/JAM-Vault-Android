@@ -436,7 +436,6 @@ Het scannen gebeurt automatisch.</string>
     <string name="account_biometric_invalidated">Biometrische ontgrendeling voor deze account is uitgeschakeld in afwachting van verificatie van het hoofdwachtwoord.</string>
     <string name="enable_sync_on_refresh">Synchronisatie bij vernieuwen inschakelen</string>
     <string name="enable_sync_on_refresh_description">Kluis synchroniseren met pull-down gebaar.</string>
-    <string name="log_in_sso">Enterprise Single Sign-On</string>
     <string name="log_in_sso_summary">Snel inloggen met het single sign-on portaal van je organisatie. Voer de identificatie van je organisatie in om te beginnen.</string>
     <string name="org_identifier">Organisatie-identificatie</string>
     <string name="login_sso_error">Kan momenteel niet inloggen met SSO</string>

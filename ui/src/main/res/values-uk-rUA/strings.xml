@@ -440,7 +440,6 @@
     <string name="account_biometric_invalidated">Біометричне розблокування для цього облікового запису вимкнено. Очікується перевірка головного пароля.</string>
     <string name="enable_sync_on_refresh">Дозволити синхронізацію жестом</string>
     <string name="enable_sync_on_refresh_description">Синхронізація сховища жестом Потягнути донизу.</string>
-    <string name="log_in_sso">Єдиний корпоративний вхід (SSO)</string>
     <string name="log_in_sso_summary">Швидкий вхід з використанням порталу єдиного входу вашої організації. Для початку введіть ідентифікатор організації.</string>
     <string name="org_identifier">Ідентифікатор організації</string>
     <string name="login_sso_error">Наразі неможливо увійти з SSO</string>

@@ -434,7 +434,6 @@
     <string name="account_biometric_invalidated">မာစတာစကားဝှက် အတည်ပြုခြင်း မပြီးမချင်း ဤအကောင့်အတွက် ဇီဝဗေဒဆိုင်ရာ သော့ဖွင့်ခြင်းကို ပိတ်ထားသည်။</string>
     <string name="enable_sync_on_refresh">ပြန်လည်စတင်ချိန်တွင် ထပ်တူပြုခြင်းကို ခွင့်ပြုပါ</string>
     <string name="enable_sync_on_refresh_description">ဆွဲချသည့် လှုပ်ရှားမှုဖြင့် ဗော်လ်တ်ကို ထပ်တူပြုခြင်း။</string>
-    <string name="log_in_sso">လုပ်ငန်းသုံး တစ်ကြိမ်အကောင့်ဝင်ခြင်း</string>
     <string name="log_in_sso_summary">သင့်အဖွဲ့အစည်း၏ တစ်ကြိမ်အကောင့်ဝင်ခြင်း ပေါ်တယ်ကို သုံး၍ အမြန်ဝင်ရောက်ပါ။ စတင်ရန် သင့်အဖွဲ့အစည်း၏ သတ်မှတ်ချက်ကို ထည့်ပါ။</string>
     <string name="org_identifier">အဖွဲ့အစည်း သတ်မှတ်ချက်</string>
     <string name="login_sso_error">လက်ရှိ SSO ဖြင့် ဝင်ရောက်၍ မရပါ</string>

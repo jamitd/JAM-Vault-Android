@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">मास्टर पासवर्डको प्रमाणीकरण नभएसम्म यस खाताको लागि बायोमेट्रिक अनलक निष्क्रिय गरिएको छ।</string>
     <string name="enable_sync_on_refresh">रिफ्रेस गर्दा सिङ्क गर्न अनुमति दिनुहोस्</string>
     <string name="enable_sync_on_refresh_description">तल तान्ने इशाराद्वारा भल्ट सिङ्क गर्दै।</string>
-    <string name="log_in_sso">उद्यम एकल साइन-अन</string>
     <string name="log_in_sso_summary">आफ्नो संगठनको एकल साइन-अन पोर्टल प्रयोग गरेर छिटो लग इन गर्नुहोस्। सुरु गर्न आफ्नो संगठनको पहिचानकर्ता प्रविष्ट गर्नुहोस्।</string>
     <string name="org_identifier">संगठन पहिचानकर्ता</string>
     <string name="login_sso_error">हाल SSO सँग लग इन गर्न सकिँदैन</string>

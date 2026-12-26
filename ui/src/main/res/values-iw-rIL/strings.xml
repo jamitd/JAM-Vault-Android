@@ -438,7 +438,6 @@
     <string name="account_biometric_invalidated">ביטול נעילה ביומטרי מושבת עבור חשבון זה בהמתנה לאימות סיסמה ראשית.</string>
     <string name="enable_sync_on_refresh">אפשר סנכרון בעת רענון</string>
     <string name="enable_sync_on_refresh_description">סנכרון כספת באמצעות מחוות משיכה כלפי מטה.</string>
-    <string name="log_in_sso">כניסה יחידה ארגונית</string>
     <string name="log_in_sso_summary">כנס במהירות באמצעות הפורטל לכניסה יחידה של הארגון שלך. אנא הזן את המזהה של הארגון שלך כדי להתחיל.</string>
     <string name="org_identifier">מזהה ארגון</string>
     <string name="login_sso_error">כרגע לא ניתן להיכנס באמצעות SSO</string>

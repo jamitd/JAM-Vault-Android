@@ -436,7 +436,6 @@ Scanning will happen automatically.</string>
     <string name="account_biometric_invalidated">Biometric unlock for this account is disabled pending verification of master password.</string>
     <string name="enable_sync_on_refresh">Allow sync on refresh</string>
     <string name="enable_sync_on_refresh_description">Syncing vault with pull down gesture.</string>
-    <string name="log_in_sso">Enterprise single sign-on</string>
     <string name="log_in_sso_summary">Quickly log in using your organisation’s single sign-on portal. Please enter your organisation’s identifier to begin.</string>
     <string name="org_identifier">Organisation identifier</string>
     <string name="login_sso_error">Currently unable to login with SSO</string>

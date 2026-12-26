@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">মাস্টার পাসওয়ার্ড যাচাইকরণের অপেক্ষায় এই অ্যাকাউন্টের জন্য বায়োমেট্রিক আনলক নিষ্ক্রিয় করা হয়েছে।</string>
     <string name="enable_sync_on_refresh">রিফ্রেশে সিঙ্ক করার অনুমতি দিন</string>
     <string name="enable_sync_on_refresh_description">টেনে আনার অঙ্গভঙ্গি দিয়ে ভল্ট সিঙ্ক করা হচ্ছে।</string>
-    <string name="log_in_sso">এন্টারপ্রাইজ সিঙ্গেল সাইন-অন</string>
     <string name="log_in_sso_summary">আপনার সংগঠনের সিঙ্গেল সাইন-অন পোর্টাল ব্যবহার করে দ্রুত লগ ইন করুন। শুরু করতে আপনার সংগঠনের শনাক্তকারী লিখুন।</string>
     <string name="org_identifier">সংগঠন শনাক্তকারী</string>
     <string name="login_sso_error">বর্তমানে SSO দিয়ে লগ ইন করা সম্ভব নয়</string>

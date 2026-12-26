@@ -438,7 +438,6 @@ Nolasīšana notiks automātiski.</string>
     <string name="account_biometric_invalidated">Šī konta atslēgšana ar biometriju ir atspējota, tiek gaidīts galvenās paroles apliecinājums.</string>
     <string name="enable_sync_on_refresh">Iespējot sinhronizēšanu atsvaidzinot</string>
     <string name="enable_sync_on_refresh_description">Sinhronizēt glabātavu ar uz leju pavelkošu kustību.</string>
-    <string name="log_in_sso">Uzņēmuma vienotā pieteikšanās</string>
     <string name="log_in_sso_summary">Ātra pieteikšanās ar savas apvienības vienotās pieteikšanās portālu. Lūgums ievadīt savas apvienības identifikatoru, lai sāktu.</string>
     <string name="org_identifier">Apvienības identifikators</string>
     <string name="login_sso_error">Pašreiz nav iespējams pierakstīties ar vienoto pieteikšanos</string>

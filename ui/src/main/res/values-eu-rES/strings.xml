@@ -435,7 +435,6 @@
     <string name="account_biometric_invalidated">Desblokeatze biometrikoa desgaituta dago kontu honentzat, pasahitz nagusia egiaztatzeko zain.</string>
     <string name="enable_sync_on_refresh">Gaitu eguneratzean sinkronizatzea</string>
     <string name="enable_sync_on_refresh_description">Sinkronizatu kutxa gotorra beherantz arrastatzeko keinuarekin.</string>
-    <string name="log_in_sso">Enpresentzako saio hasiera bakarra (SSO)</string>
     <string name="log_in_sso_summary">Hasi saioa azkar zure erakundearen saio bakarreko ataria erabiliz. Hasteko, sartu zure erakundearen identifikatzailea.</string>
     <string name="org_identifier">Erakundearen identifikatzailea</string>
     <string name="login_sso_error">Une honetan SSO-rekin saioa hastea ez dago gaituta</string>

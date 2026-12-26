@@ -439,7 +439,6 @@
     <string name="account_biometric_invalidated">Разблакіроўка па біяметрыі для гэтага ўліковага запісу адключана. Чакаецца праверка асноўным паролем.</string>
     <string name="enable_sync_on_refresh">Уключыць сінхранізацыю пры абнаўленні</string>
     <string name="enable_sync_on_refresh_description">Сінхранізацыя сховішча чырканнем уніз</string>
-    <string name="log_in_sso">Адзіны ўваход прадпрыемства (SSO)</string>
     <string name="log_in_sso_summary">Хуткі ўваход праз партал адзінага ўваходу вашай арганізацыі. Каб пачаць, увядзіце ідэнтыфікатар вашай арганізацыі.</string>
     <string name="org_identifier">Ідэнтыфікатар арганізацыі.</string>
     <string name="login_sso_error">Зараз немагчыма ўвайсці з SSO</string>

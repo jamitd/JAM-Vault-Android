@@ -3,7 +3,10 @@ package com.x8bit.bitwarden.ui.auth.feature.login
 import androidx.lifecycle.SavedStateHandle
 import app.cash.turbine.test
 import com.bitwarden.data.datasource.disk.model.EnvironmentUrlDataJson
+import com.bitwarden.data.datasource.disk.model.ServerConfig
+import com.bitwarden.data.repository.ServerConfigRepository
 import com.bitwarden.data.repository.model.Environment
+import com.bitwarden.network.model.ConfigResponseJson
 import com.bitwarden.ui.platform.base.BaseViewModelTest
 import com.bitwarden.ui.platform.components.account.model.AccountSummary
 import com.bitwarden.ui.platform.resource.BitwardenString
@@ -47,6 +50,10 @@ class LoginViewModelTest : BaseViewModelTest() {
         every { lockVault(any(), any()) } just runs
     }
     private val fakeEnvironmentRepository = FakeEnvironmentRepository()
+    private val mutableServerConfigFlow = MutableStateFlow<ServerConfig?>(null)
+    private val serverConfigRepository: ServerConfigRepository = mockk {
+        every { serverConfigStateFlow } returns mutableServerConfigFlow
+    }
 
     @Test
     fun `initial state should be correct for non-custom Environments`() = runTest {
@@ -686,12 +693,42 @@ class LoginViewModelTest : BaseViewModelTest() {
             }
         }
 
+    @Test
+    fun `sign in with Microsoft should show only while the server supports it`() = runTest {
+        mutableServerConfigFlow.value = createServerConfig(enableMicrosoftSso = true)
+        val viewModel = createViewModel()
+        viewModel.stateFlow.test {
+            assertEquals(DEFAULT_STATE.copy(shouldShowSignInWithMicrosoft = true), awaitItem())
+
+            mutableServerConfigFlow.value = createServerConfig(enableMicrosoftSso = false)
+            assertEquals(DEFAULT_STATE, awaitItem())
+        }
+    }
+
+    private fun createServerConfig(enableMicrosoftSso: Boolean): ServerConfig = ServerConfig(
+        lastSync = 0L,
+        serverData = ConfigResponseJson(
+            type = null,
+            version = null,
+            gitHash = null,
+            server = null,
+            environment = null,
+            featureStates = null,
+            communication = null,
+            settings = ConfigResponseJson.SettingJson(
+                disableUserRegistration = false,
+                enableMicrosoftSso = enableMicrosoftSso,
+            ),
+        ),
+    )
+
     private fun createViewModel(state: LoginState? = null): LoginViewModel =
         LoginViewModel(
             route = AuthGraph.LoginRoute(emailAddress = EMAIL),
             authRepository = authRepository,
             environmentRepository = fakeEnvironmentRepository,
             vaultRepository = vaultRepository,
+            serverConfigRepository = serverConfigRepository,
             savedStateHandle = SavedStateHandle().apply {
                 set(key = "state", value = state)
             },
@@ -707,6 +744,7 @@ class LoginViewModelTest : BaseViewModelTest() {
             dialogState = null,
             accountSummaries = persistentListOf(),
             shouldShowLoginWithDevice = false,
+            shouldShowSignInWithMicrosoft = false,
         )
     }
 }

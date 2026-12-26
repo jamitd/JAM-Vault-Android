@@ -435,7 +435,6 @@
     <string name="account_biometric_invalidated">Sblocco biometrico bloccato. Conferma della password principale necessaria.</string>
     <string name="enable_sync_on_refresh">Gesto di sincronizzazione</string>
     <string name="enable_sync_on_refresh_description">Sincronizza la cassaforte quando scorri verso il basso.</string>
-    <string name="log_in_sso">Single Sign-On aziendale</string>
     <string name="log_in_sso_summary">Effettua l\'accesso in modo più comodo, veloce e centralizzato con l\'SSO della tua organizzazione. Inserisci il tuo identificativo per iniziare.</string>
     <string name="org_identifier">Identificativo dell\'organizzazione</string>
     <string name="login_sso_error">Accesso con SSO non riuscito</string>

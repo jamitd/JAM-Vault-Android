@@ -436,7 +436,6 @@
     <string name="account_biometric_invalidated">Потвърждаването с биометрични данни е изключено за тази регистрация. Въведете главната парола, за да го включите.</string>
     <string name="enable_sync_on_refresh">Синхронизация при опресняване</string>
     <string name="enable_sync_on_refresh_description">Синхронизиране на трезора с жест — провлачване надолу.</string>
-    <string name="log_in_sso">Еднократна идентификация (SSO)</string>
     <string name="log_in_sso_summary">Вписвайте се лесно чрез портала за еднократно удостоверяване на организацията Ви. За да започнете, въведете идентификатора на организацията.</string>
     <string name="org_identifier">Идентификатор на организация</string>
     <string name="login_sso_error">В момента не може да се впишете с еднократна идентификация</string>

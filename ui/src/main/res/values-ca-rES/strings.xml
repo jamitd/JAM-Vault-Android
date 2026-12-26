@@ -436,7 +436,6 @@ L\'escaneig es farà automàticament.</string>
     <string name="account_biometric_invalidated">El desbloqueig biomètric d\'aquest compte està deshabilitat mentre es verifica la contrasenya mestra.</string>
     <string name="enable_sync_on_refresh">Activa la sincronització en actualitzar-se</string>
     <string name="enable_sync_on_refresh_description">Sincronització de la caixa forta amb un gest cap avall.</string>
-    <string name="log_in_sso">Inici de sessió únic d\'empresa</string>
     <string name="log_in_sso_summary">Inicia sessió ràpidament mitjançant el portal d\'inici de sessió únic de la teva organització. Si us plau, introdueix l\'identificador de la teva organització per començar.</string>
     <string name="org_identifier">Identificador d’organització</string>
     <string name="login_sso_error">Actualment no es pot iniciar sessió amb SSO</string>
