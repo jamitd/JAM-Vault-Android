@@ -36,9 +36,11 @@ import com.x8bit.bitwarden.data.autofill.manager.AutofillPromptManager
 import com.x8bit.bitwarden.data.autofill.manager.browser.BrowserAutofillDialogManager
 import com.x8bit.bitwarden.data.autofill.model.AutofillPromptStatus
 import com.x8bit.bitwarden.data.autofill.model.browser.BrowserPackage
+import com.x8bit.bitwarden.data.billing.manager.PlanNoticeManager
 import com.x8bit.bitwarden.data.billing.manager.PremiumStateManager
 import com.x8bit.bitwarden.data.billing.manager.PremiumTrialManager
 import com.x8bit.bitwarden.data.billing.manager.UPGRADED_TO_PREMIUM_LEARN_MORE_URL
+import com.x8bit.bitwarden.data.billing.model.PlanNotice
 import com.x8bit.bitwarden.data.billing.model.PremiumCard
 import com.x8bit.bitwarden.data.billing.repository.model.PremiumTrialState
 import com.x8bit.bitwarden.data.platform.manager.CredentialExchangeRegistryManager
@@ -132,6 +134,7 @@ class VaultViewModel @Inject constructor(
     private val autofillPromptManager: AutofillPromptManager,
     private val credentialExchangeRegistryManager: CredentialExchangeRegistryManager,
     private val userNotificationPolicyManager: UserNotificationPolicyManager,
+    private val planNoticeManager: PlanNoticeManager,
     buildInfoManager: BuildInfoManager,
     featureFlagManager: FeatureFlagManager,
     snackbarRelayManager: SnackbarRelayManager<SnackbarRelay>,
@@ -301,6 +304,12 @@ class VaultViewModel @Inject constructor(
         userNotificationPolicyManager
             .displayDataFlow
             .map { VaultAction.Internal.UserNotificationPolicyReceive(policyInfo = it) }
+            .onEach(::sendAction)
+            .launchIn(viewModelScope)
+
+        planNoticeManager
+            .planNoticeFlow
+            .map { VaultAction.Internal.PlanNoticeReceive(planNotice = it) }
             .onEach(::sendAction)
             .launchIn(viewModelScope)
 
@@ -544,6 +553,10 @@ class VaultViewModel @Inject constructor(
                 userNotificationPolicyManager.dismissBanner()
             }
 
+            is VaultState.ActionCardState.PlanNoticeCard -> {
+                planNoticeManager.dismissPlanNotice(planNotice = action.actionCard.planNotice)
+            }
+
             VaultState.ActionCardState.SetUpAutofill,
             is VaultState.ActionCardState.TurnOnBrowserAutofill,
                 -> {
@@ -587,6 +600,10 @@ class VaultViewModel @Inject constructor(
                     ),
                 )
                 userNotificationPolicyManager.dismissBanner()
+            }
+
+            is VaultState.ActionCardState.PlanNoticeCard -> {
+                // No-op: The card has no button
             }
 
             VaultState.ActionCardState.SetUpAutofill -> {
@@ -1312,6 +1329,8 @@ class VaultViewModel @Inject constructor(
             is VaultAction.Internal.UserNotificationPolicyReceive -> {
                 handleUserNotificationPolicyReceive(action)
             }
+
+            is VaultAction.Internal.PlanNoticeReceive -> handlePlanNoticeReceive(action)
         }
     }
 
@@ -1552,6 +1571,10 @@ class VaultViewModel @Inject constructor(
                 },
             )
         }
+    }
+
+    private fun handlePlanNoticeReceive(action: VaultAction.Internal.PlanNoticeReceive) {
+        mutableStateFlow.update { it.copy(planNotice = action.planNotice) }
     }
 
     private fun handleDecryptionErrorReceive(action: VaultAction.Internal.DecryptionErrorReceive) {
@@ -2062,6 +2085,7 @@ data class VaultState(
     val isNewItemTypesEnabled: Boolean = false,
     val isVfo1FoundationEnabled: Boolean = false,
     val policyBanner: PolicyBanner?,
+    val planNotice: PlanNotice? = null,
 ) : Parcelable {
 
     /**
@@ -2070,15 +2094,17 @@ data class VaultState(
     val actionCard: ActionCardState?
         get() = when (viewState) {
             is ViewState.Content -> {
-                policyBanner
-                    ?.let {
-                        ActionCardState.VaultPolicyBanner(
-                            organizationId = it.organizationId,
-                            title = it.header,
-                            message = it.message,
-                            button = it.buttonText,
-                        )
-                    }
+                planNotice
+                    ?.let { ActionCardState.PlanNoticeCard(planNotice = it) }
+                    ?: policyBanner
+                        ?.let {
+                            ActionCardState.VaultPolicyBanner(
+                                organizationId = it.organizationId,
+                                title = it.header,
+                                message = it.message,
+                                button = it.buttonText,
+                            )
+                        }
                     ?: autofillActionCard
                     ?: ActionCardState.UpgradedToPremium
                         .takeIf { isUpgradedToPremiumCardEligible }
@@ -2092,15 +2118,17 @@ data class VaultState(
             }
 
             ViewState.NoItems -> {
-                policyBanner
-                    ?.let {
-                        ActionCardState.VaultPolicyBanner(
-                            organizationId = it.organizationId,
-                            title = it.header,
-                            message = it.message,
-                            button = it.buttonText,
-                        )
-                    }
+                planNotice
+                    ?.let { ActionCardState.PlanNoticeCard(planNotice = it) }
+                    ?: policyBanner
+                        ?.let {
+                            ActionCardState.VaultPolicyBanner(
+                                organizationId = it.organizationId,
+                                title = it.header,
+                                message = it.message,
+                                button = it.buttonText,
+                            )
+                        }
                     ?: autofillActionCard
                     ?: ActionCardState.UpgradePremium.takeIf { premiumCard == PremiumCard.UPGRADE }
                     ?: ActionCardState.PremiumNeedsAttention.takeIf {
@@ -2526,6 +2554,13 @@ data class VaultState(
      * Represents an action card to be displayed.
      */
     sealed class ActionCardState {
+        /**
+         * Indicates that the vault, or part of it, is view-only or soon will be.
+         */
+        data class PlanNoticeCard(
+            val planNotice: PlanNotice,
+        ) : ActionCardState()
+
         /**
          * Indicates that the user has a Vault Policy Banner that need to be displayed.
          */
@@ -3074,6 +3109,13 @@ sealed class VaultAction {
          */
         data class UserNotificationPolicyReceive(
             val policyInfo: UserNotificationPolicyData?,
+        ) : Internal()
+
+        /**
+         * Indicates that the notice about the user's plan has been received.
+         */
+        data class PlanNoticeReceive(
+            val planNotice: PlanNotice?,
         ) : Internal()
 
         /**

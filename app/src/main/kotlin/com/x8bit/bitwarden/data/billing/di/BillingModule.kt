@@ -5,6 +5,8 @@ import com.bitwarden.core.data.manager.dispatcher.DispatcherManager
 import com.bitwarden.data.manager.appstate.AppStateManager
 import com.bitwarden.network.service.BillingService
 import com.x8bit.bitwarden.data.auth.datasource.disk.AuthDiskSource
+import com.x8bit.bitwarden.data.billing.manager.PlanNoticeManager
+import com.x8bit.bitwarden.data.billing.manager.PlanNoticeManagerImpl
 import com.x8bit.bitwarden.data.billing.manager.PlayBillingManager
 import com.x8bit.bitwarden.data.billing.manager.PlayBillingManagerImpl
 import com.x8bit.bitwarden.data.billing.manager.PremiumStateManager
@@ -93,5 +95,15 @@ object BillingModule {
         appStateManager = appStateManager,
         clock = clock,
         dispatcherManager = dispatcherManager,
+    )
+
+    @Provides
+    @Singleton
+    fun providePlanNoticeManager(
+        authDiskSource: AuthDiskSource,
+        billingService: BillingService,
+    ): PlanNoticeManager = PlanNoticeManagerImpl(
+        authDiskSource = authDiskSource,
+        billingService = billingService,
     )
 }

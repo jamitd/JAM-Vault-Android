@@ -3,6 +3,8 @@ package com.bitwarden.network.service
 import com.bitwarden.core.data.util.asSuccess
 import com.bitwarden.network.api.AuthenticatedBillingApi
 import com.bitwarden.network.base.BaseServiceTest
+import com.bitwarden.network.model.AccountPlanStateJson
+import com.bitwarden.network.model.AccountPlansResponseJson
 import com.bitwarden.network.model.BitwardenDiscountJson
 import com.bitwarden.network.model.BitwardenSubscriptionResponseJson
 import com.bitwarden.network.model.CadenceTypeJson
@@ -69,6 +71,18 @@ class BillingServiceTest : BaseServiceTest() {
         server.enqueue(response)
         val actual = service.getPortalUrl()
         assertEquals(PORTAL_URL_RESPONSE.asSuccess(), actual)
+    }
+
+    @Test
+    fun `getAccountPlans when response is Failure should return Failure`() = runTest {
+        server.enqueue(MockResponse().setResponseCode(400))
+        assertTrue(service.getAccountPlans().isFailure)
+    }
+
+    @Test
+    fun `getAccountPlans when response is Success should return Success`() = runTest {
+        server.enqueue(MockResponse().setBody(ACCOUNT_PLANS_RESPONSE_JSON).setResponseCode(200))
+        assertEquals(ACCOUNT_PLANS_RESPONSE.asSuccess(), service.getAccountPlans())
     }
 
     @Test
@@ -557,6 +571,48 @@ private const val SUBSCRIPTION_RESPONSE_UNKNOWN_CADENCE_JSON = """
   "gracePeriod": null
 }
 """
+
+private const val ACCOUNT_PLANS_RESPONSE_JSON = """
+{
+  "object": "list",
+  "data": [
+    {
+      "object": "accountPlan",
+      "organizationId": null,
+      "type": 1,
+      "state": 1,
+      "isOwner": true,
+      "validUntil": "2027-03-01T00:00:00Z"
+    },
+    {
+      "object": "accountPlan",
+      "organizationId": "mockOrganizationId",
+      "type": 0,
+      "state": 2,
+      "isOwner": false,
+      "validUntil": null
+    }
+  ],
+  "continuationToken": null
+}
+"""
+
+private val ACCOUNT_PLANS_RESPONSE = AccountPlansResponseJson(
+    plans = listOf(
+        AccountPlansResponseJson.AccountPlanJson(
+            organizationId = null,
+            state = AccountPlanStateJson.GRACE,
+            isOwner = true,
+            validUntil = Instant.parse("2027-03-01T00:00:00Z"),
+        ),
+        AccountPlansResponseJson.AccountPlanJson(
+            organizationId = "mockOrganizationId",
+            state = AccountPlanStateJson.VIEW_ONLY,
+            isOwner = false,
+            validUntil = null,
+        ),
+    ),
+)
 
 private fun subscriptionResponseJsonForStatus(
     status: SubscriptionStatusJson,

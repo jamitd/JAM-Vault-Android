@@ -33,8 +33,10 @@ import com.x8bit.bitwarden.data.autofill.manager.AutofillPromptManager
 import com.x8bit.bitwarden.data.autofill.manager.browser.BrowserAutofillDialogManager
 import com.x8bit.bitwarden.data.autofill.model.AutofillPromptStatus
 import com.x8bit.bitwarden.data.autofill.model.browser.BrowserPackage
+import com.x8bit.bitwarden.data.billing.manager.PlanNoticeManager
 import com.x8bit.bitwarden.data.billing.manager.PremiumStateManager
 import com.x8bit.bitwarden.data.billing.manager.PremiumTrialManager
+import com.x8bit.bitwarden.data.billing.model.PlanNotice
 import com.x8bit.bitwarden.data.billing.model.PremiumCard
 import com.x8bit.bitwarden.data.billing.repository.model.PremiumTrialState
 import com.x8bit.bitwarden.data.platform.manager.CredentialExchangeRegistryManager
@@ -259,6 +261,11 @@ class VaultViewModelTest : BaseViewModelTest() {
         every { displayData } returns null
         every { displayDataFlow } returns mutableUserNotificationPolicyDataFlow
         every { dismissBanner() } just runs
+    }
+    private val mutablePlanNoticeFlow = MutableStateFlow<PlanNotice?>(null)
+    private val planNoticeManager: PlanNoticeManager = mockk {
+        every { planNoticeFlow } returns mutablePlanNoticeFlow
+        every { dismissPlanNotice(planNotice = any()) } just runs
     }
     private val mutableNewItemTypesFlagFlow = MutableStateFlow(false)
     private val mutableAutofillOffBannerFlagFlow = MutableStateFlow(true)
@@ -910,6 +917,48 @@ class VaultViewModelTest : BaseViewModelTest() {
             VAULT_POLICY_BANNER_ACTION_CARD,
             state.actionCard,
         )
+    }
+
+    @Test
+    fun `planNoticeFlow updates should update the plan notice`() = runTest {
+        val viewModel = createViewModel()
+
+        viewModel.stateFlow.test {
+            assertEquals(DEFAULT_STATE, awaitItem())
+            mutablePlanNoticeFlow.value = PlanNotice.ViewOnly
+            assertEquals(DEFAULT_STATE.copy(planNotice = PlanNotice.ViewOnly), awaitItem())
+        }
+    }
+
+    @Test
+    fun `DismissActionCardClick with PlanNoticeCard should dismiss the plan notice`() {
+        val viewModel = createViewModel()
+
+        viewModel.trySendAction(
+            VaultAction.DismissActionCardClick(
+                VaultState.ActionCardState.PlanNoticeCard(planNotice = PlanNotice.ViewOnly),
+            ),
+        )
+
+        verify(exactly = 1) {
+            planNoticeManager.dismissPlanNotice(planNotice = PlanNotice.ViewOnly)
+        }
+    }
+
+    @Test
+    fun `actionCard should return PlanNoticeCard before any other card`() {
+        listOf(DEFAULT_CONTENT_VIEW_STATE, VaultState.ViewState.NoItems).forEach { viewState ->
+            val state = createMockVaultState(viewState = viewState).copy(
+                planNotice = PlanNotice.ViewOnly,
+                policyBanner = POLICY_BANNER,
+                showImportActionCard = true,
+            )
+
+            assertEquals(
+                VaultState.ActionCardState.PlanNoticeCard(planNotice = PlanNotice.ViewOnly),
+                state.actionCard,
+            )
+        }
     }
 
     @Test
@@ -5429,6 +5478,7 @@ class VaultViewModelTest : BaseViewModelTest() {
             autofillPromptManager = autofillPromptManager,
             credentialExchangeRegistryManager = credentialExchangeRegistryManager,
             userNotificationPolicyManager = userNotificationPolicyManager,
+            planNoticeManager = planNoticeManager,
             buildInfoManager = buildInfoManager,
             featureFlagManager = featureFlagManager,
         )

@@ -1,5 +1,6 @@
 package com.bitwarden.network.api
 
+import com.bitwarden.network.model.AccountPlansResponseJson
 import com.bitwarden.network.model.BitwardenSubscriptionResponseJson
 import com.bitwarden.network.model.CheckoutSessionRequestJson
 import com.bitwarden.network.model.CheckoutSessionResponseJson
@@ -28,6 +29,12 @@ internal interface AuthenticatedBillingApi {
      */
     @POST("/account/billing/vnext/portal-session")
     suspend fun getPortalUrl(): NetworkResult<PortalUrlResponseJson>
+
+    /**
+     * Retrieves the plans that cover the current user.
+     */
+    @GET("/account/plans")
+    suspend fun getAccountPlans(): NetworkResult<AccountPlansResponseJson>
 
     /**
      * Retrieves the premium plan pricing information.

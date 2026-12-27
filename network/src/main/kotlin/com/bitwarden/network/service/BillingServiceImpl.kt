@@ -1,6 +1,7 @@
 package com.bitwarden.network.service
 
 import com.bitwarden.network.api.AuthenticatedBillingApi
+import com.bitwarden.network.model.AccountPlansResponseJson
 import com.bitwarden.network.model.CheckoutSessionRequestJson
 import com.bitwarden.network.model.CheckoutSessionResponseJson
 import com.bitwarden.network.model.GetSubscriptionResponse
@@ -30,6 +31,11 @@ internal class BillingServiceImpl(
     override suspend fun getPortalUrl(): Result<PortalUrlResponseJson> =
         authenticatedBillingApi
             .getPortalUrl()
+            .toResult()
+
+    override suspend fun getAccountPlans(): Result<AccountPlansResponseJson> =
+        authenticatedBillingApi
+            .getAccountPlans()
             .toResult()
 
     override suspend fun getPremiumPlan(): Result<PremiumPlanResponseJson> =
