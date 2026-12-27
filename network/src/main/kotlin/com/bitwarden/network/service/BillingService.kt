@@ -1,5 +1,6 @@
 package com.bitwarden.network.service
 
+import com.bitwarden.network.model.AccountPlansResponseJson
 import com.bitwarden.network.model.CheckoutSessionResponseJson
 import com.bitwarden.network.model.GetSubscriptionResponse
 import com.bitwarden.network.model.PortalUrlResponseJson
@@ -19,6 +20,11 @@ interface BillingService {
      * Creates a Stripe customer portal session for managing the Premium subscription.
      */
     suspend fun getPortalUrl(): Result<PortalUrlResponseJson>
+
+    /**
+     * Retrieves the plans that cover the current user.
+     */
+    suspend fun getAccountPlans(): Result<AccountPlansResponseJson>
 
     /**
      * Retrieves the premium plan pricing information.

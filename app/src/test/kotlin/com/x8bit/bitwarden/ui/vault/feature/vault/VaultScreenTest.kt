@@ -53,6 +53,7 @@ import com.bitwarden.ui.util.performYesDialogButtonClick
 import com.bitwarden.vault.CipherType
 import com.x8bit.bitwarden.data.autofill.model.AutofillPromptStatus
 import com.x8bit.bitwarden.data.autofill.model.browser.BrowserPackage
+import com.x8bit.bitwarden.data.billing.model.PlanNotice
 import com.x8bit.bitwarden.data.billing.model.PremiumCard
 import com.x8bit.bitwarden.data.platform.repository.model.VaultSection
 import com.x8bit.bitwarden.ui.platform.base.BitwardenComposeTest
@@ -83,6 +84,7 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
+import java.time.Instant
 
 @Suppress("LargeClass")
 class VaultScreenTest : BitwardenComposeTest() {
@@ -1799,6 +1801,49 @@ class VaultScreenTest : BitwardenComposeTest() {
         verify(exactly = 1) {
             viewModel.trySendAction(
                 VaultAction.DismissActionCardClick(VaultState.ActionCardState.IntroducingArchive),
+            )
+        }
+    }
+
+    @Test
+    fun `PlanNoticeCard should explain each notice`() {
+        mapOf(
+            PlanNotice.ViewOnly to "Your vault is view only",
+            PlanNotice.OrganizationsViewOnly(organizationNames = listOf("Work", "Club")) to
+                "Items in Work, Club can’t be added or changed until the plan is renewed.",
+            PlanNotice.Grace(
+                endedOn = Instant.parse("2027-02-28T23:59:59.999Z"),
+                lastDay = Instant.parse("2027-03-14T23:59:59.999Z"),
+            ) to "Your plan ended on Feb 28, 2027. Renew it by Mar 14, 2027 to keep adding and " +
+                "changing items.",
+        )
+            .forEach { (planNotice, text) ->
+                mutableStateFlow.value = DEFAULT_STATE.copy(
+                    viewState = DEFAULT_CONTENT_VIEW_STATE,
+                    planNotice = planNotice,
+                )
+
+                composeTestRule.onNodeWithText(text = text).assertIsDisplayed()
+            }
+    }
+
+    @Test
+    fun `PlanNoticeCard dismiss button click should send DismissActionCardClick`() {
+        mutableStateFlow.value = DEFAULT_STATE.copy(
+            viewState = DEFAULT_CONTENT_VIEW_STATE,
+            planNotice = PlanNotice.ViewOnly,
+        )
+
+        composeTestRule
+            .onNodeWithContentDescription(label = "Close")
+            .assertIsDisplayed()
+            .performClick()
+
+        verify(exactly = 1) {
+            viewModel.trySendAction(
+                VaultAction.DismissActionCardClick(
+                    VaultState.ActionCardState.PlanNoticeCard(planNotice = PlanNotice.ViewOnly),
+                ),
             )
         }
     }

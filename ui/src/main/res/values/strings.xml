@@ -1470,4 +1470,10 @@ Do you want to switch to this account?</string>
     <string name="read_the_gnu_general_public_license">Read the GNU General Public License</string>
     <string name="source_code_for_this_app">Source code for this app</string>
     <string name="source_code_for_the_server">Source code for the server</string>
+    <string name="your_vault_is_view_only">Your vault is view only</string>
+    <string name="you_can_view_and_export_your_items_but_not_change_them">You can view and export your items, but you can’t add or change them until your plan is renewed.</string>
+    <string name="some_items_are_view_only">Some items are view only</string>
+    <string name="items_in_x_cant_be_added_or_changed">Items in %1$s can’t be added or changed until the plan is renewed.</string>
+    <string name="your_plan_has_ended">Your plan has ended</string>
+    <string name="your_plan_ended_on_x_renew_it_by_x">Your plan ended on %1$s. Renew it by %2$s to keep adding and changing items.</string>
 </resources>

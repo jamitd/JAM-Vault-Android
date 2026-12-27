@@ -4,6 +4,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import com.bitwarden.core.data.util.toFormattedDateStyle
 import com.bitwarden.ui.platform.components.button.model.BitwardenButtonData
 import com.bitwarden.ui.platform.components.card.BitwardenActionCard
 import com.bitwarden.ui.platform.components.icon.BitwardenIcon
@@ -12,10 +13,15 @@ import com.bitwarden.ui.platform.components.util.rememberVectorPainter
 import com.bitwarden.ui.platform.resource.BitwardenDrawable
 import com.bitwarden.ui.platform.resource.BitwardenString
 import com.bitwarden.ui.platform.theme.BitwardenTheme
+import com.bitwarden.ui.util.Text
 import com.bitwarden.ui.util.asText
+import com.x8bit.bitwarden.data.billing.model.PlanNotice
 import com.x8bit.bitwarden.ui.platform.components.card.SetUpAutofillActionCard
 import com.x8bit.bitwarden.ui.platform.components.card.TurnOnBrowserAutofillActionCard
 import com.x8bit.bitwarden.ui.vault.feature.vault.handlers.VaultHandlers
+import java.time.Clock
+import java.time.Instant
+import java.time.format.FormatStyle
 
 /**
  * The action card for the vault screen.
@@ -123,6 +129,22 @@ fun VaultActionCard(
             )
         }
 
+        is VaultState.ActionCardState.PlanNoticeCard -> {
+            BitwardenActionCard(
+                cardTitle = actionCardState.planNotice.title(),
+                cardSubtitle = actionCardState.planNotice.message(),
+                actionButton = null,
+                onDismissClick = { vaultHandlers.dismissActionCardClick(actionCardState) },
+                leadingContent = {
+                    BitwardenIcon(
+                        iconData = IconData.Local(iconRes = BitwardenDrawable.ic_info_circle),
+                        tint = BitwardenTheme.colorScheme.icon.secondary,
+                    )
+                },
+                modifier = modifier,
+            )
+        }
+
         is VaultState.ActionCardState.VaultPolicyBanner -> {
             BitwardenActionCard(
                 cardTitle = actionCardState.title?.invoke(),
@@ -171,3 +193,33 @@ fun VaultActionCard(
         }
     }
 }
+
+private val PlanNotice.title: Text
+    get() = when (this) {
+        is PlanNotice.Grace -> BitwardenString.your_plan_has_ended.asText()
+        is PlanNotice.OrganizationsViewOnly -> BitwardenString.some_items_are_view_only.asText()
+        PlanNotice.ViewOnly -> BitwardenString.your_vault_is_view_only.asText()
+    }
+
+private val PlanNotice.message: Text
+    get() = when (this) {
+        is PlanNotice.Grace -> {
+            BitwardenString.your_plan_ended_on_x_renew_it_by_x.asText(
+                endedOn.toUtcDate(),
+                lastDay.toUtcDate(),
+            )
+        }
+
+        is PlanNotice.OrganizationsViewOnly -> {
+            BitwardenString.items_in_x_cant_be_added_or_changed.asText(
+                organizationNames.joinToString(),
+            )
+        }
+
+        PlanNotice.ViewOnly -> {
+            BitwardenString.you_can_view_and_export_your_items_but_not_change_them.asText()
+        }
+    }
+
+private fun Instant.toUtcDate(): String =
+    toFormattedDateStyle(dateStyle = FormatStyle.MEDIUM, clock = Clock.systemUTC())
